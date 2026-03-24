@@ -1,0 +1,1486 @@
+# Translation of Plugins - WP Event Manager – Events Calendar, Registrations, Sell Tickets with WooCommerce - Development (trunk) in Portuguese (Brazil)
+# This file is distributed under the same license as the Plugins - WP Event Manager – Events Calendar, Registrations, Sell Tickets with WooCommerce - Development (trunk) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2020-09-09 16:49:55+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: pt_BR\n"
+"Project-Id-Version: Plugins - WP Event Manager – Events Calendar, Registrations, Sell Tickets with WooCommerce - Development (trunk)\n"
+
+#: shortcodes/wp-event-manager-shortcodes.php:1697
+#: templates/organizer/organizer-event_listing.php:10 wp-event-manager.php:381
+#: wp-event-manager.php:389
+msgid "Upcoming Events"
+msgstr "Eventos agendados"
+
+#: external/elementor-widgets/elementor-single-event.php:36
+#: external/elementor-widgets/elementor-single-event.php:89
+msgid "Single Event"
+msgstr "Evento único"
+
+#: widgets/wp-event-manager-widgets.php:434
+#: widgets/wp-event-manager-widgets.php:582
+msgid "Random"
+msgstr "Aleatório"
+
+#: forms/wp-event-manager-form-submit-event.php:368
+msgid "Event timezone"
+msgstr "Fuso horário do evento"
+
+#: admin/wp-event-manager-form-field-editor-field.php:68
+msgid "Pipe (|) separate options."
+msgstr "Barra vertical (|) separa as opções."
+
+#: admin/wp-event-manager-form-field-editor-field.php:70
+msgid "Multiple Files?"
+msgstr "Múltiplos arquivos?"
+
+#: admin/wp-event-manager-form-field-editor-field.php:47
+#: admin/wp-event-manager-form-field-editor-field.php:67
+#: admin/wp-event-manager-form-field-editor-field.php:102
+msgid "N/A"
+msgstr "N/A"
+
+#: admin/wp-event-manager-field-editor.php:139
+msgid "Priority"
+msgstr "Prioridade"
+
+#: admin/wp-event-manager-cpt.php:309
+#: admin/wp-event-manager-field-editor.php:134
+msgid "Type"
+msgstr "Tipo"
+
+#: wp-event-manager-functions.php:2332
+msgid "Select"
+msgstr "Selecionar"
+
+#: wp-event-manager-functions.php:2331
+msgid "Repeated"
+msgstr "Repetido"
+
+#: wp-event-manager-functions.php:2326
+msgid "File"
+msgstr "Arquivo"
+
+#: wp-event-manager-functions.php:2324
+msgid "Date"
+msgstr "Data"
+
+#: wp-event-manager-functions.php:2321
+msgid "Text"
+msgstr "Texto"
+
+#: wp-event-manager-functions.php:2337
+msgid "WP Editor"
+msgstr "WP Editor"
+
+#: admin/wp-event-manager-field-editor.php:143
+msgid "Validation"
+msgstr "Validação"
+
+#: admin/wp-event-manager-field-editor.php:358
+msgid "The fields were successfully saved."
+msgstr "Os campos foram salvos com sucesso."
+
+#: wp-event-manager-functions.php:2336
+msgid "Textarea"
+msgstr "Área de texto"
+
+#: wp-event-manager-functions.php:2335
+msgid "Term Select"
+msgstr "Seleção de termos"
+
+#: wp-event-manager-functions.php:2334
+msgid "Term Multiselect"
+msgstr "Seleção múltipla de termos"
+
+#: wp-event-manager-functions.php:2333
+msgid "Term Checklist"
+msgstr "Lista de verificação de termos"
+
+#: admin/wp-event-manager-field-editor.php:160
+msgid "Reset to default"
+msgstr "Restaurar configurações padrão"
+
+#: admin/wp-event-manager-form-field-editor-field.php:135
+msgid "Required"
+msgstr "Obrigatório"
+
+#: wp-event-manager-functions.php:2330
+msgid "Radio"
+msgstr "Caixas de seleção"
+
+#: admin/wp-event-manager-field-editor.php:136
+msgid "Placeholder / Options"
+msgstr "Placeholder / Opções"
+
+#: wp-event-manager-functions.php:2329
+msgid "Number"
+msgstr "Número"
+
+#: admin/wp-event-manager-form-field-editor-field.php:129
+msgid "Not Required"
+msgstr "Opcional"
+
+#: wp-event-manager-functions.php:2328
+msgid "Multiselect"
+msgstr "Seleção múltipla"
+
+#: wp-event-manager-functions.php:2327
+msgid "Hidden"
+msgstr "Oculto"
+
+#: admin/wp-event-manager-field-editor.php:133
+msgid "Field Label"
+msgstr "Legenda do campo"
+
+#: admin/wp-event-manager-field-editor.php:19
+msgid "Field Editor"
+msgstr "Editor de campo"
+
+#: wp-event-manager-functions.php:2323
+msgid "Checkbox"
+msgstr "Caixa de seleção"
+
+#: admin/wp-event-manager-settings.php:235
+#: external/elementor-widgets/elementor-event-listing.php:194
+msgid "Category Filter"
+msgstr "Filtro de categoria"
+
+#: admin/wp-event-manager-field-editor.php:33
+msgid "Are you sure you want to reset your changes? This cannot be undone."
+msgstr "Você tem certeza de que deseja restaurar suas mudanças? A ação não poderá ser desfeita."
+
+#: admin/wp-event-manager-field-editor.php:32
+msgid "Are you sure you want to delete this row?"
+msgstr "Você tem certeza de que deseja excluir esta coluna?"
+
+#: admin/wp-event-manager-field-editor.php:151
+#: admin/wp-event-manager-field-editor.php:155
+msgid "Add field"
+msgstr "Adicionar campo"
+
+#: wp-event-manager-template.php:404 wp-event-manager-template.php:405
+#: wp-event-manager-template.php:2234
+msgid "Password"
+msgstr "Senha"
+
+#: includes/wp-event-manager-ajax.php:608
+msgid "You must be logged in to upload files using this method."
+msgstr "Você deve entrar para enviar imagens com este método."
+
+#: wp-event-manager-template.php:415 wp-event-manager-template.php:2244
+msgid "Verify Password"
+msgstr "Verificar senha"
+
+#. translators: %s is the count of preview posts.
+#: includes/wp-event-manager-post-types.php:289
+msgid "Preview <span class=\"count\">(%s)</span>"
+msgid_plural "Preview <span class=\"count\">(%s)</span>"
+msgstr[0] "Visualizar <span class=\"count\">(%s)</span>"
+msgstr[1] "Visualizar <span class=\"count\">(%s)</span>"
+
+#: forms/wp-event-manager-form-submit-event.php:797
+msgid "Passwords must match."
+msgstr "As senhas devem ser iguais."
+
+#: wp-event-manager-functions.php:1501
+msgid "Passwords must be at least 8 characters long."
+msgstr "A senha deve ter pelo menos 8 caracteres."
+
+#: forms/wp-event-manager-form-submit-event.php:804
+msgid "Password is not valid."
+msgstr "Senha inválida."
+
+#: admin/wp-event-manager-settings.php:372
+msgid "If enabled, an email will be sent to the user with their username and a link to set their password. Otherwise, a password field will be shown and their email address won't be verified."
+msgstr "Se habilitado, um e-mail será enviado para o usuário com seu nome de usuário e um link para configurar sua senha. Caso contrário, um campo de senha será exibido e seu endereço de e-mail não será verificado."
+
+#: admin/wp-event-manager-settings.php:370
+msgid "Account Password"
+msgstr "Senha da conta"
+
+#: templates/event-submit.php:24
+msgid "You are editing an existing event. %s"
+msgstr "Você está editando um evento existente. %s"
+
+#: includes/wp-event-manager-post-types.php:304
+msgid "Use as organizer logo"
+msgstr "Utilizar como logo do organizador"
+
+#: includes/wp-event-manager-post-types.php:302
+msgid "Set organizer logo"
+msgstr "Definir logo do organizador"
+
+#: includes/wp-event-manager-post-types.php:303
+msgid "Remove organizer logo"
+msgstr "Remover logo do organizador"
+
+#: includes/wp-event-manager-post-types.php:301
+msgid "Organizer Logo"
+msgstr "Logo do organizador"
+
+#: admin/wp-event-manager-settings.php:201
+msgid "If enabled, expired event listing is not searchable."
+msgstr "Se habilitado, a lista do evento expirado não pode ser pesquisada."
+
+#: admin/wp-event-manager-settings.php:208
+msgid "Hide Expired Listings Content"
+msgstr "Ocultar conteúdo de listas expiradas"
+
+#: admin/wp-event-manager-settings.php:199
+msgid "Hide Expired Listings"
+msgstr "Ocultar listas expiradas"
+
+#: templates/event-submit.php:25
+msgid "Create A New Event"
+msgstr "Criar um novo evento"
+
+#: admin/wp-event-manager-settings.php:94
+#: admin/wp-event-manager-writepanels.php:82
+msgid "General"
+msgstr "Geral"
+
+#: templates/event-dashboard.php:137 widgets/wp-event-manager-widgets.php:191
+#: widgets/wp-event-manager-widgets.php:300
+#: widgets/wp-event-manager-widgets.php:426
+#: widgets/wp-event-manager-widgets.php:574
+msgid "Order by"
+msgstr "Ordenar por"
+
+#: external/elementor-widgets/elementor-event-listing.php:127
+#: external/elementor-widgets/elementor-event-organizers.php:100
+#: external/elementor-widgets/elementor-event-venues.php:99
+#: external/elementor-widgets/elementor-past-event-listing.php:119
+#: external/elementor-widgets/elementor-upcoming-event-listing.php:110
+#: widgets/wp-event-manager-widgets.php:194
+#: widgets/wp-event-manager-widgets.php:303
+#: widgets/wp-event-manager-widgets.php:420
+#: widgets/wp-event-manager-widgets.php:568
+msgid "Descending  (DESC)"
+msgstr "Descendente (DESC)"
+
+#: external/elementor-widgets/elementor-event-listing.php:126
+#: external/elementor-widgets/elementor-event-organizers.php:99
+#: external/elementor-widgets/elementor-event-venues.php:98
+#: external/elementor-widgets/elementor-past-event-listing.php:118
+#: external/elementor-widgets/elementor-upcoming-event-listing.php:109
+#: widgets/wp-event-manager-widgets.php:193
+#: widgets/wp-event-manager-widgets.php:302
+#: widgets/wp-event-manager-widgets.php:419
+#: widgets/wp-event-manager-widgets.php:567 wp-event-manager-functions.php:1829
+#: wp-event-manager-functions.php:1836 wp-event-manager-functions.php:1843
+#: wp-event-manager-functions.php:1850
+msgid "Ascending (ASC)"
+msgstr "Ascendente (ASC)"
+
+#. translators: %d is the number of matching records found.
+#: includes/wp-event-manager-ajax.php:566
+msgid "Search completed. Found %d matching record."
+msgid_plural "Search completed. Found %d matching records."
+msgstr[0] "Pesquisa concluída. Foi encontrado %d registro."
+msgstr[1] "Pesquisa concluída. Foram encontrados %d registros."
+
+#: wp-event-manager-template.php:433
+msgid "Posted on "
+msgstr "Publicado em "
+
+#: admin/wp-event-manager-writepanels.php:331
+#: admin/wp-event-manager-writepanels.php:399
+msgid "Most Used"
+msgstr "Mais usados"
+
+#: admin/wp-event-manager-admin.php:335
+msgid "Dismiss"
+msgstr "Dispensar"
+
+#: admin/wp-event-manager-settings.php:587
+msgid "Date Format"
+msgstr "Formato da data"
+
+#: forms/wp-event-manager-form-submit-organizer.php:172
+#: forms/wp-event-manager-form-submit-venue.php:153
+#: templates/organizer/content-single-event-organizers.php:100
+#: templates/organizer/content-single-event-organizers.php:207
+#: templates/organizer/content-single-event_listing-organizer.php:110
+#: templates/organizer/content-single-event_listing-organizer.php:196
+#: templates/organizer/content-single-event_organizer.php:95
+#: templates/organizer/organizer-dashboard.php:90
+#: templates/venue/content-single-event-venues.php:88
+#: templates/venue/content-single-event_listing-venue.php:96
+#: templates/venue/content-single-event_venue.php:66
+#: templates/venue/venue-dashboard.php:81
+msgid "Youtube"
+msgstr "Youtube"
+
+#: wp-event-manager-functions.php:714
+msgid "Your email address isn&#8217;t correct."
+msgstr "Seu endereço de e-mail está incorreto."
+
+#: wp-event-manager-template.php:387 wp-event-manager-template.php:2251
+msgid "Your email"
+msgstr "Seu e-mail"
+
+#: forms/wp-event-manager-form-edit-event.php:143
+#: forms/wp-event-manager-form-edit-event.php:150
+#: forms/wp-event-manager-form-edit-organizer.php:134
+#: forms/wp-event-manager-form-edit-organizer.php:137
+#: forms/wp-event-manager-form-edit-venue.php:133
+#: forms/wp-event-manager-form-edit-venue.php:136
+msgid "Your changes have been saved."
+msgstr "Suas alterações foram salvas."
+
+#: templates/event-classic-filters.php:186
+#: templates/event-crystal-filters.php:175
+msgid "Your browser does not support JavaScript, or it is disabled. JavaScript must be enabled in order to view listings."
+msgstr "Seu navegador não tem suporte para JavaScript, ou ele está desabilitado. O JavaScript deve estar habilitado para visualizar as listas."
+
+#: templates/account-signin.php:5
+msgid "Your account"
+msgstr "Sua conta"
+
+#: forms/wp-event-manager-form-submit-event.php:139
+#: wp-event-manager-template.php:388 wp-event-manager-template.php:2252
+msgid "you@yourdomain.com"
+msgstr "voce@seudominio.com"
+
+#: templates/event-dashboard-login.php:3
+msgid "You need to be signed in to manage your listings."
+msgstr "Você precisa entrar para gerenciar suas listas."
+
+#: forms/wp-event-manager-form-submit-event.php:824
+msgid "You must be signed in to post a new listing."
+msgstr "Você deve entrar para publicar uma nova lista."
+
+#: templates/form-fields/repeated-field.php:18
+msgid "You can't delete ticket once it is added.You can make it private from settings tab."
+msgstr "Você não pode excluir um ingresso após ele ser adicionado. Você pode torná-lo privado na aba de configurações."
+
+#: admin/wp-event-manager-settings.php:433
+msgid "You can set event submission expiry time either event end date or specific days."
+msgstr "Você pode definir o tempo de expiração do envio de acordo com a data de encerramento do evento ou especificar um dia."
+
+#. translators: %s is the username of the signed-in user.
+#: templates/account-signin.php:8
+msgid "You are currently signed in as <strong>%s</strong>."
+msgstr "Você entrou como <strong>%s</strong>."
+
+#: forms/wp-event-manager-form-submit-event.php:203
+#: forms/wp-event-manager-form-submit-event.php:384
+#: forms/wp-event-manager-form-submit-event.php:415
+msgid "Yes"
+msgstr "Sim"
+
+#: templates/content-single-event_listing.php:509
+msgid "Xing"
+msgstr "Xing"
+
+#: admin/wp-event-manager-setup.php:160
+msgid "WP Event Manager Setup"
+msgstr "Instalação do WP Event Manager"
+
+#: admin/wp-event-manager-addons.php:22 admin/wp-event-manager-admin.php:145
+msgid "WP Event Manager Add-ons"
+msgstr "Complementos do WP Event Manager"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: wp-event-manager.php admin/wp-event-manager-addons.php:24
+#: admin/wp-event-manager-addons.php:719 admin/wp-event-manager-addons.php:735
+#: admin/wp-event-manager-addons.php:752 admin/wp-event-manager-addons.php:770
+#: admin/wp-event-manager-shortcode-list.php:28
+msgid "WP Event Manager"
+msgstr "WP Event Manager"
+
+#: forms/wp-event-manager-form-submit-organizer.php:148
+#: forms/wp-event-manager-form-submit-venue.php:129
+#: templates/organizer/content-single-event-organizers.php:77
+#: templates/organizer/content-single-event-organizers.php:195
+#: templates/organizer/content-single-event_listing-organizer.php:98
+#: templates/organizer/content-single-event_listing-organizer.php:184
+#: templates/organizer/content-single-event_organizer.php:72
+#: templates/organizer/organizer-dashboard.php:66
+#: templates/venue/content-single-event-venues.php:65
+#: templates/venue/content-single-event_listing-venue.php:72
+#: templates/venue/content-single-event_venue.php:46
+#: templates/venue/venue-dashboard.php:61
+msgid "Website"
+msgstr "Website"
+
+#: shortcodes/wp-event-manager-shortcodes.php:280
+msgid "Viewed"
+msgstr "Visualizado"
+
+#: forms/wp-event-manager-form-edit-event.php:143
+#: forms/wp-event-manager-form-edit-event.php:145
+#: forms/wp-event-manager-form-edit-organizer.php:134
+#: forms/wp-event-manager-form-edit-venue.php:133
+msgid "View &rarr;"
+msgstr "Visualizar &rarr;"
+
+#: admin/wp-event-manager-cpt.php:472
+msgid "View"
+msgstr "Visualizar"
+
+#: forms/wp-event-manager-form-submit-venue.php:97
+msgid "Venue Name"
+msgstr "Nome do local"
+
+#: wp-event-manager-template.php:396 wp-event-manager-template.php:2226
+msgid "Username"
+msgstr "Usuário"
+
+#: admin/wp-event-manager-writepanels.php:483
+#: admin/wp-event-manager-writepanels.php:486
+#: admin/wp-event-manager-writepanels.php:542
+#: admin/wp-event-manager-writepanels.php:545
+#: templates/form-fields/media-library-image-field.php:45
+#: templates/form-fields/media-library-image-field.php:48
+msgid "Use file"
+msgstr "Usar arquivo"
+
+#: admin/wp-event-manager-writepanels.php:483
+#: admin/wp-event-manager-writepanels.php:486
+#: admin/wp-event-manager-writepanels.php:542
+#: admin/wp-event-manager-writepanels.php:545
+#: templates/form-fields/media-library-image-field.php:45
+#: templates/form-fields/media-library-image-field.php:48
+msgid "Upload"
+msgstr "Enviar"
+
+#: forms/wp-event-manager-form-submit-organizer.php:180
+#: forms/wp-event-manager-form-submit-venue.php:161
+#: templates/content-single-event_listing.php:503
+#: templates/organizer/content-single-event-organizers.php:95
+#: templates/organizer/content-single-event-organizers.php:204
+#: templates/organizer/content-single-event_listing-organizer.php:107
+#: templates/organizer/content-single-event_listing-organizer.php:193
+#: templates/organizer/content-single-event_organizer.php:90
+#: templates/organizer/organizer-dashboard.php:84
+#: templates/venue/content-single-event-venues.php:83
+#: templates/venue/content-single-event_listing-venue.php:90
+#: templates/venue/content-single-event_venue.php:61
+#: templates/venue/venue-dashboard.php:76
+msgid "Twitter"
+msgstr "Twitter"
+
+#: external/elementor.php:128
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:271
+#: includes/wp-event-manager-filters.php:19 wp-event-manager.php:337
+msgid "Tomorrow"
+msgstr "Amanhã"
+
+#: external/elementor.php:127
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:270
+#: includes/wp-event-manager-filters.php:18 wp-event-manager.php:336
+msgid "Today"
+msgstr "Hoje"
+
+#: templates/event-registration-url.php:2
+msgid "To register for this event please visit the following URL:"
+msgstr "Para se registrar para este evento, acesse a seguinte URL:"
+
+#. translators: %1$s is the registration email, %2$s is the subject line for
+#. the email.
+#: templates/event-registration-email.php:4
+msgid "To register for this event <strong>email your details to</strong> <a class=\"event_registration_email\" href=\"mailto:%1$s%2$s\">%1$s</a>"
+msgstr "Para se registrar neste evento, <strong>envie um e-mail com seus detalhes para</strong> <a class=\"event_registration_email\" href=\"mailto:%1$s%2$s\">%1$s</a>"
+
+#: admin/wp-event-manager-settings.php:468
+#: templates/event-classic-filters.php:161
+#: templates/event-crystal-filters.php:147
+msgid "Ticket Prices"
+msgstr "Preços dos ingressos"
+
+#: forms/wp-event-manager-form-submit-event.php:348
+msgid "Ticket Price"
+msgstr "Preço do ingresso"
+
+#: admin/wp-event-manager-cpt.php:307
+#: admin/wp-event-manager-shortcode-list.php:63
+#: external/elementor-widgets/elementor-event-listing.php:139
+#: external/elementor-widgets/elementor-event-organizers.php:112
+#: external/elementor-widgets/elementor-event-venues.php:110
+#: external/elementor-widgets/elementor-past-event-listing.php:130
+#: external/elementor-widgets/elementor-upcoming-event-listing.php:121
+#: shortcodes/wp-event-manager-shortcodes.php:276
+#: widgets/wp-event-manager-widgets.php:168
+#: widgets/wp-event-manager-widgets.php:287
+#: widgets/wp-event-manager-widgets.php:404
+#: widgets/wp-event-manager-widgets.php:428
+#: widgets/wp-event-manager-widgets.php:552
+#: widgets/wp-event-manager-widgets.php:576
+msgid "Title"
+msgstr "Título"
+
+#: forms/wp-event-manager-form-submit-event.php:334
+msgid "Ticket Options"
+msgstr "Opções de ingresso"
+
+#: external/elementor.php:133
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:275
+#: includes/wp-event-manager-filters.php:23 wp-event-manager.php:342
+msgid "This Year"
+msgstr "Este ano"
+
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:273
+#: includes/wp-event-manager-filters.php:21
+msgid "This Weekend"
+msgstr "Este final de semana"
+
+#: external/elementor.php:129
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:272
+#: includes/wp-event-manager-filters.php:20 wp-event-manager.php:338
+msgid "This Week"
+msgstr "Esta semana"
+
+#: admin/wp-event-manager-setup.php:232
+msgid "This page allows users to browse, search, and filter event listings on the front-end of your site."
+msgstr "Esta página permite que os usuários naveguem, pesquisem e filtrem listas de eventos na interface de seu site."
+
+#: external/elementor.php:131
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:274
+#: includes/wp-event-manager-filters.php:22 wp-event-manager.php:340
+msgid "This Month"
+msgstr "Este mês"
+
+#: wp-event-manager-functions.php:718
+msgid "This email is already registered, please choose another one."
+msgstr "Este e-mail já foi registrado, insira outro."
+
+#: includes/wp-event-manager-ajax.php:392
+#: templates/content-no-events-found.php:3
+msgid "There are no events matching your search."
+msgstr "Não há eventos que combinem com sua pesquisa."
+
+#: includes/wp-event-manager-ajax.php:496
+#: shortcodes/wp-event-manager-shortcodes.php:870
+#: templates/content-no-events-found.php:7
+#: templates/content-widget-no-events-found.php:4
+msgid "There are currently no events."
+msgstr "Não há nenhum evento atualmente."
+
+#: templates/event-preview.php:20
+msgid "Submit Listing →"
+msgstr "Enviar lista \t"
+
+#: admin/wp-event-manager-settings.php:500
+msgid "Submit Event Form Page"
+msgstr "Página de envio de formulário do evento"
+
+#: forms/wp-event-manager-form-submit-event.php:32
+#: forms/wp-event-manager-form-submit-organizer.php:35
+#: forms/wp-event-manager-form-submit-venue.php:35
+msgid "Submit Details"
+msgstr "Enviar detalhes"
+
+#: admin/wp-event-manager-cpt.php:315
+msgid "Status"
+msgstr "Status"
+
+#: forms/wp-event-manager-form-submit-event.php:304
+msgid "Start Time"
+msgstr "Início"
+
+#: admin/wp-event-manager-cpt.php:312
+#: forms/wp-event-manager-form-submit-event.php:293
+#: shortcodes/wp-event-manager-shortcodes.php:278
+msgid "Start Date"
+msgstr "Data de início"
+
+#: admin/wp-event-manager-setup.php:294
+msgid "Skip this step"
+msgstr "Pular esta etapa"
+
+#: templates/account-signin.php:10
+msgid "Sign out"
+msgstr "Sair"
+
+#: shortcodes/wp-event-manager-shortcodes.php:386
+#: shortcodes/wp-event-manager-shortcodes.php:528
+#: templates/account-signin.php:22 templates/event-dashboard-login.php:5
+msgid "Sign in"
+msgstr "Entrar"
+
+#: admin/wp-event-manager-setup.php:38
+msgid "Setup"
+msgstr "Instalação"
+
+#: admin/wp-event-manager-settings.php:708
+msgid "Settings successfully saved"
+msgstr "Configurações salvas"
+
+#: admin/wp-event-manager-admin.php:139 admin/wp-event-manager-settings.php:693
+#: templates/form-fields/repeated-field.php:23
+#: templates/form-fields/repeated-field.php:81 wp-event-manager.php:484
+msgid "Settings"
+msgstr "Configurações"
+
+#: admin/wp-event-manager-settings.php:501
+msgid "Select the page where you have placed the [submit_event_form] shortcode. This lets the plugin know where the form is located."
+msgstr "Selecione a página onde você colocou o código curto [submit_event_form]. Isso permite que o plugin saiba onde o formulário está localizado."
+
+#: admin/wp-event-manager-settings.php:508
+msgid "Select the page where you have placed the [event_dashboard] shortcode. This lets the plugin know where the dashboard is located."
+msgstr "Selecione a página onde você colocou o código curto [event_dashborad]. Isso permite que o plugin saiba onde a página do painel está localizada."
+
+#: admin/wp-event-manager-settings.php:515
+msgid "Select the page where you have placed the [events] shortcode. This lets the plugin know where the event listings page is located."
+msgstr "Selecione a página onde você colocou o código curto [events]. Isso permite que o plugin saiba onde a página de listas de eventos está localizada."
+
+#: templates/event-classic-filters.php:162
+#: templates/event-crystal-filters.php:148
+#: templates/form-fields/multiselect-field.php:8
+msgid "Select Some Options"
+msgstr "Selecione algumas opções"
+
+#: admin/wp-event-manager-cpt.php:216
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:158
+msgid "Select category"
+msgstr "Selecionar categoria"
+
+#: admin/wp-event-manager-field-editor.php:162
+#: admin/wp-event-manager-settings.php:853
+msgid "Save Changes"
+msgstr "Salvar alterações"
+
+#: forms/wp-event-manager-form-edit-event.php:112
+#: forms/wp-event-manager-form-edit-organizer.php:98
+#: forms/wp-event-manager-form-edit-venue.php:99
+msgid "Save changes"
+msgstr "Salvar alterações"
+
+#: wp-event-manager-functions.php:605
+msgid "RSS"
+msgstr "RSS"
+
+#: templates/event-dashboard.php:159 wp-event-manager-functions.php:601
+msgid "Reset"
+msgstr "Redefinir"
+
+#: templates/form-fields/group-field.php:25
+#: templates/form-fields/group-field.php:74
+#: templates/form-fields/repeated-field.php:76
+msgid "Remove"
+msgstr "Remover"
+
+#: templates/form-fields/uploaded-file-html.php:14
+#: templates/form-fields/uploaded-file-html.php:19
+msgid "remove"
+msgstr "remover"
+
+#: templates/event-dashboard.php:223
+msgid "Relist"
+msgstr "Listar novamente"
+
+#: forms/wp-event-manager-form-submit-event.php:142
+msgid "Registration URL"
+msgstr "URL de registro"
+
+#: templates/content-single-event_listing.php:429
+msgid "Registration End Date"
+msgstr "Data final de registro"
+
+#: forms/wp-event-manager-form-submit-event.php:138
+msgid "Registration email"
+msgstr "E-mail de registro"
+
+#: forms/wp-event-manager-form-submit-event.php:358
+msgid "Registration Deadline"
+msgstr "Prazo de registro"
+
+#: templates/event-registration-email.php:9
+msgid "Register using webmail: "
+msgstr "Registre-se utilizando um e-mail: "
+
+#: templates/event-registration.php:8
+msgid "Register for event"
+msgstr "Registrar-se no evento"
+
+#: includes/wp-event-manager-geocode.php:202
+msgid "Query limit reached"
+msgstr "Limite de queries atingido"
+
+#: forms/wp-event-manager-form-submit-event.php:39
+#: forms/wp-event-manager-form-submit-event.php:755
+#: templates/event-preview.php:19
+msgid "Preview"
+msgstr "Visualizar"
+
+#: wp-event-manager-functions.php:459
+msgctxt "post status"
+msgid "Preview"
+msgstr "Visualização"
+
+#: admin/wp-event-manager-writepanels.php:206
+#: admin/wp-event-manager-writepanels.php:1423
+#: admin/wp-event-manager-writepanels.php:1586
+msgid "Posted by"
+msgstr "Publicado por"
+
+#: admin/wp-event-manager-setup.php:213
+msgctxt "Default page title (wizard)"
+msgid "Post an Event"
+msgstr "Publicar um evento"
+
+#: forms/wp-event-manager-form-submit-event.php:789
+#: forms/wp-event-manager-form-submit-event.php:792
+msgid "Please enter your email address."
+msgstr "Insira seu endereço de e-mail."
+
+#: forms/wp-event-manager-form-submit-event.php:349
+msgid "Please enter ticket price"
+msgstr "Insira o preço do ingresso"
+
+#: forms/wp-event-manager-form-submit-venue.php:100
+msgid "Please enter the venue name"
+msgstr "Insira o nome do local"
+
+#: forms/wp-event-manager-form-submit-event.php:361
+msgid "Please enter registration deadline"
+msgstr "Insira o prazo de registro"
+
+#: forms/wp-event-manager-form-submit-event.php:305
+msgid "Please enter event start time"
+msgstr "Insira o horário de início do evento"
+
+#: forms/wp-event-manager-form-submit-event.php:294
+msgid "Please enter event start date"
+msgstr "Insira a data de início do evento"
+
+#: forms/wp-event-manager-form-submit-event.php:325
+msgid "Please enter event end time"
+msgstr "Insira o horário de encerramento do evento"
+
+#: forms/wp-event-manager-form-submit-event.php:315
+msgid "Please enter event end date"
+msgstr "Insira a data de encerramento do evento"
+
+#: forms/wp-event-manager-form-submit-event.php:786
+msgid "Please enter a username."
+msgstr "Insira um nome de usuário."
+
+#: templates/content-single-event_listing.php:512
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#: wp-event-manager-functions.php:461
+msgctxt "post status"
+msgid "Pending payment"
+msgstr "Pagamento pendente"
+
+#: wp-event-manager-functions.php:460
+msgctxt "post status"
+msgid "Pending approval"
+msgstr "Aprovação pendente"
+
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:301
+#: forms/wp-event-manager-form-submit-event.php:338
+#: includes/wp-event-manager-filters.php:49 wp-event-manager-template.php:508
+msgid "Paid"
+msgstr "Pago"
+
+#: admin/wp-event-manager-settings.php:495
+msgid "Pages"
+msgstr "Páginas"
+
+#: admin/wp-event-manager-setup.php:205
+msgid "Page Title"
+msgstr "Título da página"
+
+#: admin/wp-event-manager-setup.php:193
+msgid "Page Setup"
+msgstr "Configuração da página"
+
+#: admin/wp-event-manager-setup.php:206
+msgid "Page Description"
+msgstr "Descrição da página"
+
+#: templates/event-submit.php:75 templates/event-submit.php:150
+#: templates/organizer/organizer-submit.php:14
+msgid "Organizer Details"
+msgstr "Detalhes do organizador"
+
+#: forms/wp-event-manager-form-submit-organizer.php:123
+msgid "Organizer Description"
+msgstr "Descrição do organizador"
+
+#: admin/wp-event-manager-cpt.php:311
+#: forms/wp-event-manager-form-submit-event.php:437
+#: includes/wp-event-manager-install.php:119
+#: includes/wp-event-manager-post-types.php:293
+#: templates/organizer/content-single-event-organizers.php:21
+#: templates/organizer/content-single-event-organizers.php:160
+#: templates/organizer/content-single-event_listing-organizer.php:26
+#: templates/organizer/content-single-event_listing-organizer.php:149
+msgid "Organizer"
+msgstr "Organizador"
+
+#: forms/wp-event-manager-form-submit-event.php:199
+#: templates/content-event_listing.php:92
+#: templates/content-past_event_listing.php:79
+#: templates/content-related-event_listing.php:17
+#: templates/content-summary-event_listing.php:17
+#: templates/event-dashboard.php:279 wp-event-manager-template.php:485
+msgid "Online Event"
+msgstr "Evento on-line"
+
+#: widgets/wp-event-manager-widgets.php:186
+#: widgets/wp-event-manager-widgets.php:295
+#: widgets/wp-event-manager-widgets.php:412
+#: widgets/wp-event-manager-widgets.php:560
+msgid "Number of listings to show"
+msgstr "Número de listas a serem exibidas"
+
+#: templates/event-classic-filters.php:162
+#: templates/event-crystal-filters.php:148
+#: templates/form-fields/multiselect-field.php:8
+#: wp-event-manager-functions.php:1042
+msgid "No results match"
+msgstr "Nenhum resultado encontrado"
+
+#: includes/wp-event-manager-geocode.php:198
+msgid "No results found"
+msgstr "Nenhum resultado encontrado"
+
+#: forms/wp-event-manager-form-submit-event.php:204
+#: forms/wp-event-manager-form-submit-event.php:385
+#: forms/wp-event-manager-form-submit-event.php:416
+msgid "No"
+msgstr "Não"
+
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:279
+#: includes/wp-event-manager-filters.php:27 wp-event-manager.php:343
+msgid "Next Year"
+msgstr "Próximo ano"
+
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:277
+#: includes/wp-event-manager-filters.php:25
+msgid "Next Weekend"
+msgstr "Próximo final de semana"
+
+#: external/elementor.php:130
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:276
+#: includes/wp-event-manager-filters.php:24 wp-event-manager.php:339
+msgid "Next Week"
+msgstr "Próxima semana"
+
+#: external/elementor.php:132 external/elementor.php:134
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:278
+#: includes/wp-event-manager-filters.php:26 wp-event-manager.php:341
+msgid "Next Month"
+msgstr "Próximo mês"
+
+#: admin/wp-event-manager-settings.php:226
+msgid "Multi-select Event Types"
+msgstr "Seleção múltipla de tipos de eventos"
+
+#: admin/wp-event-manager-settings.php:387
+msgid "Moderate New Listings"
+msgstr "Moderar listas novas"
+
+#: shortcodes/wp-event-manager-shortcodes.php:167
+#: shortcodes/wp-event-manager-shortcodes.php:341
+#: shortcodes/wp-event-manager-shortcodes.php:492
+msgid "Missing submission page."
+msgstr "Página de submissão ausente."
+
+#: templates/event-dashboard.php:206
+msgid "Mark not cancelled"
+msgstr "Marcar não cancelados"
+
+#: templates/event-dashboard.php:211
+msgid "Mark cancelled"
+msgstr "Marcar cancelados"
+
+#: admin/wp-event-manager-cpt.php:289
+msgid "M j, Y @ G:i"
+msgstr "M j, Y @ G:i"
+
+#: forms/wp-event-manager-form-submit-organizer.php:107
+#: forms/wp-event-manager-form-submit-venue.php:113
+msgid "Logo"
+msgstr "Logo"
+
+#: admin/wp-event-manager-cpt.php:310
+#: external/elementor-widgets/elementor-event-listing.php:220
+#: external/elementor-widgets/elementor-past-event-listing.php:143
+#: external/elementor-widgets/elementor-upcoming-event-listing.php:134
+#: shortcodes/wp-event-manager-shortcodes.php:277
+#: templates/content-single-event_listing.php:436
+#: templates/event-classic-filters.php:27
+#: templates/event-classic-filters.php:28
+#: templates/event-crystal-filters.php:32
+#: templates/event-crystal-filters.php:33 templates/event-dashboard.php:276
+#: widgets/wp-event-manager-widgets.php:178
+msgid "Location"
+msgstr "Local"
+
+#: shortcodes/wp-event-manager-shortcodes.php:1865
+#: templates/event-listings-end.php:20
+msgid "Load more listings"
+msgstr "Carregar mais listas"
+
+#: templates/event-listings-end.php:7
+msgid "Load more events"
+msgstr "Carregar mais eventos"
+
+#: admin/wp-event-manager-settings.php:182
+msgid "Listings Per Page"
+msgstr "Listas por página"
+
+#: admin/wp-event-manager-writepanels.php:196
+msgid "Listing Expiry Date"
+msgstr "Data de expiração da lista"
+
+#: admin/wp-event-manager-settings.php:437
+msgid "Listing expire on Specified Below Days"
+msgstr "A lista expira nos dias especificados abaixo"
+
+#: admin/wp-event-manager-settings.php:436
+msgid "Listing expire on Event End Date"
+msgstr "A lista expira na data de encerramento do evento"
+
+#: admin/wp-event-manager-settings.php:432
+msgid "Listing Expire"
+msgstr "Expiração da lista"
+
+#: admin/wp-event-manager-settings.php:443
+msgid "Listing Duration"
+msgstr "Duração da lista"
+
+#: templates/content-single-event_listing.php:506
+msgid "Linkedin"
+msgstr "LinkedIn"
+
+#: templates/event-classic-filters.php:17
+#: templates/event-classic-filters.php:18 templates/event-dashboard.php:132
+msgid "Keywords"
+msgstr "Palavras-chave"
+
+#: widgets/wp-event-manager-widgets.php:173
+msgid "Keyword"
+msgstr "Palavra-chave"
+
+#: forms/wp-event-manager-form-edit-event.php:51
+#: forms/wp-event-manager-form-edit-organizer.php:50
+#: forms/wp-event-manager-form-edit-venue.php:50
+msgid "Invalid listing"
+msgstr "Lista inválida"
+
+#: shortcodes/wp-event-manager-shortcodes.php:126
+msgid "Invalid ID"
+msgstr "ID inválido"
+
+#: wp-event-manager.php:289
+msgid "Invalid file type. Accepted types:"
+msgstr "Tipo de arquivo inválido. Tipos suportados:"
+
+#: wp-event-manager-functions.php:706
+msgid "Invalid email address."
+msgstr "Endereço de e-mail inválido."
+
+#: forms/wp-event-manager-form-submit-organizer.php:164
+#: forms/wp-event-manager-form-submit-venue.php:145
+#: templates/organizer/content-single-event-organizers.php:89
+#: templates/organizer/content-single-event-organizers.php:201
+#: templates/organizer/content-single-event_listing-organizer.php:104
+#: templates/organizer/content-single-event_listing-organizer.php:190
+#: templates/organizer/content-single-event_organizer.php:84
+#: templates/organizer/organizer-dashboard.php:78
+#: templates/venue/content-single-event-venues.php:77
+#: templates/venue/content-single-event_listing-venue.php:84
+#: templates/venue/content-single-event_venue.php:56
+#: templates/venue/venue-dashboard.php:71
+msgid "Instagram"
+msgstr "Instagram"
+
+#: wp-event-manager-template.php:173
+msgid "Inactive"
+msgstr "Inativo"
+
+#: admin/wp-event-manager-setup.php:225
+msgid "If you plan on managing all listings from the admin dashboard you can skip creating this page."
+msgstr "Se você planeja gerenciar todas as listas pelo painel de administração, pule a criação desta página."
+
+#: templates/account-signin.php:24
+msgid "If you don&rsquo;t have an account with us, just enter your email address and create a new one.  You will receive your password shortly in your email."
+msgstr "Se você não possui uma conta, insira seu endereço de e-mail para criá-la. Você receberá uma senha em sua caixa de e-mail."
+
+#: admin/wp-event-manager-settings.php:228
+#: admin/wp-event-manager-settings.php:247
+msgid "If enabled, the event type select box will default to a multi select on the [events] shortcode."
+msgstr "Se habilitado, a caixa de seleção do tipo de evento permitirá seleção múltipla por padrão no código curto [events]."
+
+#: admin/wp-event-manager-settings.php:210
+msgid "If enabled, the content within expired listings will be hidden. Otherwise, expired listings will be displayed as normal (without the event registration area)."
+msgstr "Se habilitado, o conteúdo das listas expiradas ficará oculto. Caso contrário, listas expiradas serão exibidas normalmente (sem a área de registro para o evento)."
+
+#: admin/wp-event-manager-settings.php:219
+#: admin/wp-event-manager-settings.php:236
+msgid "If enabled, the category select box will default to a multi select on the [events] shortcode."
+msgstr "Se habilitado, a caixa de seleção de categoria permitirá seleção múltipla por padrão no código curto [events]."
+
+#: admin/wp-event-manager-settings.php:398
+msgid "If enabled, submissions awaiting admin approval can be edited by the user."
+msgstr "Se habilitado, envios aguardando aprovação do administrador podem ser editados pelo usuário."
+
+#: admin/wp-event-manager-settings.php:354
+msgid "If enabled, non-logged in users will be able to create an account by entering their email address on the submission form."
+msgstr "Se habilitado, usuário que não estiverem conectados poderão criar uma conta ao inserir seu endereço de e-mail no formulário de envio."
+
+#: admin/wp-event-manager-settings.php:389
+msgid "If enabled, new submissions will be inactive, pending admin approval."
+msgstr "Se habilitado, novos envios ficarão inativos, pendentes de aprovação do administrador."
+
+#: admin/wp-event-manager-settings.php:407
+msgid "If enabled, Multiple banner can add at frontend by user and backend side by admin."
+msgstr "Se habilitado, múltiplos banners podem ser adicionados na interface pelos usuários e no painel pelo administrador."
+
+#: admin/wp-event-manager-settings.php:425
+msgid "If enabled, expired listings will automatically deleted after 30 days."
+msgstr "Se habilitado, listas expiradas serão excluídas automaticamente após 30 dias."
+
+#: admin/wp-event-manager-settings.php:192
+msgid "If enabled, cancelled events will be hidden from archives."
+msgstr "Se habilitado, eventos cancelados ficarão ocultos nos arquivos."
+
+#: admin/wp-event-manager-settings.php:363
+msgid "If enabled, a username will be generated from the first part of the user email address. Otherwise, a username field will be shown."
+msgstr "Se habilitado, um nome de usuário será gerado com a primeira parte do endereço de e-mail do usuário. Caso contrário, o campo de nome de usuário será exibido."
+
+#: admin/wp-event-manager-settings.php:345
+msgid "If disabled, non-logged in users will be able to submit listings without creating an account."
+msgstr "Se desabilitado, usuários não conectados poderão enviar listas sem criar uma conta."
+
+#. Plugin URI of the plugin
+#: wp-event-manager.php
+msgid "https://www.wp-eventmanager.com/"
+msgstr "https://www.wp-eventmanager.com/"
+
+#. Author URI of the plugin
+#: wp-event-manager.php
+msgid "https://www.wp-eventmanager.com"
+msgstr "https://www.wp-eventmanager.com"
+
+#: forms/wp-event-manager-form-submit-event.php:143
+msgid "http://"
+msgstr "http://"
+
+#: admin/wp-event-manager-settings.php:183
+msgid "How many listings should be shown per page by default?"
+msgstr "Quantas listas devem ser exibidas por página?"
+
+#: admin/wp-event-manager-settings.php:444
+msgid "How many <strong>days</strong> listings are live before expiring. Can be left blank to never expire."
+msgstr "Quantos <strong>dias</strong> as listas ficam disponíveis antes de expirar. Deixe em branco para que não expirem."
+
+#: templates/account-signin.php:20 templates/organizer/organizer-submit.php:44
+msgid "Have an account?"
+msgstr "Tem uma conta?"
+
+#: admin/wp-event-manager-writepanels.php:1033
+msgid "Guest User"
+msgstr "Usuário visitante"
+
+#: includes/wp-event-manager-geocode.php:211
+#: includes/wp-event-manager-geocode.php:215
+#: includes/wp-event-manager-geocode.php:219
+msgid "Geocoding error"
+msgstr "Erro de geocodificação"
+
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:302
+#: forms/wp-event-manager-form-submit-event.php:339
+#: includes/wp-event-manager-filters.php:50 wp-event-manager-template.php:510
+msgid "Free"
+msgstr "Gratuito"
+
+#: admin/wp-event-manager-cpt.php:317
+msgid "Featured?"
+msgstr "Destaque?"
+
+#: admin/wp-event-manager-writepanels.php:184
+msgid "Featured listings will be sticky during searches, and can be styled differently."
+msgstr "Listas em destaque ficarão fixadas nas pesquisas e poderão ser formatas de maneiras diferentes."
+
+#: admin/wp-event-manager-writepanels.php:182
+msgid "Featured Listing"
+msgstr "Lista em destaque"
+
+#: forms/wp-event-manager-form-submit-organizer.php:156
+#: forms/wp-event-manager-form-submit-venue.php:137
+#: templates/content-single-event_listing.php:500
+#: templates/organizer/content-single-event-organizers.php:83
+#: templates/organizer/content-single-event_organizer.php:78
+#: templates/organizer/organizer-dashboard.php:72
+#: templates/venue/content-single-event-venues.php:71
+#: templates/venue/content-single-event_listing-venue.php:78
+#: templates/venue/content-single-event_venue.php:51
+#: templates/venue/venue-dashboard.php:66
+msgid "Facebook"
+msgstr "Facebook"
+
+#. translators: %s is the count of expired posts.
+#: includes/wp-event-manager-post-types.php:280
+msgid "Expired <span class=\"count\">(%s)</span>"
+msgid_plural "Expired <span class=\"count\">(%s)</span>"
+msgstr[0] "Expirado <span class=\"count\">(%s)</span>"
+msgstr[1] "Expirados <span class=\"count\">(%s)</span>"
+
+#: includes/wp-event-manager-post-types.php:274
+#: wp-event-manager-functions.php:458
+msgctxt "post status"
+msgid "Expired"
+msgstr "Expirado"
+
+#: admin/wp-event-manager-setup.php:231
+msgctxt "Default page title (wizard)"
+msgid "Events"
+msgstr "Eventos"
+
+#: includes/wp-event-manager-post-types.php:199
+#: shortcodes/wp-event-manager-shortcodes.php:432
+#: shortcodes/wp-event-manager-shortcodes.php:572
+#: shortcodes/wp-event-manager-shortcodes.php:641
+#: templates/event-dashboard.php:11
+msgid "Events"
+msgstr "Eventos"
+
+#: includes/wp-event-manager-post-types.php:207
+msgctxt "Post type archive slug - resave permalinks after changing this"
+msgid "events"
+msgstr "eventos"
+
+#: admin/wp-event-manager-permalink-settings.php:98
+#: includes/wp-event-manager-post-types.php:1037
+msgctxt "Event type slug - resave permalinks after changing this"
+msgid "event-type"
+msgstr "tipo-evento"
+
+#: admin/wp-event-manager-permalink-settings.php:90
+#: includes/wp-event-manager-post-types.php:1036
+msgctxt "Event category slug - resave permalinks after changing this"
+msgid "event-category"
+msgstr "categoria-evento"
+
+#: admin/wp-event-manager-settings.php:459
+#: templates/content-single-event_listing.php:456
+msgid "Event Types"
+msgstr "Tipos de eventos"
+
+#: includes/wp-event-manager-post-types.php:151
+msgid "Event types"
+msgstr "Tipos de eventos"
+
+#: admin/wp-event-manager-settings.php:246
+msgid "Event Type Filter"
+msgstr "Filtro de tipo de evento"
+
+#: forms/wp-event-manager-form-submit-event.php:177
+#: templates/event-classic-filters.php:121
+#: templates/event-crystal-filters.php:107
+msgid "Event Type"
+msgstr "Tipo de evento"
+
+#: includes/wp-event-manager-post-types.php:150
+msgid "Event type"
+msgstr "Tipo de evento"
+
+#: admin/wp-event-manager-cpt.php:262
+#: forms/wp-event-manager-form-submit-event.php:168
+#: wp-event-manager-functions.php:1827
+msgid "Event Title"
+msgstr "Título do evento"
+
+#: admin/wp-event-manager-settings.php:338
+msgid "Event Submission"
+msgstr "Envio de evento"
+
+#: admin/wp-event-manager-shortcode-list.php:125
+msgid "Event Organizer"
+msgstr "Organizador do evento"
+
+#: forms/wp-event-manager-form-submit-event.php:223
+#: wp-event-manager-functions.php:1848
+msgid "Event Location"
+msgstr "Local do evento"
+
+#: admin/wp-event-manager-settings.php:514
+msgid "Event Listings Page"
+msgstr "Página de listas de eventos"
+
+#: admin/wp-event-manager-settings.php:176
+msgid "Event Listings"
+msgstr "Listas de eventos"
+
+#: wp-event-manager-functions.php:1841
+msgid "Event End Date"
+msgstr "Data de encerramento do evento"
+
+#: templates/event-dashboard.php:290 templates/event-submit.php:17
+msgid "Event Details"
+msgstr "Detalhes do evento"
+
+#: admin/wp-event-manager-settings.php:507
+msgid "Event Dashboard Page"
+msgstr "Página do painel de eventos"
+
+#: admin/wp-event-manager-setup.php:222
+msgctxt "Default page title (wizard)"
+msgid "Event Dashboard"
+msgstr "Painel do evento"
+
+#: forms/wp-event-manager-form-submit-event.php:188
+#: templates/content-single-event_listing.php:462
+msgid "Event Category"
+msgstr "Categoria do evento"
+
+#: includes/wp-event-manager-post-types.php:104
+msgid "Event category"
+msgstr "Categoria de evento"
+
+#: includes/wp-event-manager-post-types.php:105
+msgid "Event categories"
+msgstr "Categorias de evento"
+
+#: forms/wp-event-manager-form-submit-event.php:245
+msgid "Event Banner"
+msgstr "Banner do evento"
+
+#: includes/wp-event-manager-post-types.php:198
+msgid "Event"
+msgstr "Evento"
+
+#: admin/wp-event-manager-permalink-settings.php:82
+#: includes/wp-event-manager-post-types.php:1035
+msgctxt "Event permalink - resave permalinks after changing this"
+msgid "event"
+msgstr "evento"
+
+#: forms/wp-event-manager-form-submit-organizer.php:143
+msgid "Enter your email address"
+msgstr "Insira seu endereço de e-mail"
+
+#: admin/wp-event-manager-writepanels.php:1040
+msgid "Enter the ID of the user, or leave blank if submitted by a guest."
+msgstr "Insira o ID do usuário ou deixe em branco se foi enviado por um visitante."
+
+#: forms/wp-event-manager-form-submit-event.php:147
+msgid "Enter an email address or website URL"
+msgstr "Insira um endereço de e-mail ou URL de um site"
+
+#: forms/wp-event-manager-form-submit-event.php:324
+msgid "End Time"
+msgstr "Encerramento"
+
+#: admin/wp-event-manager-cpt.php:313
+#: forms/wp-event-manager-form-submit-event.php:314
+#: shortcodes/wp-event-manager-shortcodes.php:279
+msgid "End Date"
+msgstr "Data de encerramento"
+
+#: admin/wp-event-manager-cpt.php:479
+#: includes/wp-event-manager-post-types.php:227
+#: templates/event-dashboard.php:201 templates/event-dashboard.php:232
+#: templates/organizer/organizer-dashboard.php:120
+#: templates/venue/venue-dashboard.php:111
+msgid "Edit"
+msgstr "Editar"
+
+#: admin/wp-event-manager-cpt.php:484 templates/event-dashboard.php:216
+#: templates/organizer/organizer-dashboard.php:124
+#: templates/venue/venue-dashboard.php:115
+msgid "Duplicate"
+msgstr "Duplicar"
+
+#: wp-event-manager-functions.php:457
+msgctxt "post status"
+msgid "Draft"
+msgstr "Rascunho"
+
+#: forms/wp-event-manager-form-submit-event.php:46
+#: forms/wp-event-manager-form-submit-organizer.php:41
+#: forms/wp-event-manager-form-submit-venue.php:41
+msgid "Done"
+msgstr "Concluído"
+
+#: widgets/wp-event-manager-widgets.php:396
+msgid "Display a list of upcoming listings on your site."
+msgstr "Exibe uma relação das próximas listas de eventos em seu site."
+
+#: widgets/wp-event-manager-widgets.php:160
+msgid "Display a list of recent listings on your site, optionally matching a keyword and location."
+msgstr "Exibe uma relação de listas de eventos recentes em seu site, com a opção de combinar uma palavra-chave e localização."
+
+#: widgets/wp-event-manager-widgets.php:279
+msgid "Display a list of featured listings on your site."
+msgstr "Exibe uma relação de listas de eventos em destaque em seu site."
+
+#: admin/wp-event-manager-field-editor.php:135
+#: admin/wp-event-manager-shortcode-list.php:64
+#: forms/wp-event-manager-form-submit-event.php:263
+msgid "Description"
+msgstr "Descrição"
+
+#: admin/wp-event-manager-cpt.php:491 templates/event-dashboard.php:239
+#: templates/organizer/organizer-dashboard.php:130
+#: templates/venue/venue-dashboard.php:121 wp-event-manager.php:356
+#: wp-event-manager.php:364 wp-event-manager.php:373
+msgid "Delete"
+msgstr "Excluir"
+
+#: admin/wp-event-manager-cpt.php:280
+msgid "Custom field updated."
+msgstr "Campo personalizado atualizado."
+
+#: admin/wp-event-manager-cpt.php:281
+msgid "Custom field deleted."
+msgstr "Campo personalizado excluído."
+
+#: admin/wp-event-manager-setup.php:188
+msgid "Continue to page setup"
+msgstr "Continuar para configuração da página"
+
+#: admin/wp-event-manager-setup.php:207
+msgid "Content Shortcode"
+msgstr "Código curto do conteúdo"
+
+#: admin/wp-event-manager-writepanels.php:1036
+msgid "Change"
+msgstr "Alterar"
+
+#: templates/event-classic-filters.php:90
+#: templates/event-crystal-filters.php:76
+msgid "Category"
+msgstr "Categoria"
+
+#: admin/wp-event-manager-settings.php:450
+msgid "Categories"
+msgstr "Categorias"
+
+#: admin/wp-event-manager-cpt.php:316
+msgid "Cancelled?"
+msgstr "Cancelado?"
+
+#: admin/wp-event-manager-settings.php:190
+msgid "Cancelled Events"
+msgstr "Eventos cancelados"
+
+#: external/elementor.php:126 wp-event-manager.php:332 wp-event-manager.php:357
+#: wp-event-manager.php:365 wp-event-manager.php:374
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. translators: %s is the name of the event organizer.
+#: templates/content-single-event_listing.php:80
+msgid "by %s"
+msgstr "por %s"
+
+#: templates/event-preview.php:18
+msgid "← Edit listing"
+msgstr "← Editar lista"
+
+#: wp-event-manager.php:358
+msgid "Are you sure you want to delete this event?"
+msgstr "Você tem certeza de que deseja excluir este evento?"
+
+#: admin/wp-event-manager-cpt.php:464
+msgid "Approve"
+msgstr "Aprovar"
+
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:300
+#: includes/wp-event-manager-filters.php:48
+msgid "Any Ticket Price"
+msgstr "Qualquer preço de ingresso"
+
+#: templates/event-classic-filters.php:73
+msgid "Any dates"
+msgstr "Qualquer data"
+
+#: external/visual-composer/eventListing/eventListing/EventListingController.php:269
+msgid "Any Date"
+msgstr "Qualquer data"
+
+#: admin/wp-event-manager-settings.php:396
+msgid "Allow Pending Edits"
+msgstr "Habilitar edições pendentes"
+
+#: admin/wp-event-manager-settings.php:405
+msgid "Allow Multiple Banners"
+msgstr "Habilitar múltiplos banners"
+
+#: admin/wp-event-manager-admin.php:145
+msgid "Add-ons"
+msgstr "Complementos"
+
+#: includes/wp-event-manager-post-types.php:225
+msgid "Add New"
+msgstr "Adicionar novo"
+
+#: wp-event-manager-functions.php:462
+msgctxt "post status"
+msgid "Active"
+msgstr "Ativo"
+
+#: admin/wp-event-manager-cpt.php:318
+msgid "Actions"
+msgstr "Ações"
+
+#: admin/wp-event-manager-shortcode-list.php:65
+#: shortcodes/wp-event-manager-shortcodes.php:281
+#: shortcodes/wp-event-manager-shortcodes.php:433
+#: shortcodes/wp-event-manager-shortcodes.php:573
+msgid "Action"
+msgstr "Ação"
+
+#: admin/wp-event-manager-settings.php:361
+msgid "Account Username"
+msgstr "Nome de usuário da conta"
+
+#: admin/wp-event-manager-settings.php:379
+msgid "Account Role"
+msgstr "Função da conta"
+
+#: admin/wp-event-manager-settings.php:343
+msgid "Account Required"
+msgstr "Conta obrigatória"
+
+#: admin/wp-event-manager-settings.php:352
+msgid "Account Creation"
+msgstr "Criação de conta"
+
+#: admin/wp-event-manager-setup.php:166 admin/wp-event-manager-setup.php:170
+#: admin/wp-event-manager-setup.php:174
+msgid "3. Done"
+msgstr "3. Pronto"
+
+#: admin/wp-event-manager-setup.php:165 admin/wp-event-manager-setup.php:169
+#: admin/wp-event-manager-setup.php:173
+msgid "2. Page Setup"
+msgstr "2. Configuração da página"
+
+#: admin/wp-event-manager-setup.php:164 admin/wp-event-manager-setup.php:168
+#: admin/wp-event-manager-setup.php:172
+msgid "1. Introduction"
+msgstr "1. Introdução"
+
+#: admin/wp-event-manager-settings.php:794
+msgid "--no page--"
+msgstr "--nenhuma página--"
+
+#: templates/account-signin.php:25 templates/account-signin.php:35
+#: templates/event-submit.php:49 templates/event-submit.php:78
+#: templates/event-submit.php:105 templates/event-submit.php:161
+#: templates/event-submit.php:214 templates/form-fields/group-field.php:83
+#: templates/organizer/organizer-submit.php:27
+#: templates/venue/venue-submit.php:31
+msgid "(optional)"
+msgstr "(opcional)"
+
+#: templates/event-submitted.php:20
+msgid "%s submitted successfully. Your listing will be visible once approved."
+msgstr "%s enviado com sucesso. Sua listagem ficará visível quando for aprovada."

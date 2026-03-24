@@ -1,0 +1,47 @@
+.wp-block {} /*  (.wp-block {} ensures MT files load in Gutenberg editor) */
+
+
+/*= Atualizações ============ */
+
+/** Atualizações >> Document library 1 wrapper **/
+#document-library-1_wrapper {
+	color: rgb(184, 43, 59) !important;
+	font-weight: 600 !important;
+	box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.05) !important;
+	background-color: rgb(255, 255, 255) !important;
+	border-radius: 12px !important;
+}
+
+/** Atualizações >> DataTables empty **/
+#document-library-1 .dataTables_empty {
+	color: rgb(184, 43, 59) !important;
+	font-weight: 600 !important;
+	background-color: rgb(247, 247, 247) !important;
+	border-color: rgb(238, 238, 238) !important;
+	border-bottom: 1px solid rgb(238, 238, 238) !important;
+}
+
+/** Atualizações >> Lazyloaded **/
+.logo-link .lazyloaded {
+	background-color: rgb(255, 255, 255) !important;
+}
+
+/** Atualizações >> Document library 1 info **/
+#document-library-1_info {
+	color: rgb(184, 43, 59) !important;
+	font-weight: 600 !important;
+}
+
+/** Atualizações >> Table head **/
+#document-library-1 thead {
+	color: rgb(184, 43, 59) !important;
+	font-weight: 600 !important;
+	background-color: rgb(247, 247, 247) !important;
+}
+
+/** Atualizações >> Document library 1 filter **/
+#document-library-1_filter {
+	color: rgb(255, 255, 255) !important;
+	background-color: rgb(255, 255, 255) !important;
+}
+

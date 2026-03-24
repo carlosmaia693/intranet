@@ -1,0 +1,1559 @@
+[2025-10-17 16:18:37] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-17 13:18:37"}
+[2025-10-17 16:18:37] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-17 13:18:37
+)
+
+[2025-10-17 16:18:37] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-17 16:19:40] Payload recebido (cru): {"name_1":"teste quebrado","checkbox_1":"Recursos-Humanos","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/cgQJlzcrneQQ-carta-habite_20250724_0001.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-17 13:19:40"}
+[2025-10-17 16:19:40] Payload decodificado: Array
+(
+    [name_1] => teste quebrado
+    [checkbox_1] => Recursos-Humanos
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/cgQJlzcrneQQ-carta-habite_20250724_0001.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-17 13:19:40
+)
+
+[2025-10-17 16:19:40] Campos extraídos -> Nome: teste quebrado; Categoria: Recursos-Humanos; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/cgQJlzcrneQQ-carta-habite_20250724_0001.pdf
+[2025-10-17 16:22:37] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-17 13:22:37"}
+[2025-10-17 16:22:37] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-17 13:22:37
+)
+
+[2025-10-17 16:22:37] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-17 16:27:04] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-17 13:27:04"}
+[2025-10-17 16:27:04] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-17 13:27:04
+)
+
+[2025-10-17 16:27:04] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-17 16:27:42] Payload recebido (cru): {"name_1":"testando testando","checkbox_1":"one","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/WaRaBfCAFIOT-Configuracao-de-IP-do-Windows.txt","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-17 13:27:42"}
+[2025-10-17 16:27:42] Payload decodificado: Array
+(
+    [name_1] => testando testando
+    [checkbox_1] => one
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/WaRaBfCAFIOT-Configuracao-de-IP-do-Windows.txt
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-17 13:27:42
+)
+
+[2025-10-17 16:27:42] Campos extraídos -> Nome: testando testando; Categoria: one; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/WaRaBfCAFIOT-Configuracao-de-IP-do-Windows.txt
+[2025-10-17 16:36:50] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-17 13:36:50"}
+[2025-10-17 16:36:50] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-17 13:36:50
+)
+
+[2025-10-17 16:36:50] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-17 16:44:14] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-17 13:44:14"}
+[2025-10-17 16:44:14] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-17 13:44:14
+)
+
+[2025-10-17 16:44:14] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-17 16:45:35] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-17 13:45:35"}
+[2025-10-17 16:45:35] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-17 13:45:35
+)
+
+[2025-10-17 16:45:35] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-17 16:45:35] Documento criado com ID=430 e título='name'
+[2025-10-17 16:45:35] Meta _document_file atualizada com URL=http://10.224.10.13
+[2025-10-17 16:45:35] Categoria 'selecione-a-categoria-do-arquivo' atribuída ao documento ID=430
+[2025-10-17 16:46:06] Payload recebido (cru): {"name_1":"tu e o cara gpt","checkbox_1":"Financeiro","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/HORKKwEzp47N-encaminhamento_20250707_0001.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-17 13:46:06"}
+[2025-10-17 16:46:06] Payload decodificado: Array
+(
+    [name_1] => tu e o cara gpt
+    [checkbox_1] => Financeiro
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/HORKKwEzp47N-encaminhamento_20250707_0001.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-17 13:46:06
+)
+
+[2025-10-17 16:46:06] Campos extraídos -> Nome: tu e o cara gpt; Categoria: Financeiro; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/HORKKwEzp47N-encaminhamento_20250707_0001.pdf
+[2025-10-17 16:46:07] Documento criado com ID=432 e título='tu e o cara gpt'
+[2025-10-17 16:46:07] Meta _document_file atualizada com URL=http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/HORKKwEzp47N-encaminhamento_20250707_0001.pdf
+[2025-10-17 16:46:07] Categoria 'financeiro' atribuída ao documento ID=432
+[2025-10-18 08:47:57] Payload recebido (cru): {"name_1":"sorvete de milho","checkbox_1":"Pedag\u00f3gico","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/xcW8ygdLjKmR-Eventos-no-log-System.txt","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-18 05:47:57"}
+[2025-10-18 08:47:57] Payload decodificado: Array
+(
+    [name_1] => sorvete de milho
+    [checkbox_1] => Pedagógico
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/xcW8ygdLjKmR-Eventos-no-log-System.txt
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-18 05:47:57
+)
+
+[2025-10-18 08:47:57] Campos extraídos -> Nome: sorvete de milho; Categoria: Pedagógico; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/xcW8ygdLjKmR-Eventos-no-log-System.txt
+[2025-10-18 08:47:57] Documento criado com ID=434 e título='sorvete de milho'
+[2025-10-18 08:47:57] Meta _document_file atualizada com URL=http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/xcW8ygdLjKmR-Eventos-no-log-System.txt
+[2025-10-18 08:47:57] Categoria 'pedagogico' atribuída ao documento ID=434
+[2025-10-18 09:49:52] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-18 06:49:52"}
+[2025-10-18 09:49:52] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-18 06:49:52
+)
+
+[2025-10-18 09:49:52] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-18 09:49:52] Documento criado com ID=435 e título='name'
+[2025-10-18 09:49:52] Meta _document_file salva como URL=http://10.224.10.13
+[2025-10-18 09:49:52] Categoria 'selecione-a-categoria-do-arquivo' atribuída ao documento ID=435
+[2025-10-18 09:51:01] Payload recebido (cru): {"name_1":"Gloria a Lucifer Deu Certo","checkbox_1":"Recursos-Humanos","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/7tOjV6KZA2Ew-ips.txt","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-18 06:51:01"}
+[2025-10-18 09:51:01] Payload decodificado: Array
+(
+    [name_1] => Gloria a Lucifer Deu Certo
+    [checkbox_1] => Recursos-Humanos
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/7tOjV6KZA2Ew-ips.txt
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-18 06:51:01
+)
+
+[2025-10-18 09:51:01] Campos extraídos -> Nome: Gloria a Lucifer Deu Certo; Categoria: Recursos-Humanos; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/7tOjV6KZA2Ew-ips.txt
+[2025-10-18 09:51:01] Documento criado com ID=437 e título='Gloria a Lucifer Deu Certo'
+[2025-10-18 09:51:02] Meta _document_file salva como URL=http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/7tOjV6KZA2Ew-ips.txt
+[2025-10-18 09:51:02] Categoria 'recursos-humanos' atribuída ao documento ID=437
+[2025-10-18 10:40:51] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-18 07:40:51"}
+[2025-10-18 10:40:51] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-18 07:40:51
+)
+
+[2025-10-18 10:40:51] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-18 10:40:51] Documento criado com ID=438 e título='name'
+[2025-10-18 10:40:51] Documento vinculado como URL externa=http://10.224.10.13
+[2025-10-18 10:40:51] Categoria 'selecione-a-categoria-do-arquivo' atribuída ao documento ID=438
+[2025-10-18 10:41:34] Payload recebido (cru): {"name_1":"bora de mais teste","checkbox_1":"Comunicados","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/CkjOI8DRZ4CD-EMAIL_NOVOS_DOS_ALUNOSatualizado.xlsx","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-18 07:41:34"}
+[2025-10-18 10:41:34] Payload decodificado: Array
+(
+    [name_1] => bora de mais teste
+    [checkbox_1] => Comunicados
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/CkjOI8DRZ4CD-EMAIL_NOVOS_DOS_ALUNOSatualizado.xlsx
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-18 07:41:34
+)
+
+[2025-10-18 10:41:34] Campos extraídos -> Nome: bora de mais teste; Categoria: Comunicados; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/CkjOI8DRZ4CD-EMAIL_NOVOS_DOS_ALUNOSatualizado.xlsx
+[2025-10-18 10:41:34] Documento criado com ID=440 e título='bora de mais teste'
+[2025-10-18 10:41:34] Documento vinculado como URL externa=http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/CkjOI8DRZ4CD-EMAIL_NOVOS_DOS_ALUNOSatualizado.xlsx
+[2025-10-18 10:41:34] Categoria 'comunicados' atribuída ao documento ID=440
+[2025-10-18 10:49:24] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-18 07:49:24"}
+[2025-10-18 10:49:24] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-18 07:49:24
+)
+
+[2025-10-18 10:49:24] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-18 10:49:24] Documento criado com ID=441 e título='name'
+[2025-10-18 10:49:24] Documento vinculado como URL externa=http://10.224.10.13
+[2025-10-18 10:49:24] Categoria 'selecione-a-categoria-do-arquivo' atribuída ao documento ID=441
+[2025-10-18 10:49:50] Payload recebido (cru): {"name_1":"mais teste","checkbox_1":"Pedag\u00f3gico","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/AoBjxUz3hPdD-abastecimento-de-agua.docx","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-18 07:49:50"}
+[2025-10-18 10:49:50] Payload decodificado: Array
+(
+    [name_1] => mais teste
+    [checkbox_1] => Pedagógico
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/AoBjxUz3hPdD-abastecimento-de-agua.docx
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-18 07:49:50
+)
+
+[2025-10-18 10:49:50] Campos extraídos -> Nome: mais teste; Categoria: Pedagógico; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/AoBjxUz3hPdD-abastecimento-de-agua.docx
+[2025-10-18 10:49:50] Documento criado com ID=443 e título='mais teste'
+[2025-10-18 10:49:50] Documento vinculado ao attachment ID=442 (type=file)
+[2025-10-18 10:49:50] Categoria 'pedagogico' atribuída ao documento ID=443
+[2025-10-18 11:27:31] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-18 08:27:31"}
+[2025-10-18 11:27:31] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-18 08:27:31
+)
+
+[2025-10-18 11:27:31] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-18 11:27:31] Dados inválidos, documento não criado -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-18 11:29:18] Payload recebido (cru): {"name_1":"nada de fantasmas","checkbox_1":"one","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/DpiFtYGc85MQ-Antonio.docx","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-18 08:29:18"}
+[2025-10-18 11:29:18] Payload decodificado: Array
+(
+    [name_1] => nada de fantasmas
+    [checkbox_1] => one
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/DpiFtYGc85MQ-Antonio.docx
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-18 08:29:18
+)
+
+[2025-10-18 11:29:18] Campos extraídos -> Nome: nada de fantasmas; Categoria: one; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/DpiFtYGc85MQ-Antonio.docx
+[2025-10-18 11:29:19] Documento criado com ID=445 e título='nada de fantasmas'
+[2025-10-18 11:29:19] Documento vinculado ao attachment ID=444 (type=file)
+[2025-10-18 11:29:19] Categoria 'one' atribuída ao documento ID=445
+[2025-10-18 11:30:41] Payload recebido (cru): {"name_1":"testando a categoria","checkbox_1":"two","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/o5hhysaFXl4D-calendario-individual.xlsx","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-18 08:30:41"}
+[2025-10-18 11:30:41] Payload decodificado: Array
+(
+    [name_1] => testando a categoria
+    [checkbox_1] => two
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/o5hhysaFXl4D-calendario-individual.xlsx
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-18 08:30:41
+)
+
+[2025-10-18 11:30:41] Campos extraídos -> Nome: testando a categoria; Categoria: two; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/o5hhysaFXl4D-calendario-individual.xlsx
+[2025-10-18 11:30:41] Documento criado com ID=447 e título='testando a categoria'
+[2025-10-18 11:30:41] Documento vinculado ao attachment ID=446 (type=file)
+[2025-10-18 11:30:41] Categoria 'two' atribuída ao documento ID=447
+[2025-10-18 11:53:25] Payload recebido (cru): {"name_1":"testando novamente a categoria","checkbox_1":"one","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/FTTi0jgSFQGt-calendario.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-18 08:53:25"}
+[2025-10-18 11:53:25] Payload decodificado: Array
+(
+    [name_1] => testando novamente a categoria
+    [checkbox_1] => one
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/FTTi0jgSFQGt-calendario.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-18 08:53:25
+)
+
+[2025-10-18 11:53:25] Campos extraídos -> Nome: testando novamente a categoria; Categoria: one; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/FTTi0jgSFQGt-calendario.pdf
+[2025-10-18 11:53:25] Documento criado com ID=449 e título='testando novamente a categoria'
+[2025-10-18 11:53:25] Documento vinculado ao attachment ID=448 (type=file)
+[2025-10-18 11:53:25] Categoria 'one' atribuída ao documento ID=449
+[2025-10-18 12:29:24] Payload recebido (cru): {"name_1":"mais testes","checkbox_1":"one","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/tFZTI5MdsyVh-calendario1.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-18 09:29:24"}
+[2025-10-18 12:29:24] Payload decodificado: Array
+(
+    [name_1] => mais testes
+    [checkbox_1] => one
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/tFZTI5MdsyVh-calendario1.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-18 09:29:24
+)
+
+[2025-10-18 12:29:24] Campos extraídos -> Nome: mais testes; Categoria: one; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/tFZTI5MdsyVh-calendario1.pdf
+[2025-10-18 12:29:24] Documento criado com ID=451 e título='mais testes'
+[2025-10-18 12:29:24] Documento vinculado ao attachment ID=450 (type=file)
+[2025-10-18 12:29:24] Categoria 'one' atribuída ao documento ID=451
+[2025-10-20 08:30:36] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-20 05:30:36"}
+[2025-10-20 08:30:36] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-20 05:30:36
+)
+
+[2025-10-20 08:30:36] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-20 08:30:36] Documento criado com ID=452 e título='name'
+[2025-10-20 08:30:36] Documento vinculado como URL externa=http://10.224.10.13
+[2025-10-20 08:30:36] Categoria 'selecione-a-categoria-do-arquivo' atribuída ao documento ID=452
+[2025-10-20 08:31:49] Payload recebido (cru): {"name_1":"comentei o codigo do arquivo fantasma","checkbox_1":"Financeiro","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/uXdYO1NlwA0l-curriculo_gabriel.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-20 05:31:49"}
+[2025-10-20 08:31:49] Payload decodificado: Array
+(
+    [name_1] => comentei o codigo do arquivo fantasma
+    [checkbox_1] => Financeiro
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/uXdYO1NlwA0l-curriculo_gabriel.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-20 05:31:49
+)
+
+[2025-10-20 08:31:49] Campos extraídos -> Nome: comentei o codigo do arquivo fantasma; Categoria: Financeiro; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/uXdYO1NlwA0l-curriculo_gabriel.pdf
+[2025-10-20 08:31:49] Documento criado com ID=454 e título='comentei o codigo do arquivo fantasma'
+[2025-10-20 08:31:49] Documento vinculado ao attachment ID=453 (type=file)
+[2025-10-20 08:31:49] Categoria 'financeiro' atribuída ao documento ID=454
+[2025-10-20 08:55:50] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-20 05:55:50"}
+[2025-10-20 08:55:50] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-20 05:55:50
+)
+
+[2025-10-20 08:55:50] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-20 15:21:37] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-20 12:21:32"}
+[2025-10-20 15:21:37] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-20 12:21:32
+)
+
+[2025-10-20 15:21:37] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-20 15:21:51] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-20 12:21:45"}
+[2025-10-20 15:21:51] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-20 12:21:45
+)
+
+[2025-10-20 15:21:51] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-20 15:21:59] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-20 12:21:54"}
+[2025-10-20 15:21:59] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-20 12:21:54
+)
+
+[2025-10-20 15:21:59] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-20 15:29:52] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-20 12:29:52"}
+[2025-10-20 15:29:52] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-20 12:29:52
+)
+
+[2025-10-20 15:29:52] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-20 15:29:52] [Bloqueio fantasma] Nenhum arquivo válido enviado. Operação cancelada. Nome='name' | Categoria='Selecione a categoria do arquivo' | Arquivo='http://10.224.10.13'
+[2025-10-20 15:30:25] Payload recebido (cru): {"name_1":"formulario","checkbox_1":"two","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/3BmLJ1FBL9wy-boletim_20250807_0001.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-20 12:30:25"}
+[2025-10-20 15:30:25] Payload decodificado: Array
+(
+    [name_1] => formulario
+    [checkbox_1] => two
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/3BmLJ1FBL9wy-boletim_20250807_0001.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-20 12:30:25
+)
+
+[2025-10-20 15:30:25] Campos extraídos -> Nome: formulario; Categoria: two; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/3BmLJ1FBL9wy-boletim_20250807_0001.pdf
+[2025-10-20 15:30:25] Documento criado com ID=456 e título='formulario'
+[2025-10-20 15:30:25] Documento vinculado ao attachment ID=455 (type=file)
+[2025-10-20 15:30:25] Categoria 'two' atribuída ao documento ID=456
+[2025-10-20 15:35:19] Payload recebido (cru): {"name_1":"regimentos","checkbox_1":"one","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/E622iEYKqDP3-A-igreja-nao-conivente-com-a-mentira_20250812_0001.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-20 12:35:19"}
+[2025-10-20 15:35:19] Payload decodificado: Array
+(
+    [name_1] => regimentos
+    [checkbox_1] => one
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/E622iEYKqDP3-A-igreja-nao-conivente-com-a-mentira_20250812_0001.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-20 12:35:19
+)
+
+[2025-10-20 15:35:19] Campos extraídos -> Nome: regimentos; Categoria: one; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/E622iEYKqDP3-A-igreja-nao-conivente-com-a-mentira_20250812_0001.pdf
+[2025-10-20 15:35:19] [Bloqueio fantasma] Nenhum arquivo enviado. Operação cancelada.
+[2025-10-20 15:53:27] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-20 12:53:27"}
+[2025-10-20 15:53:27] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => http://10.224.10.13
+            [file_path] => /usr/local/www/wordpress/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-20 12:53:27
+)
+
+[2025-10-20 15:53:27] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: http://10.224.10.13
+[2025-10-20 15:53:27] [Bloqueio fantasma] Nenhum arquivo válido enviado. Operação cancelada. Nome='name' | Arquivo='http://10.224.10.13'
+[2025-10-20 15:54:09] Payload recebido (cru): {"name_1":"regimentos","checkbox_1":"Recursos-Humanos","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/cH49YOpdT9Of-abastecimento-de-agua.docx","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-20 12:54:09"}
+[2025-10-20 15:54:09] Payload decodificado: Array
+(
+    [name_1] => regimentos
+    [checkbox_1] => Recursos-Humanos
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/cH49YOpdT9Of-abastecimento-de-agua.docx
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-20 12:54:09
+)
+
+[2025-10-20 15:54:09] Campos extraídos -> Nome: regimentos; Categoria: Recursos-Humanos; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/cH49YOpdT9Of-abastecimento-de-agua.docx
+[2025-10-20 15:54:09] Documento criado com ID=459 e título='regimentos'
+[2025-10-20 15:54:09] Documento vinculado ao attachment ID=458 (type=file)
+[2025-10-20 15:54:09] Categoria 'recursos-humanos' atribuída ao documento ID=459
+[2025-10-20 15:56:33] Payload recebido (cru): {"name_1":"comunicados","checkbox_1":"Comunicados","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/CgMlZVmPv4pt-calendario1.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-20 12:56:33"}
+[2025-10-20 15:56:33] Payload decodificado: Array
+(
+    [name_1] => comunicados
+    [checkbox_1] => Comunicados
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => http://10.224.10.13/?page_id=292
+    [render_id] => 0
+    [upload_1] => http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/CgMlZVmPv4pt-calendario1.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-10-20 12:56:33
+)
+
+[2025-10-20 15:56:33] Campos extraídos -> Nome: comunicados; Categoria: Comunicados; Arquivo: http://10.224.10.13/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/CgMlZVmPv4pt-calendario1.pdf
+[2025-10-20 15:56:33] Documento criado com ID=461 e título='comunicados'
+[2025-10-20 15:56:33] Documento vinculado ao attachment ID=460 (type=file)
+[2025-10-20 15:56:33] Categoria 'comunicados' atribuída ao documento ID=461
+[2025-11-12 09:03:00] Método não permitido
+[2025-11-12 09:25:15] Método não permitido
+[2025-11-12 10:25:51] Método não permitido
+[2025-11-12 13:04:41] Método não permitido
+[2025-11-12 13:09:12] Payload recebido (cru): 
+[2025-11-12 13:09:12] Payload decodificado: 
+[2025-11-12 13:09:12] Campos extraídos -> Nome: ; Categoria: ; Arquivo: 
+[2025-11-12 13:09:12] [Bloqueio fantasma] Nenhum arquivo válido enviado. Operação cancelada. Nome='' | Arquivo=''
+[2025-11-12 13:11:48] Payload recebido (cru): name_1=test&checkbox_1=cat&upload_1=http://exemplo.com/arquivo.pdf
+[2025-11-12 13:11:48] Payload decodificado: 
+[2025-11-12 13:11:48] Campos extraídos -> Nome: ; Categoria: ; Arquivo: 
+[2025-11-12 13:11:48] [Bloqueio fantasma] Nenhum arquivo válido enviado. Operação cancelada. Nome='' | Arquivo=''
+[2025-11-12 13:18:47] Payload recebido (cru): name_1=test&checkbox_1=cat&upload_1=http://exemplo.com/arquivo.pdf
+[2025-11-12 13:18:47] Payload decodificado: 
+[2025-11-12 13:18:47] Campos extraídos -> Nome: ; Categoria: ; Arquivo: 
+[2025-11-12 13:18:47] [Bloqueio fantasma] Nenhum arquivo válido enviado. Operação cancelada. Nome='' | Arquivo=''
+[2025-11-12 13:19:48] Payload recebido (cru): name_1=test&checkbox_1=cat&upload_1=http://exemplo.com/arquivo.pdf
+[2025-11-12 13:19:48] Payload decodificado: 
+[2025-11-12 13:19:48] Campos extraídos -> Nome: ; Categoria: ; Arquivo: 
+[2025-11-12 13:19:48] [Bloqueio fantasma] Nenhum arquivo válido enviado. Operação cancelada. Nome='' | Arquivo=''
+[2025-11-12 16:16:20] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"https:\/\/intranet.cultura.local","file_path":"\/usr\/local\/www\/nginx\/intranet.cultura.local\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-11-12 16:16:20"}
+[2025-11-12 16:16:20] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => https://intranet.cultura.local
+            [file_path] => /usr/local/www/nginx/intranet.cultura.local/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-12 16:16:20
+)
+
+[2025-11-12 16:16:20] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: https://intranet.cultura.local
+[2025-11-12 16:16:20] [Bloqueio fantasma] Nenhum arquivo válido enviado. Operação cancelada. Nome='name' | Arquivo='https://intranet.cultura.local'
+[2025-11-12 16:17:29] Payload recebido (cru): {"name_1":"Regimento Interno","checkbox_1":"one","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/?page_id=292","render_id":"0","form_uid":"6914dd3a7a717","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/ZJ8dLH6rcMGH-DEWEY-NIPPERT-AMES-REGIMENTO-INTERNO-2024.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-11-12 16:17:29"}
+[2025-11-12 16:17:29] Payload decodificado: Array
+(
+    [name_1] => Regimento Interno
+    [checkbox_1] => one
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/?page_id=292
+    [render_id] => 0
+    [form_uid] => 6914dd3a7a717
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/ZJ8dLH6rcMGH-DEWEY-NIPPERT-AMES-REGIMENTO-INTERNO-2024.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-12 16:17:29
+)
+
+[2025-11-12 16:17:29] Campos extraídos -> Nome: Regimento Interno; Categoria: one; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/ZJ8dLH6rcMGH-DEWEY-NIPPERT-AMES-REGIMENTO-INTERNO-2024.pdf
+[2025-11-12 19:17:29] Documento criado com ID=588 e título='Regimento Interno'
+[2025-11-12 19:17:29] Documento vinculado ao attachment ID=587 (type=file)
+[2025-11-12 19:17:29] Categoria 'one' atribuída ao documento ID=588
+[2025-11-12 16:28:01] Payload recebido (cru): {"name_1":"Regimento Interno","checkbox_1":"one","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/?page_id=292","render_id":"0","form_uid":"6914dfb5eec94","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/p4p6Pocp3iG3-REGIMENTO-INTERNO.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-11-12 16:28:01"}
+[2025-11-12 16:28:01] Payload decodificado: Array
+(
+    [name_1] => Regimento Interno
+    [checkbox_1] => one
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/?page_id=292
+    [render_id] => 0
+    [form_uid] => 6914dfb5eec94
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/p4p6Pocp3iG3-REGIMENTO-INTERNO.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-12 16:28:01
+)
+
+[2025-11-12 16:28:01] Campos extraídos -> Nome: Regimento Interno; Categoria: one; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/p4p6Pocp3iG3-REGIMENTO-INTERNO.pdf
+[2025-11-12 19:28:01] Documento criado com ID=590 e título='Regimento Interno'
+[2025-11-12 19:28:01] Documento vinculado ao attachment ID=589 (type=file)
+[2025-11-12 19:28:01] Categoria 'one' atribuída ao documento ID=590
+[2025-11-14 13:09:02] WEBHOOK INVOKED
+[2025-11-14 13:09:02] Payload raw: 
+[2025-11-14 13:09:02] Data array: 
+[2025-11-14 13:09:02] Método não permitido
+[2025-11-14 13:27:15] WEBHOOK INVOKED
+[2025-11-14 13:27:15] Payload raw: 
+[2025-11-14 13:27:15] Data array: 
+[2025-11-14 13:27:15] Método não permitido
+[2025-11-14 13:27:16] WEBHOOK INVOKED
+[2025-11-14 13:27:16] Payload raw: 
+[2025-11-14 13:27:16] Data array: 
+[2025-11-14 13:27:16] Método não permitido
+[2025-11-14 13:33:46] HEADERS: Array
+(
+    [Cookie] => wp-settings-1=libraryContent%3Dbrowse%26editor%3Dhtml; wp-settings-time-1=1761759111; wordpress_test_cookie=WP%20Cookie%20check; wordpress_logged_in_aaedf4d5c37519e8d4101b00bc0873c5=elisson.maia%7C1763307852%7CVdWl4WYm5FySCuIJSoAd0wBHG0HoO5kdw8BS4unP9SA%7C9fca498d31687224ed266504f6cada35b04c6d804bf36157e6c19d0eb73d9fe9; wp-settings-9=libraryContent%3Dbrowse%26editor%3Dtinymce; wp-settings-time-9=1763135063
+    [Accept-Language] => pt-BR,pt;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6,pt-PT;q=0.5
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-User] => ?1
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+    [Upgrade-Insecure-Requests] => 1
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua] => "Chromium";v="142", "Microsoft Edge";v="142", "Not_A Brand";v="99"
+    [Connection] => keep-alive
+    [Host] => intranet.cultura.local
+    [Authorization] => 
+    [Content-Length] => 
+    [Content-Type] => 
+)
+
+[2025-11-14 13:33:46] FILES: Array
+(
+)
+
+[2025-11-14 13:33:46] WEBHOOK INVOKED
+[2025-11-14 13:33:46] Payload raw: 
+[2025-11-14 13:33:46] Data array: 
+[2025-11-14 13:33:46] Método não permitido
+[2025-11-14 15:02:03] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 330
+    [X-Hook-Test] => true
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.8.3; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+    [Authorization] => 
+)
+
+[2025-11-14 15:02:03] FILES: Array
+(
+)
+
+[2025-11-14 15:02:03] WEBHOOK INVOKED
+[2025-11-14 15:02:03] Payload raw: 
+[2025-11-14 15:02:03] Data array: 
+[2025-11-14 15:02:03] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"https:\/\/intranet.cultura.local","file_path":"\/usr\/local\/www\/nginx\/intranet.cultura.local\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-11-14 15:02:03"}
+[2025-11-14 15:02:03] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => https://intranet.cultura.local
+            [file_path] => /usr/local/www/nginx/intranet.cultura.local/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-14 15:02:03
+)
+
+[2025-11-14 15:02:03] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: https://intranet.cultura.local
+[2025-11-14 15:02:03] [Bloqueio fantasma] Nenhum arquivo válido enviado. Operação cancelada. Nome='name' | Arquivo='https://intranet.cultura.local'
+[2025-11-14 15:05:07] HEADERS: Array
+(
+    [Cookie] => wp-settings-1=libraryContent%3Dbrowse%26editor%3Dhtml; wp-settings-time-1=1761759111; wordpress_test_cookie=WP%20Cookie%20check; wordpress_logged_in_aaedf4d5c37519e8d4101b00bc0873c5=elisson.maia%7C1763307852%7CVdWl4WYm5FySCuIJSoAd0wBHG0HoO5kdw8BS4unP9SA%7C9fca498d31687224ed266504f6cada35b04c6d804bf36157e6c19d0eb73d9fe9; wp-settings-9=libraryContent%3Dbrowse%26editor%3Dtinymce; wp-settings-time-9=1763135063
+    [Accept-Language] => pt-BR,pt;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6,pt-PT;q=0.5
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-User] => ?1
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+    [Upgrade-Insecure-Requests] => 1
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua] => "Chromium";v="142", "Microsoft Edge";v="142", "Not_A Brand";v="99"
+    [Cache-Control] => max-age=0
+    [Connection] => keep-alive
+    [Host] => intranet.cultura.local
+    [Authorization] => 
+    [Content-Length] => 
+    [Content-Type] => 
+)
+
+[2025-11-14 15:05:07] FILES: Array
+(
+)
+
+[2025-11-14 15:05:07] WEBHOOK INVOKED
+[2025-11-14 15:05:07] Payload raw: 
+[2025-11-14 15:05:07] Data array: 
+[2025-11-14 15:05:07] Método não permitido
+[2025-11-14 15:05:41] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 503
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.8.3; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+    [Authorization] => 
+)
+
+[2025-11-14 15:05:41] FILES: Array
+(
+)
+
+[2025-11-14 15:05:41] WEBHOOK INVOKED
+[2025-11-14 15:05:41] Payload raw: 
+[2025-11-14 15:05:41] Data array: 
+[2025-11-14 15:05:41] Payload recebido (cru): {"name_1":"Regimento Interno","checkbox_1":"one","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/?page_id=292","render_id":"0","form_uid":"69176f3b7820e","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/wsUd3c4I9Uzh-1909-da-13-as-18.txt","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-11-14 15:05:41"}
+[2025-11-14 15:05:41] Payload decodificado: Array
+(
+    [name_1] => Regimento Interno
+    [checkbox_1] => one
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/?page_id=292
+    [render_id] => 0
+    [form_uid] => 69176f3b7820e
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/wsUd3c4I9Uzh-1909-da-13-as-18.txt
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-14 15:05:41
+)
+
+[2025-11-14 15:05:41] Campos extraídos -> Nome: Regimento Interno; Categoria: one; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/wsUd3c4I9Uzh-1909-da-13-as-18.txt
+[2025-11-14 18:05:42] Documento criado com ID=621 e título='Regimento Interno'
+[2025-11-14 18:05:42] Documento vinculado ao attachment ID=620 (type=file)
+[2025-11-14 18:05:42] Categoria 'one' atribuída ao documento ID=621
+[2025-11-14 15:34:26] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 504
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.8.3; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+    [Authorization] => 
+)
+
+[2025-11-14 15:34:26] FILES: Array
+(
+)
+
+[2025-11-14 15:34:26] WEBHOOK INVOKED
+[2025-11-14 15:34:26] Payload raw: 
+[2025-11-14 15:34:26] Data array: 
+[2025-11-14 15:34:26] Payload recebido (cru): {"name_1":"Regimento Interno","checkbox_1":"one","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/?page_id=292","render_id":"0","form_uid":"691775f15ba75","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/w34gcIw4M9WO-REGIMENTO-INTERNO.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-11-14 15:34:26"}
+[2025-11-14 15:34:26] Payload decodificado: Array
+(
+    [name_1] => Regimento Interno
+    [checkbox_1] => one
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/?page_id=292
+    [render_id] => 0
+    [form_uid] => 691775f15ba75
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/w34gcIw4M9WO-REGIMENTO-INTERNO.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-14 15:34:26
+)
+
+[2025-11-14 15:34:26] Campos extraídos -> Nome: Regimento Interno; Categoria: comunicados; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/w34gcIw4M9WO-REGIMENTO-INTERNO.pdf
+[2025-11-14 18:34:26] Documento criado com ID=623 e título='Regimento Interno'
+[2025-11-14 18:34:26] Documento vinculado ao attachment ID=622 (type=file)
+[2025-11-14 18:34:26] Categoria 'comunicados' atribuída ao documento ID=623
+[2025-11-14 15:43:28] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 504
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.8.3; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+    [Authorization] => 
+)
+
+[2025-11-14 15:43:28] FILES: Array
+(
+)
+
+[2025-11-14 15:43:28] WEBHOOK INVOKED
+[2025-11-14 15:43:28] Payload raw: 
+[2025-11-14 15:43:28] Data array: 
+[2025-11-14 15:43:28] Payload recebido (cru): {"name_1":"Regimento Interno","checkbox_1":"one","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/?page_id=292","render_id":"0","form_uid":"69177820aab76","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/YjiCp1atO5RG-REGIMENTO-INTERNO.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-11-14 15:43:28"}
+[2025-11-14 15:43:28] Payload decodificado: Array
+(
+    [name_1] => Regimento Interno
+    [checkbox_1] => one
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/?page_id=292
+    [render_id] => 0
+    [form_uid] => 69177820aab76
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/YjiCp1atO5RG-REGIMENTO-INTERNO.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-14 15:43:28
+)
+
+[2025-11-14 15:43:28] Campos extraídos -> Nome: Regimento Interno; Categoria: regimentos; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/YjiCp1atO5RG-REGIMENTO-INTERNO.pdf
+[2025-11-14 18:43:29] Documento criado com ID=625 e título='Regimento Interno'
+[2025-11-14 18:43:29] Documento vinculado ao attachment ID=624 (type=file)
+[2025-11-14 18:43:29] Categoria 'regimentos' atribuída ao documento ID=625
+[2025-11-14 16:34:39] HEADERS: Array
+(
+    [Cookie] => wp-settings-1=libraryContent%3Dbrowse%26editor%3Dhtml; wp-settings-time-1=1761759111; wordpress_test_cookie=WP%20Cookie%20check; wordpress_logged_in_aaedf4d5c37519e8d4101b00bc0873c5=elisson.maia%7C1763307852%7CVdWl4WYm5FySCuIJSoAd0wBHG0HoO5kdw8BS4unP9SA%7C9fca498d31687224ed266504f6cada35b04c6d804bf36157e6c19d0eb73d9fe9; wp-settings-9=libraryContent%3Dbrowse%26editor%3Dtinymce; wp-settings-time-9=1763135063
+    [Accept-Language] => pt-BR,pt;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6,pt-PT;q=0.5
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-User] => ?1
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+    [Upgrade-Insecure-Requests] => 1
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua] => "Chromium";v="142", "Microsoft Edge";v="142", "Not_A Brand";v="99"
+    [Cache-Control] => max-age=0
+    [Connection] => keep-alive
+    [Host] => intranet.cultura.local
+    [Content-Length] => 
+    [Content-Type] => 
+)
+
+[2025-11-14 16:34:39] FILES: Array
+(
+)
+
+[2025-11-14 16:34:39] WEBHOOK INVOKED
+[2025-11-14 16:34:39] Payload raw: 
+[2025-11-14 16:34:39] Data array: 
+[2025-11-14 16:34:39] Método não permitido
+[2025-11-14 16:36:49] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 505
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.8.3; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+)
+
+[2025-11-14 16:36:49] FILES: Array
+(
+)
+
+[2025-11-14 16:36:49] WEBHOOK INVOKED
+[2025-11-14 16:36:49] Payload raw: 
+[2025-11-14 16:36:49] Data array: 
+[2025-11-14 16:36:49] Payload recebido (cru): {"name_1":"Teste","checkbox_1":"Recursos-Humanos","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/?page_id=292","render_id":"0","form_uid":"69177b9f1821b","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/JvqTLyyccumc-GESTOR-DE-PROJETO.txt","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-11-14 16:36:49"}
+[2025-11-14 16:36:49] Payload decodificado: Array
+(
+    [name_1] => Teste
+    [checkbox_1] => Recursos-Humanos
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/?page_id=292
+    [render_id] => 0
+    [form_uid] => 69177b9f1821b
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/JvqTLyyccumc-GESTOR-DE-PROJETO.txt
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-14 16:36:49
+)
+
+[2025-11-14 16:36:49] Campos extraídos -> Nome: Teste; Categoria: Recursos-Humanos; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/JvqTLyyccumc-GESTOR-DE-PROJETO.txt
+[2025-11-14 19:36:50] Documento criado com ID=629 e título='Teste'
+[2025-11-14 19:36:50] Documento vinculado ao attachment ID=628 (type=file)
+[2025-11-14 19:36:50] Categoria 'recursos-humanos' atribuída ao documento ID=629
+[2025-11-17 07:55:30] HEADERS: Array
+(
+    [Cookie] => wp-settings-1=libraryContent%3Dbrowse%26editor%3Dhtml; wp-settings-time-1=1761759111; wp-settings-9=libraryContent%3Dbrowse%26editor%3Dtinymce; wp-settings-time-9=1763135063; wordpress_test_cookie=WP%20Cookie%20check; wordpress_logged_in_aaedf4d5c37519e8d4101b00bc0873c5=elisson.maia%7C1763549718%7CNflg1gYiwRAaEornVxlO1B9plGZ9nncvKulbgvT20XU%7Cbb68113a0529314a77b265e1f750a6c45efd21147024e186f8b15fea825f3665; wp_lang=pt_BR
+    [Accept-Language] => pt-BR,pt;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6,pt-PT;q=0.5
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-User] => ?1
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+    [Upgrade-Insecure-Requests] => 1
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua] => "Chromium";v="142", "Microsoft Edge";v="142", "Not_A Brand";v="99"
+    [Connection] => keep-alive
+    [Host] => intranet.cultura.local
+    [Content-Length] => 
+    [Content-Type] => 
+)
+
+[2025-11-17 07:55:30] FILES: Array
+(
+)
+
+[2025-11-17 07:55:30] WEBHOOK INVOKED
+[2025-11-17 07:55:30] Payload raw: 
+[2025-11-17 07:55:30] Data array: 
+[2025-11-17 07:55:30] Método não permitido
+[2025-11-19 14:36:58] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 330
+    [X-Hook-Test] => true
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.8.3; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+)
+
+[2025-11-19 14:36:58] FILES: Array
+(
+)
+
+[2025-11-19 14:36:58] WEBHOOK INVOKED
+[2025-11-19 14:36:58] Payload raw: 
+[2025-11-19 14:36:58] Data array: 
+[2025-11-19 14:36:58] Payload recebido (cru): {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"https:\/\/intranet.cultura.local","file_path":"\/usr\/local\/www\/nginx\/intranet.cultura.local\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-11-19 14:36:58"}
+[2025-11-19 14:36:58] Payload decodificado: Array
+(
+    [name_1] => name
+    [checkbox_1] => Selecione a categoria do arquivo
+    [upload_1] => Array
+        (
+            [name] => Enviar arquivo
+            [type] => image/png
+            [size] => 0
+            [file_url] => https://intranet.cultura.local
+            [file_path] => /usr/local/www/nginx/intranet.cultura.local/wp-content/uploads
+        )
+
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-19 14:36:58
+)
+
+[2025-11-19 14:36:58] Campos extraídos -> Nome: name; Categoria: Selecione a categoria do arquivo; Arquivo: https://intranet.cultura.local
+[2025-11-19 14:36:58] [Bloqueio fantasma] Nenhum arquivo válido enviado. Operação cancelada. Nome='name' | Arquivo='https://intranet.cultura.local'
+[2025-11-19 14:42:45] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 511
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.8.3; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+)
+
+[2025-11-19 14:42:45] FILES: Array
+(
+)
+
+[2025-11-19 14:42:45] WEBHOOK INVOKED
+[2025-11-19 14:42:45] Payload raw: 
+[2025-11-19 14:42:45] Data array: 
+[2025-11-19 14:42:45] Payload recebido (cru): {"name_1":"Testando regimento","checkbox_1":"regimentos","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/?page_id=292","render_id":"0","form_uid":"691e0170af5f5","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/PBDmN3Bbxr5A-1909-da-13-as-18.txt","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-11-19 14:42:45"}
+[2025-11-19 14:42:45] Payload decodificado: Array
+(
+    [name_1] => Testando regimento
+    [checkbox_1] => regimentos
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/?page_id=292
+    [render_id] => 0
+    [form_uid] => 691e0170af5f5
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/PBDmN3Bbxr5A-1909-da-13-as-18.txt
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-19 14:42:45
+)
+
+[2025-11-19 14:42:45] Campos extraídos -> Nome: Testando regimento; Categoria: regimentos; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/PBDmN3Bbxr5A-1909-da-13-as-18.txt
+[2025-11-19 17:42:45] Documento criado com ID=646 e título='Testando regimento'
+[2025-11-19 17:42:45] Documento vinculado ao attachment ID=645 (type=file)
+[2025-11-19 17:42:45] Categoria 'regimentos' atribuída ao documento ID=646
+[2025-11-19 14:43:41] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 526
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.8.3; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+)
+
+[2025-11-19 14:43:41] FILES: Array
+(
+)
+
+[2025-11-19 14:43:41] WEBHOOK INVOKED
+[2025-11-19 14:43:41] Payload raw: 
+[2025-11-19 14:43:41] Data array: 
+[2025-11-19 14:43:41] Payload recebido (cru): {"name_1":"testando formulario","checkbox_1":"formularios","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/?page_id=292","render_id":"0","form_uid":"691e01a7dd0dd","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/92S07O1sutKi-Configuracao-de-IP-do-Windows.txt","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-11-19 14:43:41"}
+[2025-11-19 14:43:41] Payload decodificado: Array
+(
+    [name_1] => testando formulario
+    [checkbox_1] => formularios
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/?page_id=292
+    [render_id] => 0
+    [form_uid] => 691e01a7dd0dd
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/92S07O1sutKi-Configuracao-de-IP-do-Windows.txt
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-19 14:43:41
+)
+
+[2025-11-19 14:43:41] Campos extraídos -> Nome: testando formulario; Categoria: formularios; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/92S07O1sutKi-Configuracao-de-IP-do-Windows.txt
+[2025-11-19 17:43:42] Documento criado com ID=648 e título='testando formulario'
+[2025-11-19 17:43:42] Documento vinculado ao attachment ID=647 (type=file)
+[2025-11-19 17:43:42] Categoria 'formularios' atribuída ao documento ID=648
+[2025-11-19 14:44:25] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 501
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.8.3; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+)
+
+[2025-11-19 14:44:25] FILES: Array
+(
+)
+
+[2025-11-19 14:44:25] WEBHOOK INVOKED
+[2025-11-19 14:44:25] Payload raw: 
+[2025-11-19 14:44:25] Data array: 
+[2025-11-19 14:44:25] Payload recebido (cru): {"name_1":"testando rh","checkbox_1":"rh","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/?page_id=292","render_id":"0","form_uid":"691e01da2d44a","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/GerkHSNwXJUt-Eventos-no-log-System.txt","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-11-19 14:44:24"}
+[2025-11-19 14:44:25] Payload decodificado: Array
+(
+    [name_1] => testando rh
+    [checkbox_1] => rh
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/?page_id=292
+    [render_id] => 0
+    [form_uid] => 691e01da2d44a
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/GerkHSNwXJUt-Eventos-no-log-System.txt
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-19 14:44:24
+)
+
+[2025-11-19 14:44:25] Campos extraídos -> Nome: testando rh; Categoria: rh; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/GerkHSNwXJUt-Eventos-no-log-System.txt
+[2025-11-19 17:44:25] Documento criado com ID=650 e título='testando rh'
+[2025-11-19 17:44:25] Documento vinculado ao attachment ID=649 (type=file)
+[2025-11-19 17:44:25] Categoria 'rh' atribuída ao documento ID=650
+[2025-11-19 14:45:24] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 499
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.8.3; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+)
+
+[2025-11-19 14:45:24] FILES: Array
+(
+)
+
+[2025-11-19 14:45:24] WEBHOOK INVOKED
+[2025-11-19 14:45:24] Payload raw: 
+[2025-11-19 14:45:24] Data array: 
+[2025-11-19 14:45:24] Payload recebido (cru): {"name_1":"testando financeiro","checkbox_1":"financeiro","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/?page_id=292","render_id":"0","form_uid":"691e020a3565d","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/BYVWAMIizgaq-ips.txt","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-11-19 14:45:24"}
+[2025-11-19 14:45:24] Payload decodificado: Array
+(
+    [name_1] => testando financeiro
+    [checkbox_1] => financeiro
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/?page_id=292
+    [render_id] => 0
+    [form_uid] => 691e020a3565d
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/BYVWAMIizgaq-ips.txt
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-19 14:45:24
+)
+
+[2025-11-19 14:45:24] Campos extraídos -> Nome: testando financeiro; Categoria: financeiro; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/BYVWAMIizgaq-ips.txt
+[2025-11-19 17:45:25] Documento criado com ID=652 e título='testando financeiro'
+[2025-11-19 17:45:25] Documento vinculado ao attachment ID=651 (type=file)
+[2025-11-19 17:45:25] Categoria 'financeiro' atribuída ao documento ID=652
+[2025-11-19 14:47:05] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 506
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.8.3; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+)
+
+[2025-11-19 14:47:05] FILES: Array
+(
+)
+
+[2025-11-19 14:47:05] WEBHOOK INVOKED
+[2025-11-19 14:47:05] Payload raw: 
+[2025-11-19 14:47:05] Data array: 
+[2025-11-19 14:47:05] Payload recebido (cru): {"name_1":"testando pedagogico","checkbox_1":"pedagogico","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/?page_id=292","render_id":"0","form_uid":"691e02527b1f7","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/4Rpquy3kflLS-todos_logs.txt","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-11-19 14:47:04"}
+[2025-11-19 14:47:05] Payload decodificado: Array
+(
+    [name_1] => testando pedagogico
+    [checkbox_1] => pedagogico
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/?page_id=292
+    [render_id] => 0
+    [form_uid] => 691e02527b1f7
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/4Rpquy3kflLS-todos_logs.txt
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-19 14:47:04
+)
+
+[2025-11-19 14:47:05] Campos extraídos -> Nome: testando pedagogico; Categoria: pedagogico; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/4Rpquy3kflLS-todos_logs.txt
+[2025-11-19 17:47:05] Documento criado com ID=654 e título='testando pedagogico'
+[2025-11-19 17:47:05] Documento vinculado ao attachment ID=653 (type=file)
+[2025-11-19 17:47:05] Categoria 'pedagogico' atribuída ao documento ID=654
+[2025-11-19 14:59:34] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 514
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.8.3; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+)
+
+[2025-11-19 14:59:34] FILES: Array
+(
+)
+
+[2025-11-19 14:59:34] WEBHOOK INVOKED
+[2025-11-19 14:59:34] Payload raw: 
+[2025-11-19 14:59:34] Data array: 
+[2025-11-19 14:59:34] Payload recebido (cru): {"name_1":"testando comunicados","checkbox_1":"comunicados","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/?page_id=292","render_id":"0","form_uid":"691e055fa62c8","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/dueXcyJ2iFOb-primeiro-comando.txt","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-11-19 14:59:33"}
+[2025-11-19 14:59:34] Payload decodificado: Array
+(
+    [name_1] => testando comunicados
+    [checkbox_1] => comunicados
+    [referer_url] => 
+    [_wp_http_referer] => /?page_id=292
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/?page_id=292
+    [render_id] => 0
+    [form_uid] => 691e055fa62c8
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/dueXcyJ2iFOb-primeiro-comando.txt
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-11-19 14:59:33
+)
+
+[2025-11-19 14:59:34] Campos extraídos -> Nome: testando comunicados; Categoria: comunicados; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/dueXcyJ2iFOb-primeiro-comando.txt
+[2025-11-19 17:59:34] Documento criado com ID=656 e título='testando comunicados'
+[2025-11-19 17:59:34] Documento vinculado ao attachment ID=655 (type=file)
+[2025-11-19 17:59:34] Categoria 'comunicados' atribuída ao documento ID=656
+[2025-12-03 15:42:59] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 520
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.9; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+)
+
+[2025-12-03 15:42:59] FILES: Array
+(
+)
+
+[2025-12-03 15:42:59] WEBHOOK INVOKED
+[2025-12-03 15:42:59] Payload raw: 
+[2025-12-03 15:42:59] Data array: 
+[2025-12-03 15:42:59] Payload recebido (cru): {"name_1":"Nova funcionalidade criada","checkbox_1":"comunicados","referer_url":"","_wp_http_referer":"\/documentos\/","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/documentos\/","render_id":"0","form_uid":"6930849cac2e2","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/k5W7q9PTQdu1-1909-da-13-as-18.txt","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-12-03 15:42:58"}
+[2025-12-03 15:42:59] Payload decodificado: Array
+(
+    [name_1] => Nova funcionalidade criada
+    [checkbox_1] => comunicados
+    [referer_url] => 
+    [_wp_http_referer] => /documentos/
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/documentos/
+    [render_id] => 0
+    [form_uid] => 6930849cac2e2
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/k5W7q9PTQdu1-1909-da-13-as-18.txt
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-12-03 15:42:58
+)
+
+[2025-12-03 15:42:59] Campos extraídos -> Nome: Nova funcionalidade criada; Categoria: comunicados; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/k5W7q9PTQdu1-1909-da-13-as-18.txt
+[2025-12-03 18:42:59] Documento criado com ID=777 e título='Nova funcionalidade criada'
+[2025-12-03 18:42:59] Documento vinculado ao attachment ID=776 (type=file)
+[2025-12-03 18:42:59] Categoria 'comunicados' atribuída ao documento ID=777
+[2025-12-03 15:50:01] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 510
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.9; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+)
+
+[2025-12-03 15:50:01] FILES: Array
+(
+)
+
+[2025-12-03 15:50:01] WEBHOOK INVOKED
+[2025-12-03 15:50:01] Payload raw: 
+[2025-12-03 15:50:01] Data array: 
+[2025-12-03 15:50:01] Payload recebido (cru): {"name_1":"Atestado m\u00e9dico","checkbox_1":"rh","referer_url":"","_wp_http_referer":"\/documentos\/","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/documentos\/","render_id":"0","form_uid":"69308630cb933","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/9hlIFbybi3Iz-boletim_20250807_0001.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-12-03 15:50:01"}
+[2025-12-03 15:50:01] Payload decodificado: Array
+(
+    [name_1] => Atestado médico
+    [checkbox_1] => rh
+    [referer_url] => 
+    [_wp_http_referer] => /documentos/
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/documentos/
+    [render_id] => 0
+    [form_uid] => 69308630cb933
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/9hlIFbybi3Iz-boletim_20250807_0001.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-12-03 15:50:01
+)
+
+[2025-12-03 15:50:01] Campos extraídos -> Nome: Atestado médico; Categoria: rh; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/9hlIFbybi3Iz-boletim_20250807_0001.pdf
+[2025-12-03 18:50:01] Documento criado com ID=779 e título='Atestado médico'
+[2025-12-03 18:50:01] Documento vinculado ao attachment ID=778 (type=file)
+[2025-12-03 18:50:01] Categoria 'rh' atribuída ao documento ID=779
+[2025-12-03 16:07:19] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 525
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.9; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+)
+
+[2025-12-03 16:07:19] FILES: Array
+(
+)
+
+[2025-12-03 16:07:19] WEBHOOK INVOKED
+[2025-12-03 16:07:19] Payload raw: {"name_1":"Requisi\u00e7\u00e3o de f\u00e9rias","checkbox_1":"rh","referer_url":"","_wp_http_referer":"\/documentos\/","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/documentos\/","render_id":"0","form_uid":"69308a491c9c5","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/hXnbQ14JmRIq-Eventos-no-log-System.txt","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-12-03 16:07:19"}
+[2025-12-03 16:07:19] Data array: Array
+(
+    [name_1] => Requisição de férias
+    [checkbox_1] => rh
+    [referer_url] => 
+    [_wp_http_referer] => /documentos/
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/documentos/
+    [render_id] => 0
+    [form_uid] => 69308a491c9c5
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/hXnbQ14JmRIq-Eventos-no-log-System.txt
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-12-03 16:07:19
+)
+
+[2025-12-03 16:07:19] Payload recebido (cru): {"name_1":"Requisi\u00e7\u00e3o de f\u00e9rias","checkbox_1":"rh","referer_url":"","_wp_http_referer":"\/documentos\/","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/documentos\/","render_id":"0","form_uid":"69308a491c9c5","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/hXnbQ14JmRIq-Eventos-no-log-System.txt","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-12-03 16:07:19"}
+[2025-12-03 16:07:19] Payload decodificado: Array
+(
+    [name_1] => Requisição de férias
+    [checkbox_1] => rh
+    [referer_url] => 
+    [_wp_http_referer] => /documentos/
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/documentos/
+    [render_id] => 0
+    [form_uid] => 69308a491c9c5
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/hXnbQ14JmRIq-Eventos-no-log-System.txt
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2025-12-03 16:07:19
+)
+
+[2025-12-03 16:07:19] Campos extraídos -> Nome: Requisição de férias; Categoria: rh; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/hXnbQ14JmRIq-Eventos-no-log-System.txt
+[2025-12-03 19:07:19] Documento criado com ID=782 e título='Requisição de férias'
+[2025-12-03 19:07:19] Documento vinculado ao attachment ID=781 (type=file)
+[2025-12-03 19:07:19] Categoria 'rh' atribuída ao documento ID=782
+[2026-01-30 17:37:05] HEADERS: Array
+(
+    [Connection] => close
+    [Content-Length] => 511
+    [Content-Type] => application/json
+    [Accept] => application/json
+    [Accept-Encoding] => deflate, gzip, br, zstd
+    [User-Agent] => WordPress/6.9; https://intranet.cultura.local ForminatorWebhook/1.0
+    [Host] => intranet.cultura.local
+)
+
+[2026-01-30 17:37:05] FILES: Array
+(
+)
+
+[2026-01-30 17:37:05] WEBHOOK INVOKED
+[2026-01-30 17:37:05] Payload raw: {"name_1":"Regimento Interno","checkbox_1":"regimentos","referer_url":"","_wp_http_referer":"\/documentos\/","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/documentos\/","render_id":"0","form_uid":"697d15eb54dad","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/PqKkem6lBq1f-REGIMENTO-INTERNO.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2026-01-30 17:37:05"}
+[2026-01-30 17:37:05] Data array: Array
+(
+    [name_1] => Regimento Interno
+    [checkbox_1] => regimentos
+    [referer_url] => 
+    [_wp_http_referer] => /documentos/
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/documentos/
+    [render_id] => 0
+    [form_uid] => 697d15eb54dad
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/PqKkem6lBq1f-REGIMENTO-INTERNO.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2026-01-30 17:37:05
+)
+
+[2026-01-30 17:37:05] Payload recebido (cru): {"name_1":"Regimento Interno","checkbox_1":"regimentos","referer_url":"","_wp_http_referer":"\/documentos\/","page_id":"292","form_type":"default","current_url":"https:\/\/intranet.cultura.local\/documentos\/","render_id":"0","form_uid":"697d15eb54dad","upload_1":"https:\/\/intranet.cultura.local\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/PqKkem6lBq1f-REGIMENTO-INTERNO.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2026-01-30 17:37:05"}
+[2026-01-30 17:37:05] Payload decodificado: Array
+(
+    [name_1] => Regimento Interno
+    [checkbox_1] => regimentos
+    [referer_url] => 
+    [_wp_http_referer] => /documentos/
+    [page_id] => 292
+    [form_type] => default
+    [current_url] => https://intranet.cultura.local/documentos/
+    [render_id] => 0
+    [form_uid] => 697d15eb54dad
+    [upload_1] => https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/PqKkem6lBq1f-REGIMENTO-INTERNO.pdf
+    [_forminator_user_ip] => 
+    [form_title] => Upload de arquivos
+    [entry_time] => 2026-01-30 17:37:05
+)
+
+[2026-01-30 17:37:05] Campos extraídos -> Nome: Regimento Interno; Categoria: regimentos; Arquivo: https://intranet.cultura.local/wp-content/uploads/forminator/338_02f566143eb523666289bf13da9cee44/uploads/PqKkem6lBq1f-REGIMENTO-INTERNO.pdf
+[2026-01-30 20:37:05] Documento criado com ID=809 e título='Regimento Interno'
+[2026-01-30 20:37:05] Documento vinculado ao attachment ID=808 (type=file)
+[2026-01-30 20:37:05] Categoria 'regimentos' atribuída ao documento ID=809

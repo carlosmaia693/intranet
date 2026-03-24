@@ -1,0 +1,112 @@
+= 1.2.0 = 
+Release date 11 December 2025
+
+* Dev: Enhanced AJAX request security with proper nonce verification
+* Dev: Added input sanitization to prevent XSS attacks
+* Dev: Added premium options and changed the design structure
+* Dev: Updated internal libraries and tested up to WordPress 6.9
+* Fix: Fixed IDOR (Insecure Direct Object Reference) vulnerabilities
+
+= 1.1.7 = 
+Release date 27 October 2025
+
+* Dev: Updated internal libraries
+* Fix: Enhanced security for AJAX requests and adjusted post status handling
+
+= 1.1.6 = 
+Release date 08 October 2025
+
+* Dev: Updated internal libraries
+* Fix: Lazy loading did not working in block themes
+
+= 1.1.5 = 
+Release date 28 August 2025
+
+* Dev: Updated internal libraries and dependencies
+* Dev: Added translations for popular languages
+
+= 1.1.4 = 
+Release date 22 April 2025
+
+* Dev: Updated internal libraries and tested up to WordPress 6.8
+* Dev: Added JavaScript strings to the translation
+* Fix: `doc_category` attribute in the shortcode doesn't work with Lazy Loading
+
+= 1.1.3 = 
+Release date 27 February 2025
+
+* Dev: Updated internal libraries and tested up to WordPress 6.7.2
+* Fix: The free version should not register its classes when the pro version is activated
+* Fix: Search on click was not working for the links in the collapsed columns
+
+= 1.1.2 =
+Release date 26 November 2024
+
+* Dev: Tested up to WordPress 6.7.1
+* Dev: Updated the internal libraries
+
+= 1.1.1 =
+Release date 15 November 2024
+
+* Dev: Tested up to WordPress 6.7
+* Dev: Added the promo protect
+
+= 1.1.0 =
+Release date 10 September 2024
+
+* New: Added the link style option
+* New: Added the lazy load option
+* Dev: Added the E2E tests
+* Dev: Tested up to WordPress 6.6.1
+* Dev: Updated internal libraries
+
+= 1.0.7 =
+Release date 10 June 2024
+
+ * Dev: Tested up to WordPress 6.5
+ * Dev: Updated internal libraries
+ * Dev: Updated the classes to use barn2-lib 2.0
+ * Dev: Tested up to PHP 8.2
+ * Fix: Setup wizard runs after every activation
+
+= 1.0.6 =
+Release date 14 November 2023
+
+ * Tested up to WordPress 6.4
+ * Updated internal libraries
+
+= 1.0.5 =
+Release date 14 Aug 2023
+
+ * Update internal libraries
+ * Tested up to WordPress 6.3
+
+= 1.0.4 = 
+Release date 24 May 2024
+
+ * Dev: Updated webpack configuration 
+
+= 1.0.3 =
+Release date 17 October 2022
+
+ * Fix: The 'Documents' wp-admin menu would not be open when editing a category.
+ * Dev: Updated Barn2 libraries and dependencies.
+ * Dev: Tested up to WordPress 6.0.2.
+
+= 1.0.2 =
+Release date 9 May 2022
+
+ * Dev: Increased minimum rerquired WordPress version to 5.2.
+ * Dev: Updated Barn2 libraries and dependencies.
+ * Dev: Tested up to WordPress 6.0.1.
+
+= 1.0.1 =
+Release date 9 May 2022
+
+ * Dev: Updated Barn2 libraries and dependencies.
+ * Dev: Tested up to WordPress 5.9.3.
+
+= 1.0 =
+Release date 5 April 2022
+
+ * Initial release.

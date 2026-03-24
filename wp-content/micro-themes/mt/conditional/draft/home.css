@@ -1,0 +1,44 @@
+.wp-block {} /*  (.wp-block {} ensures MT files load in Gutenberg editor) */
+
+
+/*= Home ====================== */
+
+/** Home >> Uagb block 9987eef2 **/
+#post-159 .uagb-block-9987eef2 {
+	padding-top: 16px !important;
+}
+
+/** Home >> Wpem event filter version 2 search row **/
+#event_filters .wpem-event-filter-version-2-search-row {
+	display: none !important;
+}
+
+/** Home >> Widget title **/
+#post-159 .widget-title {
+	color: rgb(0, 1, 0) !important;
+	font-size: 34px !important;
+	font-weight: 400 !important;
+	text-transform: none !important;
+}
+
+/** Home >> Activity **/
+#post-159 .activity {
+	background-color: rgba(163, 37, 34, 0.07) !important;
+}
+
+/** Home >> Paragraph (#2) **/
+.activity p:nth-of-type(2) {
+	background-color: rgb(56, 134, 151) !important;
+}
+
+/** Home >> Footer **/
+#post-159 footer {
+	padding-top: 12px !important;
+}
+
+/** Home >> Wpem heading text **/
+.wpem-event-listing-header-title .wpem-heading-text {
+	font-size: 34px !important;
+	font-weight: 400 !important;
+}
+

@@ -1,0 +1,3160 @@
+# Translation of Plugins - WP Activity Log - Stable (latest release) in Portuguese (Brazil)
+# This file is distributed under the same license as the Plugins - WP Activity Log - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-09-22 19:39:05+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: pt_BR\n"
+"Project-Id-Version: Plugins - WP Activity Log - Stable (latest release)\n"
+
+#: classes/Views/Settings.php:1867
+msgid "Plugin settings have been reset."
+msgstr "As configurações do plugin foram redefinidas."
+
+#: classes/Views/Settings.php:1612
+msgid "Please save any changes before switching tabs."
+msgstr "Salve quaisquer alterações antes de alternar entre as abas."
+
+#: classes/Views/Settings.php:1499
+msgid "Are you sure you want to reset all the plugin settings to default? This action cannot be undone."
+msgstr "Tem certeza de que deseja redefinir todas as configurações do plugin para o padrão? Essa ação não pode ser desfeita."
+
+#: classes/Views/Settings.php:1414
+msgid "Use this button to <em>factory reset</em> the plugin. This means that all the configured settings will be reset to default and all email notifications, scheduled reports, external database / third party services connections, archiving and mirroring rule will be deleted. NOTE: the activity log data will not be purged. Use the setting below to purge the activity log."
+msgstr "Use este botão para <em>redefinir os padrões de fábrica</em> do plugin. Isso significa que todas as configurações definidas atualmente serão redefinidas para o padrão e todas as notificações de e-mail, relatórios agendados, banco de dados externo / conexões de serviços de terceiros, arquivamento e regra de espelhamento serão excluídos. NOTA: os dados do registro de atividades não serão eliminados. Use a configuração abaixo para limpar o registro de atividades."
+
+#: classes/WPSensors/Alerts/class-gravity-forms-custom-alerts.php:47
+msgid "Gravity Forms"
+msgstr "Gravity Forms"
+
+#: classes/ListAdminEvents/class-list-events.php:704
+msgid "Unregistered user"
+msgstr "Usuário não registrado"
+
+#: defaults.php:3454
+msgid "WordPress deleted tables"
+msgstr "Tabelas excluídas do WordPress"
+
+#: defaults.php:3430
+msgid "WordPress created tables"
+msgstr "Tabelas criadas no WordPress"
+
+#: defaults.php:3442
+msgid "WordPress modified tables structure"
+msgstr "WordPress modificou a estrutura de tabelas"
+
+#: defaults.php:954
+msgid "User removed relationship from a custom field value for a post"
+msgstr "Usuário removeu relacionamento de um valor de campo personalizado em um post"
+
+#: defaults.php:935
+msgid "Custom Fields (ACF)"
+msgstr "Campos personalizados (ACF)"
+
+#: defaults.php:939
+msgid "User added relationship to a custom field value for a post"
+msgstr "Usuário adicionou renacionamento a um valor de campo personalizado em um post"
+
+#. translators: %s: Directory path.
+#: classes/Helpers/class-settings-helper.php:1505
+msgid "Unable to create directory %s. Is its parent directory writable by the server?"
+msgstr "Não foi possível criar o diretório %s. Seu diretório ascendente pode ser gravado pelo servidor?"
+
+#: classes/Views/Settings.php:1906
+msgid "Activity log retention"
+msgstr "Retenção do registro de atividade"
+
+#: classes/Views/Settings.php:861
+msgid "Can also view events"
+msgstr "Também pode ver eventos"
+
+#: classes/Views/Settings.php:839
+msgid "Super administators only"
+msgstr "Apenas super administradores"
+
+#: classes/Views/Settings.php:840
+msgid "Super administators and site administrators"
+msgstr "Super administradores e administradores de site"
+
+#: classes/Views/Settings.php:856
+msgid "To allow someone who does not have an admin role to view the activity log, specify them in the below setting."
+msgstr "Para permitir que alguém que não tenha uma função de administrador visualize o registro de atividades, especifique-o na configuração abaixo."
+
+#: classes/Views/Settings.php:817
+msgid "By default only super administrators and the child sites' administrators can view the WordPress activity log. Though you can change this by using the setting below."
+msgstr "Por padrão, apenas superadministradores e administradores de sites filhos podem visualizar o registro de atividades do WordPress. Embora você possa alterar isso usando esta configuração."
+
+#: classes/Views/Settings.php:1189
+msgid "Install plugin now"
+msgstr "Instalar plugin"
+
+#: classes/Views/Settings.php:1199
+msgid "Configure how often file changes scan run and other settings from the"
+msgstr "Configure a frequência com que a verificação de alterações de arquivo é executada e outras configurações do"
+
+#: classes/Helpers/class-view-manager.php:145
+msgid "WP Activity Log requires Website File Changes Monitor 1.6.0. Please upgrade that plugin."
+msgstr "WP Activity Log requer o Website File Changes Monitor 1.6.0. Atualize esse plugin."
+
+#. translators: Learn more link.
+#: classes/Views/Settings.php:774
+msgid "By default only users with administrator role (single site) and super administrator role (multisite) can change the settings of the plugin. Though you can restrict the privileges to just your user - %s."
+msgstr "Por padrão, apenas usuários com função de administrador (site único) e função de superadministrador (multisite) podem alterar as configurações do plugin. Embora você possa restringir os privilégios apenas ao seu usuário - %s."
+
+#: classes/Views/Settings.php:213
+msgid "Current user is not allowed to save settings."
+msgstr "O usuário atual não tem permissão para salvar as configurações."
+
+#: classes/Views/Help.php:305
+msgid "Add an extra layer of security to your login pages with 2FA & require your users to use it."
+msgstr "Adicione uma camada extra de segurança às suas páginas de acesso com 2FA e exija que seus usuários a utilizem."
+
+#: classes/Views/Help.php:229
+msgid "Rate WP Activity Log"
+msgstr "Avalie o WP Activity Log"
+
+#: classes/Views/Help.php:225
+msgid "List of activity logs event IDs"
+msgstr "Lista de IDs de eventos de registros de atividades"
+
+#: classes/Views/AuditLog.php:858
+msgid "Thank you for using WP Activity Log"
+msgstr "Obrigado por usar o WP Activity Log"
+
+#: classes/Views/AuditLog.php:251
+msgid "Activity Log Viewer"
+msgstr "Visualizador do registro de atividades"
+
+#: classes/Views/AuditLog.php:220
+msgid "Help WP Activity Log improve."
+msgstr "Ajude a melhorar o WP Activity Log."
+
+#: classes/Controllers/class-constants.php:467 defaults.php:75
+msgid "Contact Support"
+msgstr "Contate o suporte"
+
+#: classes/Views/class-setup-wizard.php:332
+msgid "WP Activity Log &rsaquo; Setup Wizard"
+msgstr "WP Activity Log &rsaquo; Assistente de configuração"
+
+#. translators: 1 - mysqli error code, 2 - mysqli error message
+#: classes/Controllers/class-connection.php:268
+msgid "Code %1$d: %2$s"
+msgstr "Código %1$d: %2$s"
+
+#: classes/Controllers/class-constants.php:484
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:456
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2515
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2531
+#: defaults.php:101
+msgid "User profile page"
+msgstr "Página de perfil do usuário"
+
+#: classes/Controllers/class-constants.php:500 defaults.php:134
+msgid "View tag"
+msgstr "Ver tag"
+
+#: classes/Controllers/class-constants.php:463
+#: classes/Controllers/class-constants.php:464
+#: classes/Controllers/class-constants.php:465
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1748
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1775
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1790
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1805
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1820
+#: defaults.php:71
+msgid "View category"
+msgstr "Ver categoria"
+
+#: classes/Controllers/class-constants.php:498 defaults.php:130
+msgid "View the content changes"
+msgstr "Ver as mudanças de conteúdo"
+
+#: classes/Actions/class-plugin-installer.php:97
+msgid "Tried to install a zip or slug that was not in the allowed list"
+msgstr "Tentei instalar um zip ou slug que não estava na lista permitida"
+
+#. translators: 1 - an opening link tag, 2 - a closing link tag.
+#: classes/Views/class-setup-wizard.php:454
+msgid "You have reached an invaild step - %1$sreturn to the start of the wizard%2$s."
+msgstr "Você chegou a uma etapa inválida - %1$svolte ao início do assistente%2$s."
+
+#: classes/Controllers/class-alert-manager.php:1400
+msgid "Setting"
+msgstr "Configuração"
+
+#: classes/Controllers/class-alert-manager.php:1399
+#: classes/Controllers/class-constants.php:470
+#: classes/Writers/class-html-writer.php:479 defaults.php:79
+msgid "Comment"
+msgstr "Comentário"
+
+#: classes/Controllers/class-alert-manager.php:1398
+msgid "Tag"
+msgstr "Tag"
+
+#: classes/Controllers/class-alert-manager.php:1397
+msgid "File"
+msgstr "Arquivo"
+
+#: classes/Controllers/class-alert-manager.php:1396 defaults.php:924
+msgid "Post"
+msgstr "Post"
+
+#: classes/WPSensors/Helpers/class-bbpress-helper.php:55
+msgid "BBPress"
+msgstr "BBPress"
+
+#: classes/Controllers/class-alert-manager.php:1337
+msgid "Added"
+msgstr "Adicionado"
+
+#: classes/WPSensors/Helpers/class-yoast-seo-helper.php:42
+msgid "Yoast SEO Meta Box"
+msgstr "Yoast SEO Meta Box"
+
+#: classes/Controllers/class-alert-manager.php:1407
+msgid "Widget"
+msgstr "Widget"
+
+#: classes/Controllers/class-alert-manager.php:1406
+msgid "Custom Field"
+msgstr "Campo personalizado"
+
+#: classes/Controllers/class-alert-manager.php:1405
+msgid "Category"
+msgstr "Categoria"
+
+#: classes/Controllers/class-alert-manager.php:1404
+#: classes/WPSensors/Helpers/class-mainwp-server-helper.php:47
+msgid "MainWP"
+msgstr "MainWP"
+
+#: classes/Controllers/class-alert-manager.php:1403
+msgid "MainWP Network"
+msgstr "Rede MainWP"
+
+#: classes/Controllers/class-alert-manager.php:1409
+msgid "Theme"
+msgstr "Tema"
+
+#: classes/Controllers/class-alert-manager.php:1408
+msgid "Menu"
+msgstr "Menu"
+
+#: classes/Controllers/class-alert-manager.php:1401
+msgid "System Setting"
+msgstr "Configuração do sistema"
+
+#: classes/WPSensors/Alerts/class-wpforms-custom-alerts.php:47
+#: classes/WPSensors/Helpers/class-wpforms-helper.php:42
+msgid "WPForms"
+msgstr "WPForms"
+
+#: classes/Controllers/class-alert-manager.php:1322
+msgid "Login"
+msgstr "Acessar"
+
+#: classes/Controllers/class-alert-manager.php:1323
+msgid "Logout"
+msgstr "Sair"
+
+#: classes/Controllers/class-alert-manager.php:1327
+msgid "Uninstalled"
+msgstr "Desinstalado"
+
+#: classes/Controllers/class-alert-manager.php:1326
+#: classes/WPSensors/class-redirection-sensor.php:364
+#: classes/WPSensors/class-redirection-sensor.php:434
+#: classes/WPSensors/class-redirection-sensor.php:467
+msgid "Deactivated"
+msgstr "Desativado"
+
+#: classes/Controllers/class-alert-manager.php:1325
+#: classes/WPSensors/class-redirection-sensor.php:364
+#: classes/WPSensors/class-redirection-sensor.php:434
+#: classes/WPSensors/class-redirection-sensor.php:467
+msgid "Activated"
+msgstr "Ativado"
+
+#: classes/Controllers/class-alert-manager.php:1324
+#: classes/Views/AuditLog.php:758
+msgid "Installed"
+msgstr "Instalado"
+
+#: classes/Controllers/class-alert-manager.php:1431
+msgid "unknown object"
+msgstr "objeto desconhecido"
+
+#. Translators: Event ID
+#: classes/Controllers/class-alert-manager.php:726
+msgid "Event %s already registered with WP Activity Log."
+msgstr "Evento %s já registrado no WP Activity Log."
+
+#: classes/Controllers/class-alert-manager.php:1334
+msgid "Unapproved"
+msgstr "Rejeitado"
+
+#: classes/Controllers/class-alert-manager.php:1333
+msgid "Approved"
+msgstr "Aprovado"
+
+#: classes/Controllers/class-alert-manager.php:1332
+msgid "Published"
+msgstr "Publicado"
+
+#: classes/Controllers/class-alert-manager.php:1331
+msgid "Deleted"
+msgstr "Excluído"
+
+#: classes/Controllers/class-constants.php:419
+msgid "Info"
+msgstr "Informação"
+
+#: classes/Controllers/class-constants.php:177
+msgid "Informational"
+msgstr "Informativo"
+
+#: classes/Controllers/class-constants.php:170
+#: classes/Controllers/class-constants.php:418
+msgid "Low"
+msgstr "Baixa"
+
+#: classes/Controllers/class-constants.php:128
+#: classes/Controllers/class-constants.php:163
+#: classes/Controllers/class-constants.php:417
+msgid "Medium"
+msgstr "Média"
+
+#: classes/Controllers/class-constants.php:156
+#: classes/Controllers/class-constants.php:416
+msgid "High"
+msgstr "Alta"
+
+#: classes/Helpers/class-widget-manager.php:89
+#: classes/ListAdminEvents/class-list-events.php:290
+msgid "Event Type"
+msgstr "Tipo de evento"
+
+#: classes/Helpers/class-widget-manager.php:88
+#: classes/ListAdminEvents/class-list-events.php:289
+#: classes/notification/class-notification-helper.php:104
+msgid "Object"
+msgstr "Objeto"
+
+#: classes/ListAdminEvents/class-list-events.php:288
+msgid "IP"
+msgstr "IP"
+
+#: classes/ListAdminEvents/class-list-events.php:284 defaults.php:704
+#: defaults.php:719
+msgid "ID"
+msgstr "ID"
+
+#: classes/Controllers/class-alert-manager.php:1372
+msgid "unknown type"
+msgstr "tipo desconhecido"
+
+#: classes/Controllers/class-alert-manager.php:1349
+msgid "Duplicated"
+msgstr "Duplicado"
+
+#: classes/Controllers/class-alert-manager.php:1348
+msgid "Renamed"
+msgstr "Renomeado"
+
+#: classes/Controllers/class-alert-manager.php:1347
+msgid "Unblocked"
+msgstr "Desbloqueado"
+
+#: classes/Controllers/class-alert-manager.php:1346
+msgid "Removed"
+msgstr "Removido"
+
+#: classes/Controllers/class-alert-manager.php:1345
+msgid "Stopped"
+msgstr "Parado"
+
+#: classes/Controllers/class-alert-manager.php:1344
+msgid "Started"
+msgstr "Iniciado"
+
+#: classes/Controllers/class-alert-manager.php:1343
+msgid "Viewed"
+msgstr "Visto"
+
+#: classes/Controllers/class-alert-manager.php:1342
+msgid "Opened"
+msgstr "Aberto"
+
+#: classes/Controllers/class-alert-manager.php:1341
+msgid "Restored"
+msgstr "Restaurado"
+
+#: classes/Controllers/class-alert-manager.php:1340
+msgid "Uploaded"
+msgstr "Enviado"
+
+#: classes/Controllers/class-alert-manager.php:1339
+msgid "Blocked"
+msgstr "Bloqueado"
+
+#: classes/Controllers/class-alert-manager.php:1338
+msgid "Failed Login"
+msgstr "Acesso falhou"
+
+#: classes/Controllers/class-alert-manager.php:1330
+msgid "Modified"
+msgstr "Modificado"
+
+#: classes/Controllers/class-alert-manager.php:1329
+msgid "Created"
+msgstr "Criado"
+
+#: classes/Controllers/class-alert-manager.php:1328
+msgid "Updated"
+msgstr "Atualizado"
+
+#. Translators: %s: Home URL
+#: classes/Helpers/class-email-helper.php:62
+msgid "WP Activity Log plugin disabled on %s"
+msgstr "Plugin WP Activity Log desativado em %s"
+
+#: classes/class-wp-security-audit-log.php:916
+#: classes/Views/class-setup-wizard.php:300
+msgid "Install failed"
+msgstr "A instalação falhou"
+
+#: classes/class-wp-security-audit-log.php:915
+#: classes/Views/class-setup-wizard.php:299
+msgid "Extension activated"
+msgstr "Extensão ativada"
+
+#: classes/class-wp-security-audit-log.php:914
+#: classes/Views/class-setup-wizard.php:298
+msgid "Extension installed"
+msgstr "Extensão instalada"
+
+#: classes/class-wp-security-audit-log.php:913
+#: classes/Views/class-setup-wizard.php:297
+msgid "Already installed"
+msgstr "Já instalada"
+
+#: classes/class-wp-security-audit-log.php:912
+#: classes/Views/class-setup-wizard.php:296
+msgid "Installing, please wait"
+msgstr "Instalando, aguarde"
+
+#: classes/WPSensors/Alerts/class-yoast-custom-alerts.php:53
+msgid "Plugin Settings Changes"
+msgstr "Mudanças nas configurações do plugin"
+
+#: classes/WPSensors/Alerts/class-multisite-custom-alerts.php:44
+msgid "Multisite Network Sites"
+msgstr "Sites de rede multisite"
+
+#: defaults.php:3318
+msgid "Database Events"
+msgstr "Eventos de banco de dados"
+
+#: classes/notification/class-notification-helper.php:207
+#: classes/notification/class-notification-template.php:261 defaults.php:2810
+msgid "WordPress & System"
+msgstr "WordPress e sistema"
+
+#: defaults.php:2343
+msgid "Activity log plugin"
+msgstr "Activity log plugin"
+
+#: defaults.php:2871
+msgid "Advertising Extensions"
+msgstr "Extensões de publicidade"
+
+#: defaults.php:2876
+msgid "WordPress Site Settings"
+msgstr "Configurações do site WordPress"
+
+#: defaults.php:2311
+msgid "Themes on Multisite"
+msgstr "Temas em multisite"
+
+#: defaults.php:2358
+msgid "Reset the activity log plugin's settings to default."
+msgstr "Redefinir as configurações do plugin para o padrão."
+
+#: defaults.php:1999
+msgid "Multisite User Profiles"
+msgstr "Perfis de usuário multisite"
+
+#: defaults.php:1210
+msgid "New menu called %MenuName%."
+msgstr "Novo menu chamado %MenuName%."
+
+#: defaults.php:1690
+msgid "User Accounts"
+msgstr "Contas de usuário"
+
+#: defaults.php:624
+msgid "User enabled/disabled comments in a post"
+msgstr "Usuário ativou/desativou comentários em um post"
+
+#: defaults.php:167
+msgid "User Activity"
+msgstr "Atividade do usuário"
+
+#: defaults.php:166
+msgid "Users Logins & Sessions Events"
+msgstr "Eventos de acessos e sessões de usuários"
+
+#: classes/Controllers/class-constants.php:178
+msgid "Informational events."
+msgstr "Eventos informativos."
+
+#: classes/Controllers/class-constants.php:171
+msgid "Low severity events."
+msgstr "Eventos de baixa gravidade."
+
+#: classes/Controllers/class-constants.php:150
+msgid "Critical severity events."
+msgstr "Eventos de gravidade crítica."
+
+#: classes/Controllers/class-constants.php:157
+msgid "High severity events."
+msgstr "Eventos de alta gravidade."
+
+#: classes/Controllers/class-constants.php:164
+msgid "Medium severity events."
+msgstr "Eventos de gravidade média."
+
+#. Plugin Name of the plugin
+#: wp-security-audit-log.php classes/Controllers/class-alert-manager.php:1411
+#: classes/MainWPAddon/class-mainwp-addon.php:146
+msgid "WP Activity Log"
+msgstr "WP Activity Log"
+
+#: classes/ListAdminEvents/class-list-events.php:639
+msgid "Alert description not found."
+msgstr "Descrição do alerta não encontrada."
+
+#: classes/Controllers/class-alert.php:91
+msgid "Alert message not found."
+msgstr "Mensagem de alerta não encontrada."
+
+#: classes/Views/Settings.php:1082
+msgid "Show Milliseconds in list view"
+msgstr "Mostrar milissegundos na visualização de lista"
+
+#: classes/class-wp-security-audit-log.php:877
+msgid "You can enable this alert again from the Enable/Disable Alerts node in the plugin menu."
+msgstr "Você pode ativar esse alerta novamente em ativar/desativar alertas no menu do plugin."
+
+#: classes/class-wp-security-audit-log.php:839
+msgid "Excluded Objects"
+msgstr "Objetos excluídos"
+
+#: classes/Views/class-setup-wizard.php:208
+msgid "Log In"
+msgstr "Acessar"
+
+#: classes/Views/class-setup-wizard.php:213
+msgid "User Registrations"
+msgstr "Cadastros de usuário"
+
+#: classes/Controllers/class-alert-manager.php:1647
+#: classes/Views/ToggleAlerts.php:380
+msgid "Keep a log when a visitor registers a user on the website. Only enable this if you allow visitors to register as users on your website. User registration is disabled by default in WordPress."
+msgstr "Mantenha um registro quando um visitante cadastrar um usuário no site. Ative isso apenas se você permitir que os visitantes se cadastrem como usuários em seu site. O cadastro de usuário é desativado por padrão no WordPress."
+
+#: classes/Views/Help.php:334
+msgid "LEARN MORE"
+msgstr "Saiba mais"
+
+#: classes/Helpers/class-wp-helper.php:744
+#: classes/Helpers/class-wp-helper.php:756
+msgid "Unknown Site"
+msgstr "Site desconhecido"
+
+#: classes/Views/Help.php:323
+msgid "Our other WordPress plugins"
+msgstr "Nossos outros plugins WordPress"
+
+#: classes/Views/AuditLog.php:224
+msgid "No, thank you"
+msgstr "Não, obrigado"
+
+#: classes/Views/AuditLog.php:223
+msgid "Sure, opt-in"
+msgstr "Claro, aderir"
+
+#: classes/Controllers/class-connection.php:260
+msgid "Error establishing a database connection. DB username or password are not valid."
+msgstr "Erro ao estabelecer uma conexão com o banco de dados. Nome de usuário ou senha do banco de dados não são válidos."
+
+#: classes/Views/class-setup-wizard.php:472
+msgid "This wizard helps you configure the basic plugin settings. All these settings can be changed at a later stage from the plugin settings."
+msgstr "Este assistente ajuda você a efetuar as configurações básicas do plugin. Todas essas configurações podem ser alteradas em um estágio posterior a partir das configurações do plugin."
+
+#: classes/Views/Settings.php:1280
+msgid "You can exclude an individual IP address or a range of IP addresses. To exclude a range use the following format: [first IP]-[last octet of the last IP]. Example: 172.16.180.6-127."
+msgstr "Você pode excluir um endereço IP individual ou um intervalo de endereços IP. Para excluir um intervalo, use o seguinte formato: [primeiro IP]-[último octeto do último IP]. Exemplo: 172.16.180.6-127."
+
+#: classes/Views/AuditLog.php:121
+msgid "See who logged in on your site in real-time, generate reports, get SMS & email alerts of critical changes and more!"
+msgstr "Veja quem entrou em seu site em tempo real, gere relatórios, receba alertas por SMS e e-mail sobre mudanças críticas e muito mais!"
+
+#: classes/Views/AuditLog.php:118
+msgid "Upgrade to premium to get more out of your activity logs!"
+msgstr "Atualize para premium para aproveitar melhor seus registros de atividades!"
+
+#: classes/Views/AuditLog.php:117
+msgid "Instant SMS & email alerts, search & filters, reports, users sessions management and much more!"
+msgstr "SMS instantâneo e alertas por e-mail, pesquisa e filtros, relatórios, gerenciamento de sessões de usuários e muito mais!"
+
+#: classes/Views/AuditLog.php:122
+msgid "Unlock these and other powerful features with WP Activity Log Premium."
+msgstr "Desbloqueie esses e outros recursos poderosos com o WP Activity Log Premium."
+
+#. Translators: Number of sites
+#: classes/class-wp-security-audit-log.php:697
+msgid "The license is limited to %s sub-sites. You need to upgrade your license to cover all the sub-sites on this network."
+msgstr "A licença é limitada a %s sub-sites. Você precisa atualizar sua licença para atender todos os sub-sites nessa rede."
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:66
+msgid "User Profile"
+msgstr "Perfil de usuário"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2523
+msgid "User changed the shipping address details"
+msgstr "Usuário alterou detalhes do endereço de envio"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2507
+msgid "User changed the billing address details"
+msgstr "Usuário alterou detalhes do endereço de cobrança"
+
+#: defaults.php:259
+msgid "Switched to another user"
+msgstr "Alternado para outro usuário"
+
+#: classes/Views/Settings.php:413
+msgid "Send Message"
+msgstr "Enviar mensagem"
+
+#: classes/Views/Settings.php:353
+msgid "Message sent successfully."
+msgstr "Mensagem enviada com sucesso."
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1722
+msgid "User modified a shipping zone"
+msgstr "Usuário modificou uma zona de envio"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1702
+msgid "User modified shipping tax class"
+msgstr "Usuário modificou a classe de imposto sobre envio"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1692
+msgid "User modified tax calculation base"
+msgstr "Usuário modificou a base de cálculo do imposto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1682
+msgid "User modified prices with tax option"
+msgstr "Usuário modificou a opção dos preços com imposto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1712
+msgid "User enabled/disabled rounding of tax"
+msgstr "Usuário ativou/desativou arredondamento de imposto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2205
+msgid "A WooCommerce order has been placed"
+msgstr "Um pedido do WooCommerce foi colocado"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2082
+msgid "User changed the description of a coupon"
+msgstr "Usuário alterou a descrição de um cupom"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2112
+msgid "User renamed a WooCommerce coupon"
+msgstr "Usuário renomeou um cupom WooCommerce"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2260
+msgid "User permanently deleted a WooCommerce order"
+msgstr "Usuário deletou permanentemente um pedido WooCommerce"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2017
+msgid "User changed the coupon amount of a coupon"
+msgstr "Usuário alterou a Quantidade de um cupom"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1986
+msgid "User published a new coupon"
+msgstr "Usuário publicou um novo cupom"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1902
+msgid "User created a new attribute"
+msgstr "Usuário criou um novo atributo"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1914
+msgid "User deleted an attribute"
+msgstr "Usuário deletou um atributo"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1938
+msgid "User changed the name of an attribute"
+msgstr "Usuário alterou o nome de um atributo"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1926
+msgid "User changed the slug of an attribute"
+msgstr "Usuário alterou o slug de um atributo"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1951
+msgid "User changed the default sort order of an attribute"
+msgstr "Usuário alterou a ordem de classificação padrão de um atributo"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2220
+msgid "WooCommerce order status changed"
+msgstr "O status do pedido do WooCommerce mudou"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2234
+msgid "User moved a WooCommerce order to trash"
+msgstr "Usuário moveu um pedido WooCommerce para a lixeira"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2286
+msgid "User refunded a WooCommerce order"
+msgstr "Usuário reembolsou um pedido do WooCommerce"
+
+#: classes/WPSensors/class-woocommerce-sensor-helper-second.php:1461
+#: classes/WPSensors/class-woocommerce-sensor-helper-second.php:1462
+msgid "Visible"
+msgstr "Visível"
+
+#: classes/WPSensors/class-woocommerce-public-sensor.php:709
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:2504
+msgid "On backorder"
+msgstr "Em atraso"
+
+#: classes/Helpers/class-email-helper.php:65
+msgid "Hello admin,"
+msgstr "Olá admin,"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:963
+msgid "Set the attribute visibility of a product"
+msgstr "Definir a visibilidade do atributo de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1662
+msgid "User modified a payment gateway"
+msgstr "Usuário alterou um gateway de pagamento"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1650
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1651
+msgid "User disabled a payment gateway"
+msgstr "Usuário desativou um gateway de pagamento"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1768
+msgid "User changed the slug of a product category"
+msgstr "Usuário alterou o slug de uma categoria de produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1756
+msgid "User deleted a product category"
+msgstr "Usuário deletou uma categoria de produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1813
+msgid "User changed the name of a product category"
+msgstr "Usuário alterou o nome de uma categoria de produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2272
+msgid "User edited a WooCommerce order"
+msgstr "Usuário editou um pedido WooCommerce"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:60
+msgid "Attributes"
+msgstr "Atributos"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:62
+msgid "Coupons"
+msgstr "Cupons"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:64
+msgid "Orders"
+msgstr "Pedidos"
+
+#: classes/Views/Settings.php:558
+msgid "Update only on page refreshes"
+msgstr "Atualização apenas ao atualizar página"
+
+#: classes/Views/Settings.php:553
+msgid "Update in near real time"
+msgstr "Atualização em aproximadamente tempo real"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:946
+msgid "Deleted an attribute of a product"
+msgstr "Excluído um atributo de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1798
+msgid "User changed the display type of a product category"
+msgstr "Usuário alterou o Tipo de exibição de uma categoria de produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1783
+msgid "User changed the parent category of a product category"
+msgstr "Usuário alterou a categoria ascendente de uma categoria de produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2066
+msgid "User changed the usage limits settings of a coupon"
+msgstr "Usuário alterou as configurações de Limites de uso de um cupom"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2049
+msgid "User changed the usage restriction settings of a coupon"
+msgstr "Usuário alterou as configurações de Restrição de uso de um cupom"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2033
+msgid "User changed the coupon expire date of a coupon"
+msgstr "Usuário alterou a Data de expiração de um cupom"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:2001
+msgid "User changed the discount type of a coupon"
+msgstr "Usuário alterou o Tipo de desconto de um cupom"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1964
+msgid "User enabled/disabled the option Enable Archives of an attribute"
+msgstr "Usuário ativou/desativou a opção Ativar arquivos de um atributo"
+
+#: classes/WPSensors/class-woocommerce-sensor-helper-second.php:1461
+#: classes/WPSensors/class-woocommerce-sensor-helper-second.php:1462
+msgid "Non-Visible"
+msgstr "Invisível"
+
+#. Translators: 1. User display name, 2. Home URL, 3. Date and time
+#: classes/Helpers/class-email-helper.php:70
+msgid "This is a notification to let you know that the user %1$s has deactivated the plugin WP Activity Log on the website %2$s on %3$s."
+msgstr "Esta é uma notificação para informar que o usuário %1$s desativou o plugin WP Activity Log no site %2$s em %3$s."
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:253
+msgid "User modified the product"
+msgstr "Usuário modificou o produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:372
+msgid "User renamed a product"
+msgstr "Usuário renomeou um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:561
+msgid "User changed the catalog visibility of a product"
+msgstr "Usuário alterou a visibilidade de catálogo de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:578
+msgid "User changed the setting Featured Product of a product"
+msgstr "Usuário alterou a configuração 'Produto em destaque' de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:594
+msgid "User changed the Allow Backorders setting of a product"
+msgstr "Usuário alterou a configuração 'Permitir atrasos' de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:611
+msgid "User added/removed products to upsell of a product"
+msgstr "Usuário adicionou/removeu produtos para incrementar venda de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:628
+msgid "User added/removed products to cross-sells of a product"
+msgstr "Usuário adicionou/removeu produtos para venda cruzada de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:895
+msgid "Added a new attribute of a product"
+msgstr "Adicionado um novo atributo de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:912
+msgid "Modified the value of an attribute of a product"
+msgstr "Modificado o valor de um atributo de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:930
+msgid "Changed the name of an attribute of a product"
+msgstr "Alterado o nome de um atributo de um produto"
+
+#: classes/Controllers/class-cron-jobs.php:275
+msgid "Every 15 minutes"
+msgstr "A cada 15 minutos"
+
+#: classes/Controllers/class-cron-jobs.php:263
+msgid "Every 6 hours"
+msgstr "A cada 6 horas"
+
+#: classes/Views/Settings.php:797
+msgid "All superadmins"
+msgstr "Todos os super administradores"
+
+#: defaults.php:1607
+msgid "Modified the content of draft page %PostTitle%.%RevisionLink% %EditorLinkPage%."
+msgstr "Modificado o conteúdo da página de rascunho %PostTitle%.%RevisionLink% %EditorLinkPage%."
+
+#: defaults.php:1434
+msgid "Modified the content of the draft post %PostTitle%.%RevisionLink% %EditorLinkPost%."
+msgstr "Conteúdo modificado do post de rascunho %PostTitle%.%RevisionLink% %EditorLinkPost%."
+
+#: defaults.php:1595
+msgid "Changed the custom field name from %MetaKeyOld% to %MetaKeyNew% in the page %PostTitle% %EditorLinkPage%.<br>%MetaLink%."
+msgstr "Alterado o nome do campo personalizado de %MetaKeyOld% para %MetaKeyNew% na página %PostTitle% %EditorLinkPage%.<br>%MetaLink%."
+
+#: defaults.php:1583
+msgid "Modified the value of the custom field %MetaKey% from %MetaValueOld% to %MetaValueNew% in the page %PostTitle% %EditorLinkPage%.<br>%MetaLink%."
+msgstr "Modificado o valor do campo personalizado %MetaKey% de %MetaValueOld% para %MetaValueNew% na página %PostTitle% %EditorLinkPage%.<br>%MetaLink%."
+
+#: defaults.php:1577
+msgid "Created a new custom field called %MetaKey% with value %MetaValue% in the page %PostTitle% %EditorLinkPage%.<br>%MetaLink%."
+msgstr "Criado um novo campo personalizado %MetaKey% com o valor %MetaValue% na página %PostTitle% %EditorLinkPage%.<br>%MetaLink%."
+
+#: defaults.php:1440
+msgid "Modified the content of the draft custom post type %PostTitle%.%EditorLinkPost%."
+msgstr "Conteúdo modificado do rascunho de tipo de post personalizado %PostTitle%.%EditorLinkPost%."
+
+#: defaults.php:1422
+msgid "Changed the custom field name from %MetaKeyOld% to %MetaKeyNew% in custom post %PostTitle% of type %PostType% %EditorLinkPost%.<br>%MetaLink%."
+msgstr "Alterado o nome do campo personalizado de %MetaKeyOld% para %MetaKeyNew% no post personalizado %PostTitle% do tipo %PostType% %EditorLinkPost%.<br>%MetaLink%."
+
+#: defaults.php:1416
+msgid "Deleted the custom field %MetaKey% with id %MetaID% from custom post %PostTitle% of type %PostType% %EditorLinkPost%.<br>%MetaLink%."
+msgstr "Excluído o campo personalizado %MetaKey% com id %MetaID% do post personalizado %PostTitle% do tipo %PostType% %EditorLinkPost%.<br>%MetaLink%."
+
+#: defaults.php:1410
+msgid "Modified the value of the custom field %MetaKey% from %MetaValueOld% to %MetaValueNew% in custom post %PostTitle% of type %PostType% %EditorLinkPost%.<br>%MetaLink%."
+msgstr "Modificado o valor do campo personalizado %MetaKey% de %MetaValueOld% para %MetaValueNew% no post personalizado %PostTitle% do tipo %PostType% %EditorLinkPost%.<br>%MetaLink%."
+
+#: defaults.php:1404
+msgid "Created a new custom field %MetaKey% with value %MetaValue% in custom post %PostTitle% of type %PostType%. %EditorLinkPost%.<br>%MetaLink%."
+msgstr "Criado um novo campo personalizado %MetaKey% com o valor %MetaValue% no post personalizado %PostTitle% do tipo %PostType%. %EditorLinkPost%.<br>%MetaLink%."
+
+#: defaults.php:1446
+msgid "Modified the content of post %PostTitle% which is submitted for review.%RevisionLink% %EditorLinkPost%."
+msgstr "Conteúdo modificado do post %PostTitle% que está enviado para revisão.%RevisionLink% %EditorLinkPost%."
+
+#: defaults.php:1589
+msgid "Deleted the custom field %MetaKey% with id %MetaID% from page %PostTitle% %EditorLinkPage%<br>%MetaLink%."
+msgstr "Excluído o campo personalizado %MetaKey% com ID %MetaID% da página %PostTitle% %EditorLinkPage%<br>%MetaLink%."
+
+#: defaults.php:1428
+msgid "Modified the content of the published custom post type %PostTitle%. Post URL is %PostUrl%. %EditorLinkPost%."
+msgstr "Modificado o conteúdo do tipo de post personalizado publicado %PostTitle%. O URL do post é %PostUrl%.%EditorLinkPost%."
+
+#: defaults.php:861
+msgid "User changed category slug"
+msgstr "Usuário alterou slug de categoria"
+
+#: defaults.php:849
+msgid "User changed category name"
+msgstr "Usuário alterou nome de categoria"
+
+#: classes/Controllers/class-alert-manager.php:771
+msgid "ERROR:"
+msgstr "ERRO:"
+
+#. Translators: 1.CSS classes, 2. Notice, 3. Contact us link
+#: classes/Controllers/class-alert-manager.php:769
+msgid "%4$s to help you solve this issue."
+msgstr "%4$s para ajudar você a resolver este problema."
+
+#: defaults.php:2367
+msgid "Purged the activity log"
+msgstr "Registro de atividades foi excluído"
+
+#: classes/Controllers/class-alert-manager.php:773
+msgid "Contact us"
+msgstr "Fale conosco"
+
+#: classes/Views/AuditLog.php:908
+msgid "You do not have sufficient permissions to dismiss this notice."
+msgstr "Você não tem permissão suficiente para dispensar esse aviso."
+
+#. translators: Max number of dashboard widget alerts.
+#: classes/Views/Settings.php:485
+msgid "The events widget displays the latest %d security events in the dashboard and the admin bar notification displays the latest event."
+msgstr "O widget de eventos exibe os %d eventos de segurança mais recentes no painel e a notificação na barra de administração exibe o evento mais recente."
+
+#: classes/Views/Settings.php:480
+msgid "Display latest events widget in Dashboard & Admin bar"
+msgstr "Exibir o widget de eventos mais recentes no painel e na barra de administração"
+
+#: classes/Controllers/class-alert-manager.php:766
+msgid "You have custom events that are using the same ID or IDs which are already registered in the plugin, so they have been disabled."
+msgstr "Você tem eventos personalizado que estão usando o mesmo ID ou IDs que já estão cadastrados no plugin, então estes foram desativados."
+
+#: defaults.php:2357
+msgid "Reset the plugin's settings to default"
+msgstr "Redefinir as configurações do plugin"
+
+#: defaults.php:2246
+msgid "Themes"
+msgstr "Temas"
+
+#: classes/WPSensors/class-yoast-seo-sensor.php:1829 defaults.php:792
+msgid "Categories"
+msgstr "Categorias"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:46
+msgid "Products"
+msgstr "Produtos"
+
+#: defaults.php:697
+msgid "Tags"
+msgstr "Tags"
+
+#: classes/MainWPAddon/class-mainwp-addon.php:393
+msgid "Plugin Settings"
+msgstr "Configurações do plugin"
+
+#: classes/WPSensors/Alerts/class-yoast-custom-alerts.php:48
+msgid "Post Changes"
+msgstr "Mudanças do post"
+
+#: classes/Views/ToggleAlerts.php:447
+msgid "Log Level Updated"
+msgstr "Nível de registro atualizado"
+
+#: classes/Views/class-setup-wizard.php:290
+msgid "Specified value in not an IP address."
+msgstr "Valor especificado não é um endereço IP."
+
+#. translators: Alerts log level.
+#: classes/Views/ToggleAlerts.php:451
+msgid "The %s log level has been successfully loaded and applied."
+msgstr "O nível de registro %s foi carregado e aplicado com sucesso."
+
+#: classes/Views/Settings.php:1442
+msgid "This option is enabled automatically when the plugin detects the MainWP Child plugin on the site. When this setting is enabled plugin access is restricted to the administrator who installs the plugin, the plugin is not shown in the list of installed plugins and no admin notifications are shown. Disable this option to change the plugin to the default setup."
+msgstr "Esta opção é ativada automaticamente ao detectar a presença do plugin MainWP Child ativado no site. Quando esta configuração é ativada, o acessso ao plugin é restrito ao administrador que instalou o plugin, e não é mostrado na lista de plugins instalados. Também nenhuma notificação administrativa é mostrada. Desative esta opção para alterar o plugin para a configuração padrão."
+
+#: classes/WPSensors/Alerts/class-yoast-custom-alerts.php:51
+msgid "Website Changes"
+msgstr "Mudanças no site"
+
+#: classes/Views/ToggleAlerts.php:455
+msgid "OK"
+msgstr "OK"
+
+#: classes/Views/Settings.php:1533
+msgid "MainWP Child plugin is not active on this website."
+msgstr "Plugin descendente do MainWP não está ativo neste site."
+
+#: defaults.php:2368
+msgid "Purged the activity log."
+msgstr "Eliminado o registro de atividades."
+
+#: classes/Views/Settings.php:377
+msgid "Old data successfully purged."
+msgstr "Dados antigos excluídos com sucesso."
+
+#: classes/Views/Settings.php:383
+msgid "No data is old enough to be purged."
+msgstr "Nenhum dado é antigo o bastante para ser eliminado."
+
+#: classes/Controllers/class-alert-manager.php:1412
+msgid "Multisite Network"
+msgstr "Rede Multisite"
+
+#: classes/Views/ToggleAlerts.php:210
+msgid "Third party plugins"
+msgstr "Plugins de terceiros"
+
+#: classes/Views/ToggleAlerts.php:189
+msgid "Basic"
+msgstr "Básico"
+
+#: classes/Views/ToggleAlerts.php:191
+msgid "Custom"
+msgstr "Personalizado"
+
+#: classes/Views/ToggleAlerts.php:190
+msgid "Geek"
+msgstr "Nerd"
+
+#: classes/Views/ToggleAlerts.php:221
+msgid "Log Level: "
+msgstr "Nível de registro:"
+
+#: classes/Views/class-setup-wizard.php:510
+#: classes/Views/class-setup-wizard.php:571
+#: classes/Views/class-setup-wizard.php:623
+#: classes/Views/class-setup-wizard.php:700
+#: classes/Views/class-setup-wizard.php:701
+#: classes/Views/class-setup-wizard.php:790
+#: classes/Views/class-setup-wizard.php:791
+msgid "Next"
+msgstr "Próximo"
+
+#: classes/Views/class-setup-wizard.php:681
+msgid "Keep all data."
+msgstr "Manter todos os dados."
+
+#: classes/Views/class-setup-wizard.php:481
+msgid "Exit Wizard"
+msgstr "Sair do Assistente"
+
+#: classes/Views/class-setup-wizard.php:353
+msgid "Close Wizard"
+msgstr "Fechar o Assistente"
+
+#: classes/Views/class-setup-wizard.php:228
+#: classes/Views/class-setup-wizard.php:894
+#: classes/Views/class-setup-wizard.php:895
+msgid "Finish"
+msgstr "Fim"
+
+#: classes/Views/class-setup-wizard.php:289
+msgid "Specified value in not a role."
+msgstr "Valor especificado não é uma função de usuário."
+
+#: classes/Views/class-setup-wizard.php:288
+msgid "Specified value in not a user."
+msgstr "Valor especificado não é um usuário."
+
+#: classes/Views/class-setup-wizard.php:218
+msgid "Log Retention"
+msgstr "Retenção de registros"
+
+#: classes/Views/Settings.php:1891
+msgid "Reset query failed."
+msgstr "Falha ao redefinir consulta."
+
+#: classes/Views/Settings.php:1889
+msgid "Tables has been reset."
+msgstr "Tabelas foram redefinidas."
+
+#: classes/Views/Settings.php:1610
+msgid "Directory cannot be added because it contains invalid characters."
+msgstr "Diretório não pode ser adicionado pois contém caracteres inválidos."
+
+#: classes/Views/Settings.php:1609
+msgid "File extension cannot be added because it contains invalid characters."
+msgstr "Extensão de arquivo não pode ser adicionada pois contém caracteres inválidos."
+
+#: classes/Views/Settings.php:1608
+msgid "Filename cannot be added because it contains invalid characters."
+msgstr "Nome do arquivo não pode ser adicionado pois contém caracteres inválidos."
+
+#: classes/Views/Settings.php:1607
+msgid "The specified value is not a user nor a role!"
+msgstr "O valor especificado não é um usuário e/ou uma função de usuário!"
+
+#: classes/Views/Settings.php:1606
+msgid "The specified value is not a valid IP address!"
+msgstr "O valor especificado não é um endereço de IP válido!"
+
+#: classes/Views/Settings.php:1604
+msgid "The specified value is not a valid post type!"
+msgstr "O valor especificado não é um tipo de post válido!"
+
+#: classes/Views/Settings.php:1470
+msgid "The plugin saves the activity log data and settings in the WordPress database. By default upon uninstalling the plugin the data is kept in the database so if it is installed again, you can still access the data. If the data is deleted it is not possible to recover it so you won't be able to access it again even when you reinstall the plugin."
+msgstr "O plugin salva os dados e configurações do registro de atividades no banco de dados do WordPress. Por padrão, após a desinstalação do plugin, os dados são mantidos no banco de dados, portanto, se ele for instalado novamente, você ainda poderá acessar os dados. Se os dados forem excluídos, não será possível recuperá-los, então você não poderá acessá-los novamente, mesmo se reinstalar o plugin."
+
+#: classes/Views/class-setup-wizard.php:203
+msgid "Log Details"
+msgstr "Detalhes do registro"
+
+#: classes/Views/class-setup-wizard.php:477
+msgid "Start Configuring the Plugin"
+msgstr "Iniciar a configuração do plugin"
+
+#: classes/Views/Settings.php:1603
+msgid "The specified value is not a valid URL!"
+msgstr "O valor especificado não é um URL válido!"
+
+#: classes/Views/Settings.php:1509
+msgid "Are you sure you want to purge all the activity log data?"
+msgstr "Tem certeza que deseja eliminar permanentemente todos os dados do registro de atividades?"
+
+#: classes/Views/Settings.php:1420
+msgid "RESET"
+msgstr "Redefinir"
+
+#: classes/Views/Settings.php:1418
+msgid "Reset Settings"
+msgstr "Redefinir configurações"
+
+#: classes/Views/Settings.php:1413
+msgid "Reset plugin settings to default"
+msgstr "Redefinir configurações do plugin para o padrão"
+
+#: classes/Views/Settings.php:1409
+msgid "These settings are for advanced users."
+msgstr "Estas configurações são para usuários avançados."
+
+#: classes/Views/Settings.php:1469
+msgid "Do you want to delete the plugin data from the database upon uninstall?"
+msgstr "Deseja excluir os dados do plugin ao desinstalar?"
+
+#: classes/Views/Settings.php:1302
+msgid "WordPress has the post and page post types by default though your website might use more post types (custom post types). You can exclude all post types, including the default WordPress ones."
+msgstr "Por padrão o WordPress trabalha com tipos post e página, embora seu site possa usar mais tipos de post (tipos de post personalizados). Você pode excluir todos os tipos de post, incluindo os padrões do WordPress."
+
+#: classes/Views/Settings.php:1427
+msgid "Click the Purge button below to delete all the data from the WordPress activity log and start afresh."
+msgstr "Clique no botão abaixo para excluir todos os dados do registro de atividades do WordPress e iniciar novamente."
+
+#: classes/Views/Settings.php:1381
+msgid "You can use the * wildcard to exclude multiple matching custom fields. For example to exclude all custom fields starting with wp123 enter wp123*"
+msgstr "Você pode usar o coringa * para excluir vários campos personalizados correspondentes. Por exemplo, para excluir todos os campos personalizados que iniciam com wp123, digite wp123*"
+
+#: classes/Views/Settings.php:1426
+msgid "Purge the WordPress activity log"
+msgstr "Eliminar o registro de atividades do WordPress"
+
+#: classes/Views/Settings.php:1433
+msgid "PURGE"
+msgstr "Eliminar"
+
+#: classes/Views/Settings.php:1431
+msgid "Purge Activity Log"
+msgstr "Eliminar registro de atividades"
+
+#: classes/Views/Settings.php:1218
+msgid "By default the plugin keeps a log of all user changes done on your WordPress website. Use the setting below to exclude any objects from the activity log. When an object is excluded from the activity log, any event in which that object is referred will not be logged in the activity log."
+msgstr "Por padrão, o plugin mantém um registro de todas as alterações efetuadas pelo usuário em seu site WordPress. Use a configuração abaixo para excluir todos os objetos do registro de atividades. Quando um objeto é excluído do registro de atividades, qualquer evento relacionado a esse objeto não será registrado."
+
+#: classes/Views/Settings.php:1126
+msgid "WordPress does a lot of things in the background that you do not necessarily need to know about, such as; deletion of post revisions, deletion of auto saved drafts etc. By default the plugin does not report them since there might be a lot and are irrelevant to the user."
+msgstr "O WordPress faz muitas coisas em segundo plano que você não precisa necessariamente conhecer, tais como: exclusão de revisões posteriores, exclusão de rascunhos salvos automaticamente, dentre outros. Por padrão, o plugin não as reporta, pois podem ser muitas e são irrelevantes para o usuário."
+
+#: classes/Views/Settings.php:1124
+msgid "Do you want to keep a log of WordPress background activity?"
+msgstr "Deseja manter um registro das atividades do WordPress em segundo plano?"
+
+#: classes/Views/Settings.php:1093
+msgid "Usernames might not be the same as a user's first and last name so it can be difficult to recognize whose user was that did a change. When there is no first & last name or public display name configured the plugin will revert back to the WordPress username."
+msgstr "Os nomes de usuário podem não ser o mesmo nome e sobrenome de um usuário, portanto, pode ser difícil reconhecer quem fez a alteração. Quando não houver nome e sobrenome ou nome de exibição pública configurado, o plugin irá reverter para o nome de usuário do WordPress."
+
+#: classes/Views/Settings.php:1103
+msgid "WordPress username"
+msgstr "Nome de usuário do WordPress"
+
+#: classes/Views/Settings.php:1113
+msgid "Configured public display name"
+msgstr "Nome de exibição público configurado"
+
+#: classes/Views/Settings.php:1092
+msgid "What user information should be displayed in the WordPress activity log?"
+msgstr "Quais informações do usuário devem ser exibidas no registro de atividades do WordPress?"
+
+#: classes/Views/Settings.php:1068
+msgid "Timezone configured on this WordPress website"
+msgstr "Fuso horário configurado neste site WordPress"
+
+#: classes/Views/Settings.php:1038
+msgid "Note that the WordPress' timezone might be different from that configured on the server so when you switch from UTC to WordPress timezone or vice versa you might notice a big difference."
+msgstr "Observe que o fuso horário do WordPress pode ser diferente daquele configurado no servidor, portanto, quando você alternar do fuso horário UTC para o do WordPress ou vice-versa, poderá notar uma grande diferença."
+
+#: classes/Views/Settings.php:1974
+msgid "You can run the purging process now by clicking the button below."
+msgstr "Você pode executar o processo de exclusão agora por clicar no botão abaixo."
+
+#: classes/Views/Settings.php:1967
+msgid "The next scheduled purging of activity log data that is older than "
+msgstr "A próxima exclusão agendada do registro de atividades é mais antiga que"
+
+#: classes/Views/Settings.php:1931
+msgid "Years"
+msgstr "Anos"
+
+#: classes/Views/Settings.php:1913
+msgid "Keep all data"
+msgstr "Manter todos os dados"
+
+#: classes/Views/Settings.php:950
+msgid "No, do not hide the plugin"
+msgstr "Não, não ocultar o plugin"
+
+#: classes/Views/Settings.php:945
+msgid "Yes, hide the plugin from the list of installed plugins"
+msgstr "Sim, ocultar o plugin da lista de plugins instalados"
+
+#: classes/Views/Settings.php:935
+msgid "Do you want to hide the plugin from the list of installed plugins?"
+msgstr "Deseja ocultar o plugin da lista de plugins instalados?"
+
+#: classes/Views/Settings.php:907
+msgid "Use the email address from the WordPress general settings"
+msgstr "Use o endereço de e-mail das configurações gerais do WordPress"
+
+#: classes/Views/Settings.php:897
+msgid "By default when the plugin sends an email notification it uses the email address specified in this website’s general settings. Though you can change the email address and display name from this section."
+msgstr "Por padrão, quando o plugin envia uma notificação por e-mail, ele usa o endereço de e-mail especificado nas configurações gerais deste site. No entanto, você pode alterar o endereço de e-mail e o nome de exibição desta seção."
+
+#: classes/Views/Settings.php:912
+msgid "Use another email address"
+msgstr "Use outro endereço de e-mail"
+
+#: classes/Views/Settings.php:1037
+msgid "What timestamp you would like to see in the WordPress activity log?"
+msgstr "Qual formato de data você gostaria de ver no registro de atividades do WordPress?"
+
+#: classes/Views/Settings.php:1015
+msgid "The plugin uses an efficient way to store the activity log data in the WordPress database, though the more data you keep the more disk space will be required. "
+msgstr "O plugin usa uma maneira eficiente de armazenar os dados do registro de atividades no banco de dados do WordPress, no entanto, quanto mais dados você tem, mais espaço em disco é obrigatório."
+
+#: classes/Views/Settings.php:1990
+msgid "Purge Old Data"
+msgstr "Eliminar dados antigos"
+
+#: classes/Views/Settings.php:896
+msgid "Which email address should the plugin use as a from address?"
+msgstr "Qual endereço de e-mail o plugin deve usar como remetente?"
+
+#: classes/Views/Settings.php:870
+msgid "Specify the username or the users which do not have an admin role but can also see the WordPress activity role. You can also specify roles."
+msgstr "Especifique o nome de usuário ou os usuários que não têm uma função de administrador, mas que também podem ver o registro de atividade do WordPress. Você também pode especificar funções."
+
+#: classes/Views/Settings.php:790 classes/Views/Settings.php:838
+msgid "Only me"
+msgstr "Somente eu"
+
+#: classes/Views/Settings.php:762
+msgid "Who can change the plugin settings?"
+msgstr "Quem pode alterar as configurações do plugin?"
+
+#: classes/Views/Settings.php:640 classes/Views/Settings.php:775
+#: classes/Views/Settings.php:823
+msgid "learn more"
+msgstr "saiba mais"
+
+#: classes/Views/Settings.php:812
+msgid "Allow other users to view the activity log"
+msgstr "Permitir que outros usuários visualizem o registro de atividades"
+
+#: classes/Views/Settings.php:799
+msgid "All administrators"
+msgstr "Todos os administradores"
+
+#: classes/Views/AuditLog.php:464 classes/Views/class-setup-wizard.php:612
+#: classes/Views/Settings.php:499 classes/Views/Settings.php:526
+#: classes/Views/Settings.php:592 classes/Views/Settings.php:1136
+#: classes/Views/Settings.php:1451 classes/Views/Settings.php:1481
+#: classes/Views/Settings.php:1502 classes/Views/Settings.php:1512
+msgid "Yes"
+msgstr "Sim"
+
+#: classes/Controllers/class-constants.php:135
+msgid "Notification"
+msgstr "Notificação"
+
+#: classes/Controllers/class-constants.php:121
+#: classes/Controllers/class-constants.php:149
+#: classes/Controllers/class-constants.php:415
+msgid "Critical"
+msgstr "Crítico"
+
+#: classes/Views/Settings.php:634
+msgid "Is your website running behind a firewall or reverse proxy?"
+msgstr "Seu site está executando atrás de um firewall ou proxy reverso?"
+
+#: classes/Views/class-setup-wizard.php:122 classes/Views/Settings.php:254
+msgid "Invalid input."
+msgstr "Entrada inválida."
+
+#: classes/Views/class-setup-wizard.php:99 classes/Views/Settings.php:231
+#: classes/Views/Settings.php:1854 classes/Views/Settings.php:1876
+msgid "Access Denied."
+msgstr "Acesso negado."
+
+#: classes/Views/Settings.php:219
+msgid "Unknown settings tab."
+msgstr "Aba de configuração desconhecida."
+
+#: classes/Views/Settings.php:568
+msgid "Add user notification on the WordPress login page"
+msgstr "Adicionar notificação de usuário na página de acesso do WordPress"
+
+#. translators: Event ID
+#: classes/Controllers/class-alert-manager.php:651
+msgid "Event with code %d has not be registered."
+msgstr "Evento com o código %d não foi cadastrado."
+
+#: classes/Controllers/class-alert-manager.php:1410
+msgid "Activity log"
+msgstr "Registro de atividades"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:356
+msgid "User viewed a product"
+msgstr "Usuário visualizou um produto"
+
+#: classes/Views/ToggleAlerts.php:335
+msgid "Your website is a single site so the multisite events have been disabled."
+msgstr "Seu site é um site individual, então os eventos de multisite foram desativados."
+
+#: classes/WPSensors/Helpers/class-woocommerce-helper.php:122
+msgid "Log all stock changes. Disable this setting to only keep a log of stock changes done manually via the WooCommerce dashboard. Therefore automated stock changes typically done via customers placing orders or via other plugins will not be logged."
+msgstr "Registre todas as alterações de estoque. Desative esta configuração para manter apenas um registro de alterações de estoque feitas manualmente através do painel WooCommerce. Portanto, as alterações de estoque automatizadas, normalmente feitas por meio de clientes fazendo pedidos ou por meio de outros plugins, não serão registradas."
+
+#: classes/Views/Help.php:92 classes/Views/Help.php:287
+msgid "System Info"
+msgstr "Informações do sistema"
+
+#: classes/Controllers/class-cron-jobs.php:279
+msgid "Every 10 minutes"
+msgstr "A cada 10 minutos"
+
+#: classes/Controllers/class-cron-jobs.php:271
+msgid "Every 30 minutes"
+msgstr "A cada 30 minutos"
+
+#: classes/Controllers/class-cron-jobs.php:267
+msgid "Every 45 minutes"
+msgstr "A cada 45 minutos"
+
+#: classes/Views/ToggleAlerts.php:477
+msgid "DISABLE EVENT"
+msgstr "Desativar evento"
+
+#: classes/Helpers/class-widget-manager.php:62
+msgid "Latest Events"
+msgstr "Eventos mais recentes"
+
+#: classes/Views/ToggleAlerts.php:472
+msgid "The file integrity scanner is switched off. To enable this event it has to be switched on."
+msgstr "O exame de integridade de arquivo está desativado. Para ativá-lo, este evento tem que ser ativado."
+
+#: classes/Views/ToggleAlerts.php:470
+msgid "Enable File Integrity Scanner"
+msgstr "Ativar exame de integridade de arquivo"
+
+#: classes/Views/ToggleAlerts.php:476
+msgid "SWITCH ON"
+msgstr "Ativar"
+
+#: classes/Controllers/class-alert-manager.php:1336
+#: classes/Helpers/class-plugin-settings-helper.php:311
+#: classes/WPSensors/class-gravity-forms-sensor.php:925
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:1145
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:1146
+msgid "Disabled"
+msgstr "Desativado"
+
+#: classes/Controllers/class-alert-manager.php:1335
+#: classes/WPSensors/class-gravity-forms-sensor.php:926
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:1145
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:1146
+msgid "Enabled"
+msgstr "Ativado"
+
+#: classes/Views/AuditLog.php:465 classes/Views/class-setup-wizard.php:617
+#: classes/Views/Settings.php:504 classes/Views/Settings.php:531
+#: classes/Views/Settings.php:624 classes/Views/Settings.php:751
+#: classes/Views/Settings.php:1141 classes/Views/Settings.php:1458
+#: classes/Views/Settings.php:1488 classes/Views/Settings.php:1503
+#: classes/Views/Settings.php:1513
+msgid "No"
+msgstr "Não"
+
+#: classes/Views/AuditLog.php:856
+msgid "WordPress Activity Log"
+msgstr "Registro de atividades do WordPress"
+
+#: classes/Views/AuditLog.php:667
+msgid "Freemius opt choice not found."
+msgstr "Opção escolhida do Freemius não encontrada."
+
+#: classes/Views/AuditLog.php:660
+msgid "Freemius opt choice selected."
+msgstr "Opção escolhida do Freemius selecionada."
+
+#: classes/notification/class-notification-helper.php:74
+msgid "Event ID"
+msgstr "ID do evento"
+
+#: classes/Views/AuditLog.php:857
+msgid "When a user makes a change on your website the plugin will keep a record of that event here. Right now there is nothing because this is a new install."
+msgstr "Quando um usuário faz uma alteração em seu site, o plugin manterá um registro desse evento aqui. Agora não há nada porque esta é uma nova instalação."
+
+#: classes/Views/Settings.php:618
+msgid "<strong>Note: </strong>"
+msgstr "<strong>Nota: </strong>"
+
+#: classes/Views/Settings.php:618
+msgid "The only HTML code allowed in the login page notification is for links ( < a href >< /a > )."
+msgstr "O único código HTML permitido na notificação da página de acesso é para links ( < a href >< /a > )."
+
+#: classes/Views/Settings.php:569
+msgid "Many compliance regulations (such as the GDPR) require website administrators to tell the users of their website that all the changes they do when logged in are being logged."
+msgstr "Muitas regulamentações de conformidade (como o GDRP) exigem que os administradores digam aos usuários de seu site que todas as alterações feitas por eles, enquanto conectados, estão sendo registradas."
+
+#: classes/ListAdminEvents/class-list-events.php:803
+msgid "View all details of this change"
+msgstr "Ver detalhes desta alteração"
+
+#: classes/WPSensors/Alerts/class-yoast-custom-alerts.php:47
+#: classes/WPSensors/Helpers/class-yoast-seo-helper.php:41
+msgid "Yoast SEO"
+msgstr "Yoast SEO"
+
+#: classes/WPSensors/Alerts/class-yoast-custom-alerts.php:177
+msgid "User changed the Posts/Pages meta description template in the Yoast SEO plugin settings"
+msgstr "Usuário alterou o modelo de meta-descrição de posts/páginas nas configurações do plugin Yoast SEO"
+
+#: classes/WPSensors/Alerts/class-yoast-custom-alerts.php:325
+msgid "User changed the Posts/Pages title template in the Yoast SEO plugin settings"
+msgstr "Usuário alterou o modelo de título de posts/páginas nas configurações do plugin Yoast SEO"
+
+#: classes/WPSensors/Alerts/class-yoast-custom-alerts.php:315
+msgid "User Enabled/Disabled the option Show Posts/Pages in Search Results in the Yoast SEO plugin settings"
+msgstr "Usuário ativou/desativou a opção mostrar posts/páginas nos resultados de pesquisa nas configurações do plugin Yoast SEO"
+
+#: classes/Views/Settings.php:1859 classes/Views/Settings.php:1881
+msgid "Nonce Verification Failed."
+msgstr "Falha na verificação."
+
+#: classes/Helpers/formatters/class-alert-formatter.php:181
+msgid "Download the log file."
+msgstr "Baixe o arquivo de registro."
+
+#: classes/Views/AuditLog.php:595
+msgid "No users found."
+msgstr "Nenhum usuário encontrado."
+
+#: defaults.php:1129
+msgid "Visitor posted a comment"
+msgstr "Visitante publicou um comentário"
+
+#: defaults.php:327
+msgid "User modified a post"
+msgstr "Usuário modificou um post"
+
+#: defaults.php:313
+msgid "User published a post"
+msgstr "Usuário publicou um post"
+
+#: defaults.php:295
+msgid "Content"
+msgstr "Conteúdo"
+
+#: classes/ListAdminEvents/class-list-events.php:285
+#: classes/notification/class-notification-helper.php:86
+#: classes/Views/ToggleAlerts.php:244 classes/Views/ToggleAlerts.php:269
+msgid "Severity"
+msgstr "Severidade"
+
+#: defaults.php:744
+msgid "Deleted the tag %TagName%."
+msgstr "Tag %TagName% excluída."
+
+#: defaults.php:716
+msgid "User removed post tag"
+msgstr "Usuário removeu tag em post"
+
+#: defaults.php:701
+msgid "User added post tag"
+msgstr "Usuário adicionou tag em post"
+
+#: defaults.php:540
+msgid "User modified the content of a post"
+msgstr "Usuário modificou o conteúdo de um post"
+
+#: defaults.php:836
+msgid "Changed the parent of a category"
+msgstr "Alterada a categoria ascendente de uma categoria"
+
+#: defaults.php:407
+msgid "User changed post URL"
+msgstr "Usuário alterou o URL de post"
+
+#. Translators: %s: PHP Version
+#: classes/class-wp-security-audit-log.php:964
+msgid "You are using a version of PHP that is older than %s, which is no longer supported."
+msgstr "Você está usando uma versão de PHP que é mais antiga que %s, e que não é mais suportada."
+
+#: classes/class-wp-security-audit-log.php:854
+msgid "Error: You do not have sufficient permissions to disable this alert."
+msgstr "Erro: Você não tem permissões suficientes para desativar este alerta."
+
+#: classes/class-wp-security-audit-log.php:786
+msgid "Error: You do not have sufficient permissions to disable this custom field."
+msgstr "Erro: Você não tem permissões suficientes para desativar este campo personalizado."
+
+#: classes/class-wp-security-audit-log.php:588
+#: classes/class-wp-security-audit-log.php:623
+msgid "NO ACTIVITY LOG ACTIVITY & DATA IS SENT BACK TO OUR SERVERS."
+msgstr "NENHUM REGISTRO DE ATIVIDADE E DADOS DE AUDITORIA É ENVIADO AOS NOSSOS SERVIDORES."
+
+#: classes/Views/Settings.php:1930
+msgid "Months"
+msgstr "Meses"
+
+#: classes/Views/Help.php:244
+msgid "Rate Plugin"
+msgstr "Avaliar plugin"
+
+#: classes/Views/Help.php:234
+msgid "We appreciate every star!"
+msgstr "Nós apreciamos cada estrela!"
+
+#: classes/class-wp-security-audit-log.php:587
+#: classes/class-wp-security-audit-log.php:622
+msgid "Note: "
+msgstr "Nota:"
+
+#: classes/Views/Help.php:224
+msgid "Knowledge Base"
+msgstr "Base de conhecimento"
+
+#: classes/class-wp-security-audit-log.php:586
+msgid "Never miss an important update! Opt-in to our security and feature updates notifications, and non-sensitive diagnostic tracking with freemius.com."
+msgstr "Nunca perca uma atualização importante! Opte por participar de nossas notificações de atualizações de segurança e recursos, e acompanhamento de diagnóstico não confidencial com o freemius.com."
+
+#: defaults.php:3056
+msgid "Option Site Address (URL) in WordPress settings changed"
+msgstr "Alterada a opção endereço do site (URL) nas configurações do WordPress"
+
+#: defaults.php:3044
+msgid "Option WordPress Address (URL) in WordPress settings changed"
+msgstr "Alterada a opção endereço do WordPress (URL) nas configurações do WordPess"
+
+#: classes/Views/Help.php:231
+msgid "We work really hard to deliver a plugin that enables you to keep a record of all the changes that are happening on your WordPress."
+msgstr "Nós trabalhamos realmente duro para entregar um plugin que permite que você mantenha um registro de todas as mudanças que estão acontecendo no seu WordPress."
+
+#: defaults.php:1601
+msgid "Modified the content of the published page %PostTitle%. Page URL is %PostUrl%. %RevisionLink% %EditorLinkPage%."
+msgstr "Modificado o conteúdo da página publicada %PostTitle%. O URL da página é %PostUrl%. %RevisionLink% %EditorLinkPage%."
+
+#: classes/Views/Help.php:232
+msgid "It takes thousands of man-hours every year and endless amount of dedication to research, develop and maintain the free edition of WP Activity Log."
+msgstr "Requer milhares de horas-homem todos os anos e uma quantidade infinita de dedicação para pesquisar, desenvolver e manter a edição gratuita do plugin WP Activity Log."
+
+#: classes/Views/Help.php:220
+msgid "For more technical information about the WP Activity Log plugin please visit the plugin’s knowledge base."
+msgstr "Para obter mais informações técnicas sobre o plugin WP Activity Log, visite a base de conhecimento do plugin."
+
+#: classes/Views/Help.php:233
+msgid "Therefore if you like what you see, and find WP Activity Log useful we ask you nothing more than to please rate our plugin."
+msgstr "Portanto, se você está gostando do plugin WP Activity Log, e achando útil, avalie nosso plugin."
+
+#: classes/Views/Help.php:221
+msgid "Refer to the list of WordPress security events for a complete list of Events and IDs that the plugin uses to keep a log of all the changes in the WordPress activity log."
+msgstr "Consulte a lista de eventos de segurança do WordPress para obter uma lista completa dos eventos e IDs que o plugin usa para manter um registro de todas as alterações no registro de atividades do WordPress."
+
+#: classes/Views/Help.php:203
+msgid "Getting started with WP Activity Log is really easy; once the plugin is installed it will automatically keep a log of everything that is happening on your website and you do not need to do anything. Watch the video below for a quick overview of the plugin."
+msgstr "Iniciar o uso do WP Activity Log é realmente fácil; Uma vez instalado, o plugin manterá automaticamente um registro de tudo o que está acontecendo em seu site e você não precisa fazer nada. Assista ao vídeo abaixo para uma rápida visão geral do plugin."
+
+#: classes/Views/Help.php:202
+msgid "Getting Started"
+msgstr "Primeiros passos"
+
+#: classes/Views/addons/html-view.php:97
+msgid "Screenshots"
+msgstr "Capturas de tela"
+
+#: classes/Views/AuditLog.php:571 classes/Views/AuditLog.php:579
+#: classes/Views/AuditLog.php:620 classes/Views/AuditLog.php:922
+#: classes/Views/class-setup-wizard.php:112 classes/Views/Settings.php:244
+#: classes/Views/Settings.php:1844
+msgid "Nonce verification failed."
+msgstr "Falha na verificação."
+
+#: defaults.php:1854
+msgid "User changed first name for a user"
+msgstr "Usuário alterou o primeiro nome para um usuário"
+
+#: defaults.php:779
+msgid "User changed tag description"
+msgstr "Usuário alterou a descrição da tag"
+
+#: defaults.php:767
+msgid "User changed tag slug"
+msgstr "Usuário alterou slug de tag"
+
+#: defaults.php:1897
+msgid "User changed the display name for a user"
+msgstr "Usuário alterou o nome de exibição para um usuário"
+
+#: defaults.php:1882
+msgid "User changed nickname for a user"
+msgstr "Usuário alterou o apelido de um usuário"
+
+#: defaults.php:1868
+msgid "User changed last name for a user"
+msgstr "Usuário alterou o sobrenome de um usuário"
+
+#: defaults.php:743
+msgid "User deleted tag"
+msgstr "Usuário excluiu tag"
+
+#: defaults.php:731
+msgid "User created new tag"
+msgstr "Usuário criou nova tag"
+
+#: defaults.php:872
+msgid "Custom Fields"
+msgstr "Campos personalizados"
+
+#: classes/Controllers/class-alert-manager.php:1413
+msgid "IP Address"
+msgstr "Endereço IP"
+
+#: defaults.php:1839
+msgid "User created a custom field value for a user"
+msgstr "Usuário criou um valor de campo personalizado para um usuário"
+
+#: defaults.php:1529
+msgid "Permanently deleted the page %PostTitle%."
+msgstr "Página %PostTitle% excluída permanentemente."
+
+#: classes/ListAdminEvents/class-list-events.php:752
+#: classes/ListAdminEvents/class-list-events.php:763
+msgid "Show me all activity originating from this IP Address"
+msgstr "Mostrar toda atividade originada por este endereço IP"
+
+#: defaults.php:1823
+msgid "User updated a custom field value for a user"
+msgstr "Usuário atualizou o valor de um campo personalizado para um usuário"
+
+#: classes/Views/Settings.php:1108
+msgid "First name & last name"
+msgstr "Primeiro nome e sobrenome"
+
+#: defaults.php:246
+msgid "User session destroyed and logged out"
+msgstr "Sessão de usuário destruída e desconectada"
+
+#: defaults.php:294
+msgid "Content & Comments"
+msgstr "Conteúdo &amp; Comentários"
+
+#: defaults.php:3034
+msgid "Modified the list of keywords for comments blacklisting"
+msgstr "Modificada a lista de palavras-chave para blacklist de comentários"
+
+#: defaults.php:3024
+msgid "Modified the list of keywords for comments moderation"
+msgstr "Modificada a lista de palavras-chave para moderação de comentários"
+
+#: defaults.php:1809
+msgid "User opened the profile page of another user"
+msgstr "Usuário abriu a página de perfil de outro usuário"
+
+#: defaults.php:236
+msgid "User logged out all other sessions with the same username"
+msgstr "Usuário desconectou todas as outras sessões com o mesmo nome de usuário"
+
+#: defaults.php:3002
+msgid "Enabled/Disabled the option for an author to have previously approved comments for the comments to appear"
+msgstr "Ativada ou desativada a opção para um autor ter comentários previamente aprovados para que os comentários apareçam"
+
+#: defaults.php:2992
+msgid "Enabled/Disabled the option for comments to be manually approved"
+msgstr "Ativada ou desativada a opção para comentários serem manualmente aprovados"
+
+#: defaults.php:2980
+msgid "Changed the value of the option Automatically close comments"
+msgstr "Alterado o valor da opção encerrar automaticamente comentários"
+
+#: defaults.php:2970
+msgid "Enabled/Disabled the option to automatically close comments"
+msgstr "Ativada ou desativada a opção para encerrar automaticamente comentários"
+
+#: defaults.php:2950
+msgid "Enabled/Disabled the option Comment author must fill out name and email"
+msgstr "Ativada ou desativada a opção de que o autor do comentário deve preencher nome e e-mail"
+
+#: defaults.php:2939
+msgid "Enabled/Disabled comments on all the website"
+msgstr "Ativado/desativado comentários em todo o site"
+
+#: defaults.php:1666
+msgid "User enabled Comments/Trackbacks and Pingbacks on a draft page"
+msgstr "Usuário ativou comentários e avisos de links de outros blogs (trackbacks e pingbacks) numa página de rascunho"
+
+#: defaults.php:1661
+msgid "Disabled %Type% on the draft page %PostTitle%. View the page: %PostUrl%."
+msgstr "Desativado %Type% na página de rascunho %PostTitle%. Veja a página: %PostUrl%."
+
+#: defaults.php:1667
+msgid "Enabled %Type% on the draft page %PostTitle%. View the page: %PostUrl%."
+msgstr "Ativado %Type% na página de rascunho %PostTitle%. Veja a página: %PostUrl%."
+
+#: defaults.php:1660
+msgid "User disabled Comments/Trackbacks and Pingbacks on a draft page"
+msgstr "Usuário desativou comentários e avisos de links de outros blogs (trackbacks e pingbacks) numa página de rascunho"
+
+#: defaults.php:1655
+msgid "Enabled %Type% on the published page %PostTitle%. View the page: %PostUrl%."
+msgstr "Ativado %Type% na página publicada %PostTitle%. Veja a página: %PostUrl%."
+
+#: defaults.php:1654
+msgid "User enabled Comments/Trackbacks and Pingbacks on a published page"
+msgstr "Usuário ativou comentários e avisos de links de outros blogs (trackbacks e pingbacks) numa página publicada"
+
+#: defaults.php:1649
+msgid "Disabled %Type% on the published page %PostTitle%. View the page: %PostUrl%."
+msgstr "Desativado %Type% na página publicada %PostTitle%. Veja a página: %PostUrl%."
+
+#: defaults.php:1648
+msgid "User disabled Comments/Trackbacks and Pingbacks on a published page"
+msgstr "Usuário desativou comentários e avisos de links de outros blogs (trackbacks e pingbacks) numa página publicada"
+
+#: defaults.php:1643
+msgid "Enabled %Type% on the draft post %PostTitle%. View the post: %PostUrl%."
+msgstr "Ativado %Type% no post de rascunho %PostTitle%. Veja o post: %PostUrl%."
+
+#: defaults.php:1642
+msgid "User enabled Comments/Trackbacks and Pingbacks on a draft post"
+msgstr "Usuário ativou comentários e avisos de links de outros blogs (trackbacks e pingbacks) num post de rascunho"
+
+#: defaults.php:1637
+msgid "Disabled %Type% on the draft post %PostTitle%. View the post: %PostUrl%."
+msgstr "Desativado %Type% no post de rascunho %PostTitle%. Veja o post: %PostUrl%."
+
+#: defaults.php:1636
+msgid "User disabled Comments/Trackbacks and Pingbacks on a draft post"
+msgstr "Usuário desativou comentários e avisos de links de outros blogs (trackbacks e pingbacks) num post de rascunho"
+
+#: classes/Views/ToggleAlerts.php:295 defaults.php:1315
+msgid "Custom Post Types"
+msgstr "Tipos de post personalizados"
+
+#: defaults.php:3012
+msgid "Changed the number of links that a comment must have to be held in the queue"
+msgstr "Alterado o número de links que um comentário deve ter para ser retido na fila"
+
+#: defaults.php:2960
+msgid "Enabled/Disabled the option Users must be logged in and registered to comment"
+msgstr "Ativada ou desativada a opção que usuários precisam ser cadastrados e estarem conectados para poder comentar"
+
+#: defaults.php:2929
+msgid "Enabled/Disabled the option Discourage search engines from indexing this site"
+msgstr "Ativada ou desativada a opção para evitar que mecanismos de pesquisa indexem este site"
+
+#: defaults.php:237
+msgid "Logged out all other sessions with the same user."
+msgstr "Desconectadas todas as outras sessões com o mesmo usuário."
+
+#: defaults.php:638
+msgid "User enabled/disabled trackbacks and pingbacks in a post"
+msgstr "Usuário ativou/desativou trackbacks e pingbacks em um post"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:474
+msgid "User changed the dimensions of a product"
+msgstr "Usuário alterou as dimensões de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:457
+msgid "User changed the weight of a product"
+msgstr "Usuário alterou a largura de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:440
+msgid "User set a product type"
+msgstr "Usuário definiu um tipo de produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:877
+msgid "User changed the stock quantity"
+msgstr "Usuário alterou a quantidade em estoque"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:423
+msgid "User changed the stock status of a product"
+msgstr "Usuário alterou o status do estoque de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:406
+msgid "User changed the SKU of a product"
+msgstr "Usuário alterou o SKU de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:389
+msgid "User changed type of a price"
+msgstr "Usuário alterou o tipo de um preço"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1157
+msgid "User changed the Base Location"
+msgstr "Usuário alterou o local base"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1145
+msgid "User changed the Dimensions Unit"
+msgstr "Usuário alterou a unidade da dimensão"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1133
+msgid "User changed the Weight Unit"
+msgstr "Usuário alterou a unidade de largura"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1179
+msgid "User changed the currency"
+msgstr "Usuário alterou a moeda"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:508
+msgid "User Removed the Downloadable File from a product"
+msgstr "Usuário removeu o arquivo para download de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:525
+msgid "User changed the name of a Downloadable File in a product"
+msgstr "Usuário alterou o nome de um arquivo para download em um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:491
+msgid "User added the Downloadable File to a product"
+msgstr "Usuário adicionou o arquivo para download para um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:542
+msgid "User changed the URL of the Downloadable File in a product"
+msgstr "Usuário alterou o URL do arquivo para download em um produto"
+
+#: classes/WPSensors/class-woocommerce-public-sensor.php:707
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:2502
+msgid "Out of stock"
+msgstr "Estoque esgotado"
+
+#: classes/WPSensors/class-woocommerce-public-sensor.php:705
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:2500
+msgid "In stock"
+msgstr "Em estoque"
+
+#: defaults.php:1684
+msgid "A plugin modified a page"
+msgstr "Um plugin modificou uma página"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:152
+msgid "User modified the short description of a product"
+msgstr "Usuário modificou a breve descrição de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:135
+msgid "User changed the category of a product"
+msgstr "Usuário alterou a categoria de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:1742
+msgid "User created a new product category"
+msgstr "Usuário criou uma nova categoria de produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:119
+msgid "User published a product"
+msgstr "Usuário publicou um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:45
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:296
+msgid "Permanently deleted the product %ProductTitle%."
+msgstr "Produto %ProductTitle% permanentemente excluído."
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:295
+msgid "User permanently deleted a product"
+msgstr "Usuário excluiu um produto permanentemente"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:281
+msgid "User moved a product to trash"
+msgstr "Usuário moveu um produto para a lixeira"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:269
+msgid "User modified the draft product"
+msgstr "Usuário modificou o rascunho do produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:219
+msgid "User changed the date of a product"
+msgstr "Usuário alterou a data de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:202
+msgid "User changed the Product Data of a product"
+msgstr "Usuário alterou os dados de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:168
+msgid "User modified the text of a product"
+msgstr "Usuário alterou o texto de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:324
+msgid "User changed status of a product"
+msgstr "Usuário alterou o status de um produto"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:308
+msgid "User restored a product from the trash"
+msgstr "Usuário restaurou um produto da lixeira"
+
+#: defaults.php:1685
+msgid "Plugin modified the page %PostTitle%. View the page: %EditorLinkPage%."
+msgstr "Plugin modificou a página %PostTitle%. Veja a página: %EditorLinkPage%."
+
+#: defaults.php:1488
+msgid "Plugin modified the custom post %PostTitle%. View the post: %EditorLinkPost%."
+msgstr "Plugin modificou o post personalizado %PostTitle%. Veja o post post: %EditorLinkPost%."
+
+#: defaults.php:1487
+msgid "A plugin modified a custom post"
+msgstr "Um plugin modificou um post personalizado"
+
+#: classes/WPSensors/Alerts/class-woocommerce-custom-alerts.php:184
+msgid "User changed the URL of a product"
+msgstr "Usuário alterou o URL de um produto"
+
+#: defaults.php:610
+msgid "User viewed a post"
+msgstr "Usuário visualizou um post"
+
+#: defaults.php:596
+msgid "User opened a post in the editor"
+msgstr "Usuário abriu um post no editor"
+
+#: defaults.php:1630
+msgid "User viewed a page"
+msgstr "Usuário visualizou uma página"
+
+#: defaults.php:1624
+msgid "User opened a page in the editor"
+msgstr "Usuário abriu uma página no editor"
+
+#: defaults.php:1631
+msgid "Viewed the page %PostTitle%. View the page: %PostUrl%."
+msgstr "Visualizada a página %PostTitle%. Visualize a página: %PostUrl%."
+
+#: defaults.php:1625
+msgid "Opened the page %PostTitle% in the editor. View the page: %EditorLinkPage%."
+msgstr "Aberta a página %PostTitle% no editor. Veja a página: %EditorLinkPage%."
+
+#: defaults.php:1470
+msgid "Viewed the custom post %PostTitle% of type %PostType%. View the post: %PostUrl%."
+msgstr "Visualizado o post personalizado %PostTitle% do tipo %PostType%. Veja o post: %PostUrl%."
+
+#: defaults.php:1469
+msgid "User viewed a custom post type"
+msgstr "Usuário visualizou um tipo de post personalizado"
+
+#: defaults.php:1464
+msgid "Opened the custom post %PostTitle% of type %PostType% in the editor. View the post: %EditorLinkPost%."
+msgstr "Aberto o post personalizado %PostTitle% do tipo %PostType% no editor. Veja o post: %EditorLinkPost%."
+
+#: defaults.php:1463
+msgid "User opened a custom post type in the editor"
+msgstr "Usuário abriu um tipo de post personalizado no editor"
+
+#: classes/Views/Settings.php:105
+msgid "General"
+msgstr "Geral"
+
+#: defaults.php:1080
+msgid "User restored a comment from the trash"
+msgstr "Usuário restaurou um comentário da lixeira"
+
+#: defaults.php:1005
+msgid "User replied to a comment"
+msgstr "Usuário respondeu a um comentário"
+
+#: defaults.php:990
+msgid "User unapproved a comment"
+msgstr "Usuário reprovou um comentário"
+
+#: defaults.php:975
+msgid "User approved a comment"
+msgstr "Usuário aprovou um comentário"
+
+#: defaults.php:1295
+msgid "User moved objects as a sub-item"
+msgstr "Usuário moveu objetos como um sub-item"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:149
+msgid "Moved the forum %ForumName% to trash."
+msgstr "Fórum %ForumName% movido para a lixeira."
+
+#: defaults.php:2872
+msgid "%PromoName% %PromoMessage%"
+msgstr "%PromoName% %PromoMessage%"
+
+#: defaults.php:1673
+msgid "A plugin automatically created the following page: %PostTitle%."
+msgstr "Um plugin automaticamente criou a seguinte página: %PostTitle%."
+
+#: defaults.php:1672
+msgid "A plugin created a page"
+msgstr "Um plugin criou uma página"
+
+#: defaults.php:2169
+msgid "A plugin created a post"
+msgstr "Um plugin criou um post"
+
+#: defaults.php:1678
+msgid "A plugin deleted a page"
+msgstr "Um plugin excluiu uma página"
+
+#: defaults.php:2184
+msgid "A plugin deleted a post"
+msgstr "Um plugin excluiu um post"
+
+#: defaults.php:971
+msgid "Comments"
+msgstr "Comentários"
+
+#: defaults.php:1020
+msgid "User edited a comment"
+msgstr "Usuário editou um comentário"
+
+#: defaults.php:2289
+msgid "User updated a theme"
+msgstr "Usuário atualizou um tema"
+
+#: defaults.php:1065
+msgid "User moved a comment to trash"
+msgstr "Usuário moveu um comentário para a lixeira"
+
+#: defaults.php:1050
+msgid "User marked a comment as Not Spam"
+msgstr "Usuário marcou comentário como não é spam"
+
+#: defaults.php:1035
+msgid "User marked a comment as Spam"
+msgstr "Usuário marcou comentário como spam"
+
+#: defaults.php:1679
+msgid "A plugin automatically deleted the following page: %PostTitle%."
+msgstr "Um plugin excluiu automaticamente a seguinte página: %PostTitle%."
+
+#: defaults.php:1482
+msgid "A plugin automatically deleted the following custom post: %PostTitle%."
+msgstr "Um plugin excluiu automaticamente o seguinte post personalizado: %PostTitle%."
+
+#: defaults.php:1481
+msgid "A plugin deleted a custom post"
+msgstr "Um plugin excluiu um post personalizado"
+
+#: defaults.php:1476
+msgid "A plugin automatically created the following custom post: %PostTitle%."
+msgstr "Um plugin criou automaticamente o seguinte post personalizado: %PostTitle%."
+
+#: defaults.php:1475
+msgid "A plugin created a custom post"
+msgstr "Um plugin criou um post personalizado"
+
+#: defaults.php:1110
+msgid "User posted a comment"
+msgstr "Usuário publicou um comentário"
+
+#: defaults.php:1095
+msgid "User permanently deleted a comment"
+msgstr "Usuário excluiu um comentário permanentemente"
+
+#: defaults.php:181
+msgid "User logged out"
+msgstr "Usuário desconectou"
+
+#: defaults.php:171
+msgid "User logged in"
+msgstr "Usuário conectou"
+
+#: classes/Views/Settings.php:921
+msgid "Display Name"
+msgstr "Nome de exibição"
+
+#: classes/Views/Settings.php:916
+msgid "Email Address"
+msgstr "Endereço de e-mail"
+
+#: defaults.php:1571
+msgid "Changed the date of the page %PostTitle% from %OldDate% to %NewDate%. %EditorLinkPage%."
+msgstr "Alterada a data da página %PostTitle% de %OldDate% para %NewDate%. %EditorLinkPage%."
+
+#: defaults.php:1565
+msgid "Changed the visibility of the page %PostTitle% from %OldVisibility% to %NewVisibility%. %EditorLinkPage%."
+msgstr "Alterada a visibilidade da página %PostTitle% de %OldVisibility% para %NewVisibility%. %EditorLinkPage%."
+
+#: defaults.php:1559
+msgid "Changed the status of the page %PostTitle% from %OldStatus% to %NewStatus%. %EditorLinkPage%."
+msgstr "Alterado o status da página %PostTitle% de %OldStatus% para %NewStatus%. %EditorLinkPage%."
+
+#: defaults.php:1553
+msgid "Changed the author of the page %PostTitle% from %OldAuthor% to %NewAuthor%. %EditorLinkPage%."
+msgstr "Alterado o autor da página %PostTitle% de %OldAuthor% para %NewAuthor%. %EditorLinkPage%."
+
+#: defaults.php:1535
+msgid "Moved the page %PostTitle% to trash. Page URL was %PostUrl%."
+msgstr "Página %PostTitle% movida para a lixeira. URL da página era %PostUrl%."
+
+#: defaults.php:1505
+msgid "Created a new page called %PostTitle% and saved it as draft. %EditorLinkPage%."
+msgstr "Criada uma nova página chamada %PostTitle% e salva como rascunho. %EditorLinkPage%."
+
+#: defaults.php:1619
+msgid "Changed the title of the page %OldTitle% to %NewTitle%. %EditorLinkPage%."
+msgstr "Alterado o título da página de %OldTitle% para %NewTitle%. %EditorLinkPage%."
+
+#: defaults.php:1613
+msgid "Scheduled the page %PostTitle% to be published %PublishingDate%. %EditorLinkPage%."
+msgstr "Agendada a página %PostTitle% para ser publicada em %PublishingDate%. %EditorLinkPage%."
+
+#: defaults.php:1320
+msgid "Modified the draft post with the %PostTitle%. %EditorLinkPost%."
+msgstr "Alterado o rascunho do post com o título %PostTitle%. %EditorLinkPost%."
+
+#: defaults.php:1523
+msgid "Modified the draft page %PostTitle%. Page ID is %PostID%. %EditorLinkPage%."
+msgstr "Modificada a página de rascunho %PostTitle%. O ID da página é %PostID%. %EditorLinkPage%."
+
+#: defaults.php:1541
+msgid "Page %PostTitle% has been restored from trash. %EditorLinkPage%."
+msgstr "Página %PostTitle% foi restaurada da lixeira. %EditorLinkPage%."
+
+#: defaults.php:1458
+msgid "Changed the title of the custom post %OldTitle% to %NewTitle%. %EditorLinkPost%."
+msgstr "Alterado o título do post personalizado de %OldTitle% para %NewTitle%. %EditorLinkPost%."
+
+#: defaults.php:1452
+msgid "Scheduled the custom post type %PostTitle% to be published %PublishingDate%. %EditorLinkPost%."
+msgstr "Agendado o tipo de post personalizado %PostTitle% para ser publicado em %PublishingDate%. %EditorLinkPost%."
+
+#: defaults.php:1398
+msgid "Changed the date of the custom post %PostTitle% of type %PostType% from %OldDate% to %NewDate%. %EditorLinkPost%."
+msgstr "Alterada a data do post personalizado %PostTitle% do tipo %PostType% de %OldDate% para %NewDate%. %EditorLinkPost%."
+
+#: defaults.php:1362
+msgid "The custom post %PostTitle% of type %PostType% has been restored from trash. %EditorLinkPost%."
+msgstr "O post personalizado %PostTitle% do tipo %PostType% foi restaurado da lixeira. %EditorLinkPost%."
+
+#: defaults.php:1344
+msgid "Modified the draft custom post %PostTitle% of type is %PostType%. %EditorLinkPost%."
+msgstr "Alterado o rascunho de post personalizado %PostTitle% do tipo %PostType%. %EditorLinkPost%."
+
+#: defaults.php:1374
+msgid "Changed the URL of the custom post %PostTitle% of type %PostType% from %OldUrl% to %NewUrl%. %EditorLinkPost%."
+msgstr "Alterado o URL do post personalizado %PostTitle% do tipo %PostType% de %OldUrl% para %NewUrl%. %EditorLinkPost%."
+
+#: defaults.php:1356
+msgid "Moved the custom post %PostTitle% of type %PostType% to trash. Post URL was %PostUrl%."
+msgstr "Post personalizado %PostTitle% do tipo %PostType% movido para a lixeira. O URL do post era %PostUrl%."
+
+#: defaults.php:1338
+msgid "Modified the custom post %PostTitle% of type %PostType%. Post URL is %PostUrl%. %EditorLinkPost%."
+msgstr "Modificado o post personalizado %PostTitle% do tipo %PostType%. O URL do post é %PostUrl%. %EditorLinkPost%."
+
+#: defaults.php:1332
+msgid "Published a custom post %PostTitle% of type %PostType%. Post URL is %PostUrl%. %EditorLinkPost%."
+msgstr "Publicado um post personalizado %PostTitle% do tipo %PostType%. O URL do post é %PostUrl%. %EditorLinkPost%."
+
+#: defaults.php:1547
+msgid "Changed the URL of the page %PostTitle% from %OldUrl% to %NewUrl%. %EditorLinkPage%."
+msgstr "Alterado o URL da página %PostTitle% de %OldUrl% para %NewUrl%. %EditorLinkPage%."
+
+#: defaults.php:1517
+msgid "Modified the published page %PostTitle%. Page URL is %PostUrl%. %EditorLinkPage%."
+msgstr "Modificada a página publicada %PostTitle%. O URL da página é %PostUrl%. %EditorLinkPage%."
+
+#: defaults.php:1511
+msgid "Published a page called %PostTitle%. Page URL is %PostUrl%. %EditorLinkPage%."
+msgstr "Publicada uma página chamada %PostTitle%. O URL da página é %PostUrl%. %EditorLinkPage%."
+
+#: classes/ListAdminEvents/class-list-events.php:174
+msgid "Search"
+msgstr "Pesquisa"
+
+#: classes/ListAdminEvents/class-list-events.php:702 defaults.php:2099
+msgid "Plugins"
+msgstr "Plugins"
+
+#: defaults.php:224
+msgid "User logged in with existing session(s)"
+msgstr "Usuário conectou com sessão(ões) existente(s)"
+
+#: defaults.php:212
+msgid "Login blocked"
+msgstr "Acesso bloqueado"
+
+#: defaults.php:1618
+msgid "User changed title of a page"
+msgstr "Usuário alterou o título de uma página"
+
+#: classes/WPSensors/Alerts/class-yoast-custom-alerts.php:745 defaults.php:582
+msgid "User changed title of a post"
+msgstr "Usuário alterou o título de um post"
+
+#: classes/Views/Settings.php:1062
+msgid "UTC"
+msgstr "UTC"
+
+#: defaults.php:1457
+msgid "User changed title of a custom post type"
+msgstr "Usuário alterou o título de um tipo de post personalizado"
+
+#: defaults.php:1275
+msgid "User changed name of a menu"
+msgstr "Usuário alterou o nome de um menu"
+
+#: defaults.php:1263
+msgid "User modified content in a menu"
+msgstr "Usuário modificou conteúdo num menu"
+
+#: defaults.php:1253
+msgid "User changed menu setting"
+msgstr "Usuário alterou configuração de menu"
+
+#: defaults.php:1243
+msgid "User deleted menu"
+msgstr "Usuário excluiu menu"
+
+#: defaults.php:1231
+msgid "User removed content from a menu"
+msgstr "Usuário removeu conteúdo de um menu"
+
+#: defaults.php:1219
+msgid "User added content to a menu"
+msgstr "Usuário adicionou conteúdo a um menu"
+
+#: defaults.php:1285
+msgid "User changed order of the objects in a menu"
+msgstr "Usuário alterou a ordem dos objetos em um menu"
+
+#: defaults.php:1209
+msgid "User created new menu"
+msgstr "Usuário criou um novo menu"
+
+#: defaults.php:1244
+msgid "Deleted the menu %MenuName%."
+msgstr "Menu %MenuName% foi excluído."
+
+#: defaults.php:1286
+msgid "Changed the order of the items in the menu %MenuName%."
+msgstr "Alterou a ordem dos itens no menu %MenuName%."
+
+#: defaults.php:1205
+msgid "Menus"
+msgstr "Menus"
+
+#: defaults.php:1612
+msgid "User scheduled a page"
+msgstr "Usuário agendou uma página"
+
+#: defaults.php:1451
+msgid "User scheduled a custom post type"
+msgstr "Usuário agendou um tipo de post personalizado"
+
+#: defaults.php:568
+msgid "User scheduled a post"
+msgstr "Usuário agendou um post"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:242
+msgid "User changed type of a topic"
+msgstr "Usuário alterou o tipo de um tópico"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:228
+msgid "User changed status of a topic"
+msgstr "Usuário alterou o status de um tópico"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:216
+msgid "User created new topic"
+msgstr "Usuário criou novo tópico"
+
+#: classes/WPSensors/Helpers/class-bbpress-helper.php:56
+msgid "BBPress Forum"
+msgstr "Fórum BBPress"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:91
+msgid "User changed status of a forum"
+msgstr "Usuário alterou o status de um fórum"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:81
+msgid "User created new forum"
+msgstr "Usuário criou um fórum"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:315
+msgid "User changed visibility of a topic"
+msgstr "Usuário alterou a visibilidade de um tópico"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:305
+msgid "User restored topic from trash"
+msgstr "Usuário restaurou um tópico da lixeira"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:296
+msgid "Permanently deleted the topic %TopicName%."
+msgstr "Tópico %TopicName% excluído permanentemente."
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:295
+msgid "User permanently deleted topic"
+msgstr "Usuário excluiu permanentemente um tópico"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:285
+msgid "User moved topic to trash"
+msgstr "Usuário moveu tópico para a lixeira"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:271
+msgid "User changed the forum of a topic"
+msgstr "Usuário alterou o fórum de um tópico"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:415
+msgid "User changed time to disallow post editing"
+msgstr "Usuário alterou o tempo para proibir edição de post"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:192
+msgid "User changed type of a forum"
+msgstr "Usuário alterou o tipo de um fórum"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:405
+msgid "User changed option of a forum"
+msgstr "Usuário alterou opção de um fórum"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:393
+msgid "User changed forum's role"
+msgstr "Usuário alterou a função do fórum"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:168
+msgid "User restored forum from trash"
+msgstr "Usuário restaurou fórum da lixeira"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:158
+msgid "User permanently deleted forum"
+msgstr "Usuário excluiu fórum permanentemente"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:148
+msgid "User moved forum to trash"
+msgstr "Usuário moveu fórum para a lixeira"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:134
+msgid "User changed order of a forum"
+msgstr "Usuário alterou a ordem de um fórum"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:105
+msgid "User changed visibility of a forum"
+msgstr "Usuário alterou a visibilidade de um fórum"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:427
+msgid "User changed the forum setting posting throttle time"
+msgstr "Usuário alterou a configuração de forum: Tempo regulador de publicação"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:449
+msgid "The forum role of a user was changed by another WordPress user"
+msgstr "Função de um usuário no fórum foi alterada por outro usuário WordPress"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:256
+msgid "User changed URL of a topic"
+msgstr "Usuário alterou o URL de um tópico"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:119
+msgid "User changed the URL of a forum"
+msgstr "Usuário alterou o URL de um fórum"
+
+#: classes/WPSensors/Alerts/class-bbpress-custom-alerts.php:178
+msgid "User changed the parent of a forum"
+msgstr "Usuário alterou o fórum ascendente de um fórum"
+
+#: classes/Controllers/class-alert-manager.php:1394
+#: classes/ListAdminEvents/class-list-events.php:700 defaults.php:2175
+#: defaults.php:2190
+msgid "Plugin"
+msgstr "Plugin"
+
+#: classes/Controllers/class-alert-manager.php:1395
+msgid "Database"
+msgstr "Banco de dados"
+
+#: classes/notification/class-notifications.php:1071 defaults.php:2328
+msgid "Deactivated theme from network"
+msgstr "Desativado o tema da rede"
+
+#: classes/notification/class-notifications.php:1070 defaults.php:2315
+msgid "Activated theme on network"
+msgstr "Ativado tema na rede"
+
+#: classes/WPSensors/Alerts/class-multisite-custom-alerts.php:125
+msgid "Existing site deleted from network"
+msgstr "Site existente excluído da rede"
+
+#: classes/WPSensors/Alerts/class-multisite-custom-alerts.php:113
+msgid "Site has been deactivated"
+msgstr "Site foi desativado"
+
+#: classes/WPSensors/Alerts/class-multisite-custom-alerts.php:101
+msgid "Deactivated site has been activated"
+msgstr "Site desativado foi re-ativado"
+
+#: defaults.php:3406
+msgid "Unknown component modified tables structure"
+msgstr "Componente desconhecido modificou estrutura de tabelas"
+
+#: defaults.php:3394
+msgid "Unknown component created tables"
+msgstr "Componente desconhecido criou tabelas"
+
+#: defaults.php:3370
+msgid "Theme modified tables structure"
+msgstr "Tema modificou estrutura de tabelas"
+
+#: defaults.php:3358
+msgid "Theme created tables"
+msgstr "Tema criou tabelas"
+
+#: classes/WPSensors/Alerts/class-multisite-custom-alerts.php:89
+msgid "Archived site has been unarchived"
+msgstr "Site arquivado foi desarquivado"
+
+#: classes/WPSensors/Alerts/class-multisite-custom-alerts.php:77
+msgid "Existing site archived"
+msgstr "Site existente arquivado"
+
+#: classes/WPSensors/Alerts/class-multisite-custom-alerts.php:65
+msgid "New site added on the network"
+msgstr "Novo site adicionado à rede"
+
+#: defaults.php:3382
+msgid "Theme deleted tables"
+msgstr "Tema excluiu tabelas"
+
+#: defaults.php:3418
+msgid "Unknown component deleted tables"
+msgstr "Componente desconhecido excluiu tabelas"
+
+#: defaults.php:3322
+msgid "Plugin created table"
+msgstr "Plugin criou tabela"
+
+#: defaults.php:3334
+msgid "Plugin modified table structure"
+msgstr "Plugin modificou estrutura de tabela"
+
+#: defaults.php:3346
+msgid "Plugin deleted table"
+msgstr "Plugin excluiu tabela"
+
+#: defaults.php:368
+msgid "Deleted the file %FileName%."
+msgstr "Arquivo %FileName% foi excluído."
+
+#: defaults.php:3407
+msgid "An unknown component modified the structure of these database tables."
+msgstr "Um componente desconhecido alterou a estrutura dessas tabelas do banco de dados."
+
+#: classes/WPSensors/Alerts/class-multisite-custom-alerts.php:90
+msgid "Unarchived the site %SiteName%."
+msgstr "Site %SiteName% desarquivado."
+
+#: classes/WPSensors/Alerts/class-multisite-custom-alerts.php:102
+msgid "Activated the site %SiteName% on the network."
+msgstr "Ativado o site %SiteName% na rede."
+
+#: classes/Helpers/class-widget-manager.php:90
+#: classes/Views/ToggleAlerts.php:245 classes/Views/ToggleAlerts.php:270
+msgid "Description"
+msgstr "Descrição"
+
+#: classes/Controllers/class-alert-manager.php:1392
+#: classes/Helpers/class-widget-manager.php:87
+#: classes/ListAdminEvents/class-list-events.php:287 defaults.php:1698
+msgid "User"
+msgstr "Usuário"
+
+#: classes/Views/ToggleAlerts.php:295 defaults.php:1500
+msgid "Pages"
+msgstr "Páginas"
+
+#: classes/WPSensors/Alerts/class-multisite-custom-alerts.php:45
+msgid "MultiSite"
+msgstr "MultiSite"
+
+#: defaults.php:2031
+msgid "Existing user added to a site"
+msgstr "Usuário existente adicionado a um site"
+
+#: classes/notification/class-notifications.php:1036 defaults.php:2851
+msgid "WordPress was updated"
+msgstr "WordPress foi atualizado"
+
+#: defaults.php:2890
+msgid "New User Default Role changed"
+msgstr "Função padrão de novos usuários alterada"
+
+#: defaults.php:2276
+msgid "User uninstalled a theme"
+msgstr "Usuário desinstalou um tema"
+
+#: defaults.php:2263
+msgid "User activated a theme"
+msgstr "Usuário ativou um tema"
+
+#: defaults.php:2250
+msgid "User installed a theme"
+msgstr "Usuário instalou um tema"
+
+#: defaults.php:2155
+msgid "User upgraded a plugin"
+msgstr "Usuário atualizou um plugin"
+
+#: defaults.php:1751
+msgid "User changed another user's password"
+msgstr "Usuário alterou a senha de outro usuário"
+
+#: defaults.php:1738
+msgid "Changed the password."
+msgstr "Senha alterada."
+
+#: defaults.php:1737
+msgid "User has changed his or her password"
+msgstr "Usuário alterou sua senha"
+
+#: defaults.php:1708
+msgid "User created another WordPress user"
+msgstr "Usuário criou outro usuário WordPress"
+
+#: defaults.php:1695
+msgid "New user was created on WordPress"
+msgstr "Novo usuário foi criado no WordPress"
+
+#: defaults.php:1691
+msgid "User Profiles"
+msgstr "Perfis de usuário"
+
+#: defaults.php:1193
+msgid "User changed widget position"
+msgstr "Usuário alterou posição de widget"
+
+#: defaults.php:1180
+msgid "User moved widget"
+msgstr "Usuário moveu widget"
+
+#: defaults.php:1171
+msgid "Deleted the %WidgetName% widget from %Sidebar%."
+msgstr "Widget %WidgetName% excluído de %Sidebar%."
+
+#: classes/Free/assets/nav-bar.php:292 classes/Views/ToggleAlerts.php:37
+#: classes/Views/ToggleAlerts.php:51
+msgid "Enable/Disable Events"
+msgstr "Ligar/Desligar eventos"
+
+#: defaults.php:423
+msgid "User changed post author"
+msgstr "Usuário alterou o autor do post"
+
+#: defaults.php:796
+msgid "User changed post category"
+msgstr "Usuário alterou a categoria do post"
+
+#: defaults.php:393
+msgid "User restored a post from trash"
+msgstr "Usuário restaurou um post da lixeira"
+
+#: defaults.php:379
+msgid "User moved a post to the trash"
+msgstr "Usuário moveu um post para a lixeira"
+
+#: defaults.php:341
+msgid "User permanently deleted a post from the trash"
+msgstr "Usuário excluiu permanentemente um post da lixeira"
+
+#: defaults.php:299
+msgid "User created a new post and saved it as draft"
+msgstr "Usuário criou um novo post e o salvou como rascunho"
+
+#: defaults.php:2237
+msgid "User changed a file using the plugin editor"
+msgstr "Usuário alterou um arquivo usando o editor de plugin"
+
+#: defaults.php:2302
+msgid "User changed a file using the theme editor"
+msgstr "Usuário alterou um arquivo usando o editor de tema"
+
+#: defaults.php:1504
+msgid "User created a new WordPress page and saved it as draft"
+msgstr "Usuário criou uma nova página do WordPress e a salvou como rascunho"
+
+#: defaults.php:1445
+msgid "User modified content of a post"
+msgstr "Usuário modificou o conteúdo de um post"
+
+#: defaults.php:526
+msgid "User removed post from sticky"
+msgstr "Usuário removeu post do fixador"
+
+#: defaults.php:512
+msgid "User set a post as sticky"
+msgstr "Usuário definiu post como fixado"
+
+#: defaults.php:467
+msgid "User changed the date of a post"
+msgstr "Usuário alterou a data de um post"
+
+#: defaults.php:452
+msgid "User changed the visibility of a post"
+msgstr "Usuário alterou a visibilidade de um post"
+
+#: defaults.php:824
+msgid "User deleted category"
+msgstr "Usuário excluiu categoria"
+
+#: defaults.php:812
+msgid "User created new category"
+msgstr "Usuário criou nova categoria"
+
+#: defaults.php:438
+msgid "User changed post status"
+msgstr "Usuário alterou status de post"
+
+#: defaults.php:497
+msgid "User changed the template of a page"
+msgstr "Usuário alterou o modelo de uma página"
+
+#: defaults.php:1564
+msgid "User changed the visibility of a page post"
+msgstr "Usuário alterou a visibilidade de uma página"
+
+#: defaults.php:1570
+msgid "User changed the date of a page post"
+msgstr "Usuário alterou a data de uma página"
+
+#: defaults.php:1558
+msgid "User changed page status"
+msgstr "Usuário alterou status de página"
+
+#: defaults.php:1552
+msgid "User changed page author"
+msgstr "Usuário alterou autor de página"
+
+#: defaults.php:1546
+msgid "User changed page URL"
+msgstr "Usuário alterou URL da página"
+
+#: defaults.php:1540
+msgid "User restored a WordPress page from trash"
+msgstr "Usuário restaurou uma página da lixeira"
+
+#: defaults.php:1534
+msgid "User moved WordPress page to the trash"
+msgstr "Usuário moveu uma página para a lixeira"
+
+#: defaults.php:1528
+msgid "User permanently deleted a page from the trash"
+msgstr "Usuário excluiu permanentemente uma página da lixeira"
+
+#: defaults.php:1522
+msgid "User modified a draft WordPress page"
+msgstr "Usuário alterou uma página de rascunho"
+
+#: defaults.php:1516
+msgid "User modified a published WordPress page"
+msgstr "Usuário alterou uma página publicada"
+
+#: defaults.php:1510
+msgid "User published a WordPress page"
+msgstr "Usuário publicou uma página"
+
+#: defaults.php:1606
+msgid "User modified content for a draft page"
+msgstr "Usuário modificou o conteúdo de uma página de rascunho"
+
+#: defaults.php:1600
+msgid "User modified content for a published page"
+msgstr "Usuário modificou o conteúdo de uma página publicada"
+
+#: defaults.php:1146
+msgid "Widgets"
+msgstr "Widgets"
+
+#: defaults.php:1780
+msgid "User changed another user's email address"
+msgstr "Usuário alterou o endereço de e-mail de outro usuário"
+
+#: defaults.php:2059
+msgid "New network user created"
+msgstr "Novo usuário de rede criado"
+
+#: classes/notification/class-notifications.php:1068 defaults.php:2045
+msgid "User removed from site"
+msgstr "Usuário removido de site"
+
+#: defaults.php:2017
+msgid "User revoked from Super Admin privileges"
+msgstr "Usuário revogou privilégio de superadministrador"
+
+#: defaults.php:2003
+msgid "User granted Super Admin privileges"
+msgstr "Usuário concedeu privilégio de superadministrador"
+
+#: defaults.php:2916
+msgid "User changes the WordPress Permalinks"
+msgstr "Usuário alterou os links permanentes do WordPress"
+
+#: defaults.php:2903
+msgid "WordPress Administrator Notification email changed"
+msgstr "E-mail de notificação do administrador do WordPress foi alterado"
+
+#: defaults.php:2880
+msgid "Option Anyone Can Register in WordPress settings changed"
+msgstr "Opção \"Todos podem se cadastrar\" foi alterada nas configurações do WordPress"
+
+#: defaults.php:2347
+msgid "Events automatically pruned by system"
+msgstr "Eventos automaticamente excluídos pelo sistema"
+
+#: defaults.php:2142
+msgid "User uninstalled a plugin"
+msgstr "Usuário desinstalou um plugin"
+
+#: defaults.php:2129
+msgid "User deactivated a WordPress plugin"
+msgstr "Usuário desativou um plugin do WordPress"
+
+#: defaults.php:2116
+msgid "User activated a WordPress plugin"
+msgstr "Usuário ativou um plugin do WordPress"
+
+#: defaults.php:2103
+msgid "User installed a plugin"
+msgstr "Usuário instalou um plugin"
+
+#: defaults.php:1795
+msgid "User was deleted by another user"
+msgstr "Usuário foi excluído por outro usuário"
+
+#: defaults.php:1723
+msgid "The role of a user was changed by another WordPress user"
+msgstr "A função de um usuário foi alterada por outro usuário do WordPress"
+
+#: defaults.php:1161
+msgid "Modified the %WidgetName% widget in %Sidebar%."
+msgstr "Alterado o widget %WidgetName% na barra lateral %Sidebar%."
+
+#: defaults.php:1160
+msgid "User modified a widget"
+msgstr "Usuário alterou um widget"
+
+#: defaults.php:1150
+msgid "User added a new widget"
+msgstr "Usuário adicionou um novo widget"
+
+#: defaults.php:1765
+msgid "User changed his or her email address"
+msgstr "Usuário alterou seu endereço de e-mail"
+
+#: defaults.php:1433
+msgid "User modified content for a draft post"
+msgstr "Usuário modificou conteúdo de um post de rascunho"
+
+#: defaults.php:1319
+msgid "User modified a draft blog post"
+msgstr "Usuário modificou um post de rascunho do blog"
+
+#: defaults.php:1421
+msgid "User updated a custom field name for a custom post type"
+msgstr "Usuário atualizou o nome de um campo personalizado de um tipo de post personalizado"
+
+#: defaults.php:1415
+msgid "User deleted a custom field from a custom post type"
+msgstr "Usuário excluiu um campo personalizado de um tipo de post personalizado"
+
+#: defaults.php:1409
+msgid "User updated a custom field for a custom post type"
+msgstr "Usuário atualizou um campo personalizado para um tipo de post personalizado"
+
+#: defaults.php:1403
+msgid "User created a custom field for a custom post type"
+msgstr "Usuário criou um campo personalizado para um tipo de post personalizado"
+
+#: defaults.php:1439
+msgid "User modified content for a draft custom post type"
+msgstr "Usuário alterou o conteúdo de um rascunho de tipo de post personalizado"
+
+#: defaults.php:1427
+msgid "User modified content for a published custom post type"
+msgstr "Usuário modificou o conteúdo de um tipo de post personalizado publicado"
+
+#: defaults.php:1397
+msgid "User changed the date of post with custom post type"
+msgstr "Usuário alterou a data de post com tipo de post personalizado"
+
+#: defaults.php:1392
+msgid "Changed the visibility of the custom post %PostTitle% of type %PostType% from %OldVisibility% to %NewVisibility%. %EditorLinkPost%."
+msgstr "Alterada a visibilidade do post personalizado %PostTitle% do tipo %PostType% de %OldVisibility% para %NewVisibility%. %EditorLinkPost%."
+
+#: defaults.php:1391
+msgid "User changed the visibility of a post with custom post type"
+msgstr "Usuário alterou a visibilidade de um post com tipo de post personalizado"
+
+#: defaults.php:1386
+msgid "Changed the status of custom post %PostTitle% of type %PostType% from %OldStatus% to %NewStatus%. %EditorLinkPost%."
+msgstr "Alterado o status do post personalizado %PostTitle% do tipo %PostType% de %OldStatus% para %NewStatus%. %EditorLinkPost%."
+
+#: defaults.php:1385
+msgid "User changed the status of post with custom post type"
+msgstr "Usuário alterou o status de post com tipo de post personalizado"
+
+#: defaults.php:1380
+msgid "Changed the author of custom post %PostTitle% of type %PostType% from %OldAuthor% to %NewAuthor%. %EditorLinkPost%."
+msgstr "Alterado o autor do post personalizado %PostTitle% do tipo %PostType% de %OldAuthor% para %NewAuthor%. %EditorLinkPost%."
+
+#: defaults.php:1379
+msgid "User changed the author or post with custom post type"
+msgstr "Usuário alterou o autor ou post com tipo de post personalizado"
+
+#: defaults.php:1368
+msgid "Changed the category(ies) of the custom post %PostTitle% of type %PostType% from %OldCategories% to %NewCategories%. %EditorLinkPost%."
+msgstr "Alterada(s) a(s) categoria(s) do post personalizado %PostTitle% do tipo %PostType% de %OldCategories% para %NewCategories%. %EditorLinkPost%."
+
+#: defaults.php:1367
+msgid "User changed the category of a post with custom post type"
+msgstr "Usuário alterou a categoria de um post com tipo de post personalizado"
+
+#: defaults.php:1361
+msgid "User restored post with custom post type from trash"
+msgstr "Usuário restaurou da lixeira um post com tipo de post personalizado"
+
+#: defaults.php:1355
+msgid "User moved post with custom post type to trash"
+msgstr "Usuário moveu um post com tipo de post personalizado pra lixeira"
+
+#: defaults.php:1350
+msgid "Permanently Deleted the custom post %PostTitle% of type %PostType%."
+msgstr "Post personalizado %PostTitle% do tipo %PostType% excluído permanentemente."
+
+#: defaults.php:1349
+msgid "User permanently deleted post with custom post type"
+msgstr "Usuário excluiu permanentemente post com tipo de post personalizado"
+
+#: defaults.php:1343
+msgid "User modified a draft post with custom post type"
+msgstr "Usuário modificou um post de rascunho com tipo de post personalizado"
+
+#: defaults.php:1337
+msgid "User modified a post with custom post type"
+msgstr "Usuário modificou um post com tipo de post personalizado"
+
+#: defaults.php:1331
+msgid "User published a post with custom post type"
+msgstr "Usuário publicou um post com um tipo de post personalizado"
+
+#: defaults.php:1326
+msgid "Created a new custom post called %PostTitle% of type %PostType%. %EditorLinkPost%."
+msgstr "Criado um novo post personalizado chamado %PostTitle% do tipo %PostType%. %EditorLinkPost%."
+
+#: defaults.php:1325
+msgid "User created a new post with custom post type and saved it as draft"
+msgstr "Usuário criou um novo post com tipo de post personalizado e o salvou como rascunho"
+
+#: defaults.php:1594
+msgid "User updated a custom field name for a page"
+msgstr "Usuário atualizou o nome de um campo personalizado de uma página"
+
+#: defaults.php:1588
+msgid "User deleted a custom field from a page"
+msgstr "Usuário excluiu um campo personalizado de uma página"
+
+#: defaults.php:1582
+msgid "User updated a custom field value for a page"
+msgstr "Usuário atualizou o valor de um campo personalizado de uma página"
+
+#: defaults.php:1576
+msgid "User created a custom field for a page"
+msgstr "Usuário criou um campo personalizado para uma página"
+
+#: defaults.php:921
+msgid "User updated a custom field name for a post"
+msgstr "Usuário atualizou o nome de um campo personalizado de um post"
+
+#: defaults.php:907
+msgid "User deleted a custom field from a post"
+msgstr "Usuário excluiu um campo personalizado de um post"
+
+#: defaults.php:891
+msgid "User updated a custom field value for a post"
+msgstr "Usuário atualizou o valor de um campo personalizado de um post"
+
+#: defaults.php:876
+msgid "User created a custom field for a post"
+msgstr "Usuário criou um campo personalizado em um post"
+
+#: defaults.php:554
+msgid "User submitted a post for review"
+msgstr "Usuário enviou um post para revisão"
+
+#: defaults.php:367
+msgid "User deleted file from Uploads directory"
+msgstr "Usuário excluiu arquivo do diretório de envios"
+
+#: defaults.php:1373
+msgid "User changed the URL of a post with custom post type"
+msgstr "Usuário alterou o URL de um post com tipo de post personalizado"
+
+#: defaults.php:1170
+msgid "User deleted widget"
+msgstr "Usuário excluiu widget"
+
+#: defaults.php:482
+msgid "User changed the parent of a page"
+msgstr "Usuário alterou a página ascendente de uma página"
+
+#: classes/Helpers/class-widget-manager.php:82
+msgid "No events found."
+msgstr "Nenhum evento encontrado."
+
+#: defaults.php:2098
+msgid "Plugins & Themes"
+msgstr "Plugins e temas"
+
+#: defaults.php:355
+msgid "User uploaded file to the Uploads directory"
+msgstr "Usuário enviou arquivo para o diretório de envios"
+
+#: defaults.php:2060
+msgid "Created the new network user %NewUserData->Username%."
+msgstr "Criado o novo usuário de rede %NewUserData->Username%."
+
+#: defaults.php:2018
+msgid "Revoked Super Admin privileges from %TargetUsername%."
+msgstr "Privilégios de superadministrador revogados de %TargetUsername%."
+
+#: defaults.php:2004
+msgid "Granted Super Admin privileges to the user %TargetUsername%."
+msgstr "Privilégios de superadministrador concedidos ao usuário %TargetUsername%."
+
+#: defaults.php:1151
+msgid "Added a new %WidgetName% widget in %Sidebar%."
+msgstr "Adicionado um novo widget %WidgetName% em %Sidebar%."
+
+#: classes/ListAdminEvents/class-list-events.php:306
+msgid "Message"
+msgstr "Mensagem"
+
+#: classes/ListAdminEvents/class-list-events.php:286
+#: classes/notification/class-notification-helper.php:170
+#: classes/WPSensors/class-yoast-seo-sensor.php:1572
+#: classes/WPSensors/class-yoast-seo-sensor.php:1824
+msgid "Date"
+msgstr "Data"
+
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:1956
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:1988
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:2035
+#: classes/WPSensors/class-yoast-seo-sensor.php:1354
+#: classes/WPSensors/class-yoast-seo-sensor.php:1355
+#: classes/WPSensors/class-yoast-seo-sensor.php:1408
+#: classes/WPSensors/class-yoast-seo-sensor.php:1409
+msgid "None"
+msgstr "Nenhum"
+
+#: defaults.php:2089
+msgid "Username"
+msgstr "Nome de usuário"
+
+#: classes/notification/class-notification-helper.php:80
+#: classes/WPSensors/Alerts/class-wpforms-custom-alerts.php:213
+#: defaults.php:705 defaults.php:720
+msgid "Type"
+msgstr "Tipo"
+
+#: classes/Free/assets/nav-bar.php:278 classes/Views/Settings.php:181
+#: classes/Views/Settings.php:195
+#: classes/WPSensors/Helpers/class-gravityforms-helper.php:187
+msgid "Settings"
+msgstr "Configurações"
+
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:294
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:302
+#: classes/WPSensors/class-woocommerce-sensor.php:481
+#: classes/WPSensors/class-woocommerce-sensor.php:545
+#: classes/WPSensors/class-wp-content-sensor.php:1321
+#: classes/WPSensors/class-wp-content-sensor.php:1329
+msgid "Private"
+msgstr "Privado"
+
+#: classes/Views/Help.php:76 classes/Views/Help.php:128
+msgid "Help"
+msgstr "Ajuda"
+
+#: defaults.php:2106 defaults.php:2119 defaults.php:2132 defaults.php:2145
+#: defaults.php:2253 defaults.php:2266 defaults.php:2279 defaults.php:2318
+#: defaults.php:2331
+msgid "Version"
+msgstr "Versão"
+
+#: classes/notification/class-notification-helper.php:164
+msgid "Source IP"
+msgstr "IP de origem"
+
+#: classes/Views/ToggleAlerts.php:268
+msgid "Code"
+msgstr "Código"
+
+#: classes/ListAdminEvents/class-list-events.php:1191
+#: classes/MainWPAddon/class-mainwp-helper.php:131
+msgid "All Sites"
+msgstr "Todos os sites"
+
+#: classes/Controllers/class-constants.php:142
+#: classes/Controllers/class-constants.php:365
+#: classes/Helpers/class-user-utils.php:255
+#: classes/ListAdminEvents/class-list-events.php:676
+msgid "Unknown"
+msgstr "Desconhecido"
+
+#: classes/Controllers/class-constants.php:143
+#: classes/Controllers/class-constants.php:366
+msgid "Unknown error code."
+msgstr "Código de erro desconhecido."
+
+#: classes/ListAdminEvents/class-list-events.php:295
+#: classes/ListAdminEvents/class-list-events.php:302
+#: classes/notification/class-notification-helper.php:182
+msgid "Site"
+msgstr "Site"
+
+#: classes/Views/Settings.php:1189
+msgid "Learn More"
+msgstr "Saiba mais"
+
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:292
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:300
+#: classes/WPSensors/class-wp-content-sensor.php:1323
+#: classes/WPSensors/class-wp-content-sensor.php:1331
+msgid "Public"
+msgstr "Público"
+
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:290
+#: classes/WPSensors/class-woocommerce-sensor-helper.php:298
+#: classes/WPSensors/class-wp-content-sensor.php:1319
+#: classes/WPSensors/class-wp-content-sensor.php:1327
+msgid "Password Protected"
+msgstr "Protegido por senha"
+
+#: classes/Controllers/class-alert-manager.php:1393
+#: classes/ListAdminEvents/class-list-events.php:711
+#: classes/Migration/class-migration.php:832
+#: classes/Migration/class-migration.php:837
+#: classes/notification/class-notification-template.php:1871
+#: classes/notification/class-notification-template.php:1888
+#: classes/notification/class-notification-template.php:1910 defaults.php:2811
+msgid "System"
+msgstr "Sistema"
+
+#: classes/Views/Help.php:223
+msgid "Plugin Website"
+msgstr "Site do plugin"
+
+#: classes/Views/Help.php:218
+msgid "Plugin Documentation"
+msgstr "Documentação do plugin"
+
+#: classes/Views/Help.php:214
+msgid "Free Support Email"
+msgstr "E-mail de suporte gratuito"
+
+#: classes/Views/Help.php:212
+msgid "Free Support Forum"
+msgstr "Fórum de suporte gratuito"
+
+#: classes/Views/Help.php:207
+msgid "Plugin Support"
+msgstr "Suporte ao plugin"
+
+#: classes/notification/class-notifications.php:668
+#: classes/notification/class-notifications.php:706
+#: classes/notification/class-notifications.php:1102
+#: classes/notification/class-notifications.php:1332
+#: classes/notification/class-notifications.php:1522
+#: classes/Views/AuditLog.php:396 classes/Views/Settings.php:341
+#: classes/Views/ToggleAlerts.php:139
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Você não tem permissões suficientes para acessar esta página."
+
+#: classes/Views/Settings.php:1946
+msgid "Delete events older than"
+msgstr "Excluir eventos anteriores a"
+
+#: classes/Views/Settings.php:364 classes/Views/ToggleAlerts.php:157
+msgid "Error: "
+msgstr "Erro:"
+
+#: classes/Views/Settings.php:357 classes/Views/ToggleAlerts.php:151
+msgid "Settings have been saved."
+msgstr "Configurações foram salvas."
+
+#: classes/Views/Help.php:210
+msgid "Or you want to report something to us? Click any of the options below to post on the plugin's forum or contact our support directly."
+msgstr "Ou deseja reportar algo pra gente? Clique em qualquer das opções abaixo para publicar no fórum do plugin ou contate nosso suporte diretamente."
+
+#: classes/Views/Help.php:209
+msgid "Have you encountered or noticed any issues while using WP Activity Log plugin?"
+msgstr "Encontrou ou percebeu algum problema enquanto usa o plugin WP Activity Log?"
+
+#: classes/Views/Settings.php:832 classes/Views/Settings.php:861
+msgid "Can view events"
+msgstr "Pode ver eventos"
+
+#: classes/Views/Settings.php:785
+msgid "Restrict plugin access"
+msgstr "Restringir o acesso ao plugin"

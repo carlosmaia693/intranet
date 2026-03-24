@@ -1,0 +1,25 @@
+# Configurações sensíveis
+wp-config.php
+.env
+
+# Uploads e cache
+wp-content/uploads/
+wp-content/cache/
+wp-content/backup-db/
+wp-content/backups/
+
+# Arquivos grandes ou testes
+*.tar
+*.zip
+*.log
+info.php
+
+# Node / Composer / dependências (se houver)
+node_modules/
+vendor/
+
+# IDE / editor
+*.swp
+*.idea/
+*.vscode/
+wp-content/ai1wm-backups/

@@ -1,0 +1,4 @@
+
+[2025-10-16 17:18:16] Método não permitido
+[2025-10-16 17:19:00] Payload recebido: {"name_1":"name","checkbox_1":"Selecione a categoria do arquivo","upload_1":{"name":"Enviar arquivo","type":"image\/png","size":0,"file_url":"http:\/\/10.224.10.13","file_path":"\/usr\/local\/www\/wordpress\/wp-content\/uploads"},"form_title":"Upload de arquivos","entry_time":"2025-10-16 14:19:00"}
+[2025-10-16 17:20:35] Payload recebido: {"name_1":"Deu certo","checkbox_1":"Financeiro","referer_url":"","_wp_http_referer":"\/?page_id=292","page_id":"292","form_type":"default","current_url":"http:\/\/10.224.10.13\/?page_id=292","render_id":"0","upload_1":"http:\/\/10.224.10.13\/wp-content\/uploads\/forminator\/338_02f566143eb523666289bf13da9cee44\/uploads\/heJLEoUcAzYi-A-igreja-nao-conivente-com-a-mentira_20250812_0001.pdf","_forminator_user_ip":null,"form_title":"Upload de arquivos","entry_time":"2025-10-16 14:20:35"}
