@@ -1,3 +1,5 @@
+feaFunctions = {};
+
 (function($){
 	$.extend(
 		{
@@ -124,7 +126,7 @@
 		'.fea-inline-edit',
 		function(e){
 			var $el = $( this ).closest('.fea-display-field');
-			acf.showModal( $el ); // ajax
+			feaFunctions.showModal( $el ); // ajax
 			currentModal.attr( 'data-source', $el.data( 'source' ) );
 			currentModal.attr( 'data-key', $el.data( 'field' ) );
 			currentModal.find( '.fea-close' ).remove();
@@ -150,7 +152,7 @@
 						<button type="button" class="fea-inline-cancel button">${acf.__('Cancel')}</button>
 					</form>
 				`;
-				acf.showModalContent(html);
+				feaFunctions.showModalContent(html);
 				form = currentModal.find( 'form' );
 				form.prepend( field );
 				
@@ -213,7 +215,7 @@
 							window.onbeforeunload = null;
 							$(window).off('beforeunload');
 							if ( response.data.errors ) {
-								response.data.errors.map( acf.showErrors, $form );
+								response.data.errors.map( feaFunctions.showErrors, $form );
 							} else {
 								if ( response.data.updates ) {
 									$el.parents( '.fea-modal' ).hide();
@@ -263,7 +265,7 @@
 		function(e){
 			e.preventDefault();
 			var clicked = $( this );
-			acf.getForm( clicked, 'admin_form' );
+			feaFunctions.getForm( clicked, 'admin_form' );
 		}
 	);
 
@@ -325,7 +327,7 @@
 		function(e){
 			e.preventDefault();
 			var clicked = $( this );
-			acf.getForm( clicked );
+			feaFunctions.getForm( clicked );
 		}
 	);
 
@@ -375,9 +377,13 @@
 	var narrowfy   = 0;
 	var $controls  = [];
 
-	acf.showModal = function( $el, $width, $location ){
+	feaFunctions.showModal = function( $el, $width, $location ){
 		$location = $location || $( 'body' );
-		$width    = $width || 600;
+		const mobile = window.innerWidth <= 500;
+		console.log( 'mobile', mobile );
+		console.log( 'window width', window.innerWidth );
+
+		$width    =  mobile ? 300 : $width || 600;
 		var $key;
 		if ( $el.data( 'modal_id' ) ) {
 			$key = $el.data( 'modal_id' );
@@ -411,11 +417,11 @@
 		}
 	);
 
-	acf.validateFrontendForm = function (args) {
-		return acf.getFrontendValidator( args.form ).validate( args );
+	feaFunctions.validateFrontendForm = function (args) {
+		return feaFunctions.getFrontendValidator( args.form ).validate( args );
 	};
 
-	acf.getFrontendValidator = function ($el) {
+	feaFunctions.getFrontendValidator = function ($el) {
 		// instantiate
 		var validator = $el.data( 'acf' );
 
@@ -426,7 +432,7 @@
 		return validator;
 	};
 
-	acf.showErrors = function (error) {
+	feaFunctions.showErrors = function (error) {
 		// get input
 		var $input = this.find( '[name="' + error.input + '"]' ).first(); // if $_POST value was an array, this $input may not exist
 
@@ -638,7 +644,7 @@
 
 				let $scrollTo = false;
 
-				let errors     = fieldErrors.map( acf.showErrors, this.$el ); // errorMessage
+				let errors     = fieldErrors.map( feaFunctions.showErrors, this.$el ); // errorMessage
 				let errorCount = errors.length;
 				
 				let customErrorMessage = this.$el.data( 'error-message' );
@@ -906,7 +912,7 @@
 		}
 	);
 
-	acf.getForm = function( $clicked, $type ){
+	feaFunctions.getForm = function( $clicked, $type ){
 		$type = $type || $clicked.data( 'name' );
 
 		if ( $type == 'plans' ) {
@@ -955,7 +961,7 @@
 			formWidth = 600;
 		}
 		modalLevel++;
-		var request = acf.showModal( $clicked, formWidth - narrowfy );
+		var request = feaFunctions.showModal( $clicked, formWidth - narrowfy );
 		$controls[modalLevel] = $clicked.parents( '.acf-field' );
 		narrowfy += 20;
 
@@ -979,13 +985,13 @@
 					data: acf.prepareForAjax( ajaxData ),
 					type: 'post',
 					dataType: 'html',
-					success: acf.showModalContent
+					success: feaFunctions.showModalContent
 				}
 			);
 		}
 	}
 
-	acf.showModalContent = function( html ){
+	feaFunctions.showModalContent = function( html ){
 		// update popup
 		currentModal.find( '.content-container' ).html( html );
 		acf.doAction( 'append',currentModal );
@@ -1107,29 +1113,29 @@
 			if ( button.data( 'state' ) == 'save' ) {
 				//find _acf_status and change to save
 				$form.find( 'input[name=_acf_status]' ).val('save');
-				acf.submitFrontendForm( $form );
+				feaFunctions.submitFrontendForm( $form );
 				return;
 			} else {
 				//find _acf_status and change to submit
 				$form.find( 'input[name=_acf_status]' ).val('');
 			}
 
-			acf.disableFileInputs( $form );
+			feaFunctions.disableFileInputs( $form );
 			acf.lockForm( $form );
 			$form.addClass( 'lock-form' );
 
 			args = {
 				form: $form,
 				reset: false,
-				complete: acf.submitFrontendForm,
+				complete: feaFunctions.submitFrontendForm,
 			}
-			acf.validateFrontendForm( args );
+			feaFunctions.validateFrontendForm( args );
 			
 
 		}
 	);
 
-	acf.disableFileInputs = function( $form ){
+	feaFunctions.disableFileInputs = function( $form ){
 		let $fileInputs = $( 'input[type="file"]:not([disabled])', $form )
 		$fileInputs.each(
 			function (i, input) {
@@ -1141,7 +1147,7 @@
 
 	}
 
-	acf.enableFileInputs = function( $form ){
+	feaFunctions.enableFileInputs = function( $form ){
 		let $fileInputs = $( 'input.temp-disabled', $form )
 		$fileInputs.each(
 			function (i, input) {
@@ -1151,7 +1157,7 @@
 		);
 	}
 
-	acf.submitFrontendForm = function( $form, $validator ){
+	feaFunctions.submitFrontendForm = function( $form, $validator ){
 		//if is string convert to jQuery object
 		$form = typeof $form == 'string' ? $( $form ) : $form;
 
@@ -1165,7 +1171,7 @@
 					$( formModal ).animate( {scrollTop:$form.offset().top - 50}, 'slow' );
 				}
 				$validator.reset();
-				acf.enableFileInputs( $form );
+				feaFunctions.enableFileInputs( $form );
 				$form.removeClass('lock-form');
 				acf.unlockForm( $form );
 				return;
@@ -1195,16 +1201,16 @@
 				processData: false,
 				contentType: false,
 				success: function(response){
-					acf.frontendFormSuccess( response, $form );
+					feaFunctions.frontendFormSuccess( response, $form );
 				},
 				error: function(response){
-					acf.frontendFormSuccess( response, $form );
+					feaFunctions.frontendFormSuccess( response, $form );
 				},
 			}
 		);
 	}
 
-	acf.frontendFormSuccess = function(response, $form = null){
+	feaFunctions.frontendFormSuccess = function(response, $form = null){
 		$form = $form || $( 'form[data-id=' + response?.data?.form_element + ']' );
 
 		if (response.success && response.data?.form_element) {
@@ -1257,7 +1263,7 @@
 					$( '.fea-loader' ).addClass( 'acf-hidden' );
 				} else {
 					if (data.submission) {
-						acf.updateSubmission( data );
+						feaFunctions.updateSubmission( data );
 						$form.parents( '.fea-modal' ).hide();
 					}
 					if (data.reload_form) {
@@ -1307,13 +1313,13 @@
 
 		window.onbeforeunload = null;
 		$( window ).off( 'beforeunload' );
-		var $validator = acf.getFrontendValidator( $form );
+		var $validator = feaFunctions.getFrontendValidator( $form );
 		$validator.reset();
 		$( '.fea-loader' ).addClass( 'acf-hidden' );
 		$( '.fea-submit-button' ).removeClass( 'disabled' );
 	}
 
-	acf.updateSubmission = function(data){
+	feaFunctions.updateSubmission = function(data){
 		var $submission = $( '.fea-list-item[data-id=' + data.submission + ']' );
 
 		if( $submission ){
@@ -2753,7 +2759,7 @@
 				$el.closest( '.edit-modal' ).hide();
 			},
 			onClickEditPreview: function(e,$el){
-				acf.showModal( $el,600,this.$el );
+				feaFunctions.showModal( $el,600,this.$el );
 				var $fileData = this.$( '.file-meta-data' );
 				if ( this.$( '.edit-modal' ).find( '.file-meta-data' ).length == '0' ) {
 					this.$( '.edit-modal' ).find( '.content-container' ).html( $fileData );
@@ -2945,7 +2951,7 @@
 			},
 
 			onClickEditPreview: function(e,$el){
-				acf.showModal( $el,600,this.$el );
+				feaFunctions.showModal( $el,600,this.$el );
 				var $fileData = this.$( '.file-meta-data' );
 				if ( this.$( '.edit-modal' ).find( '.file-meta-data' ).length == '0' ) {
 					this.$( '.edit-modal' ).find( '.content-container' ).html( $fileData );
@@ -4720,7 +4726,7 @@ acf.add_filter(
 			},
 
 			addEditPlan: function( e, $el ){
-				acf.getForm( $el, 'plans' );
+				feaFunctions.getForm( $el, 'plans' );
 			},
 
 			deleteObject: function($el) {
@@ -4999,5 +5005,7 @@ document.addEventListener("DOMContentLoaded", function () {
     	checkAndApplyConditions(form);
 	});
 });
+
+document.fea = feaFunctions || {};
 
    
